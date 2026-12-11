@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "cpu_only": true,
+  "upstream_commit": "f74be5a8284c10dde2dbdd206acd974456430d71",
+  "verifier_sha256": "f3e6ae174e40e3ba21712d00c5f570c284aa974ce3f1c6dfd65edcbd1f9b744a",
+  "archive_manifest_sha256": "959a654f3c28fd5ea75041ccebd727a65681b45d41fdb536c6cdff109ac94d4d",
+  "source_files": 25,
+  "archives": 10,
+  "raw_files": 554,
+  "dataset_npz_files": 18,
+  "complete_native_fast_runs": 6,
+  "complete_accurate_runs": 2,
+  "checkpoint_curve_points": 60,
+  "startup_failures_retained": 1,
+  "startup_failure_seconds": 3.1886376179900253,
+  "accurate_scope": {
+    "completed": 2,
+    "interrupted_by_user": 1,
+    "cancelled_before_start": 3
+  },
+  "checkpoint_contents_checked": true,
+  "nominal_trajectories": "Independently recomputed all-frame position RMSE from NPZ; includes post-termination frames.",
+  "perturbed_evaluation_limit": "Raw official metrics/hash/args checked. Upstream saves only nominal trajectories, so 256-start errors cannot independently be reconstructed from per-world trajectories."
+}

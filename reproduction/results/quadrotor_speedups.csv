@@ -1,0 +1,3 @@
+algorithm,world_model,physics_million_world_steps_s,ordinary_million_world_steps_s,fused_layers_million_world_steps_s,fused_layers_sd,fused_kernel_million_world_steps_s,fused_kernel_sd,published_speedup,time_fraction_from_published_speedup,ratio_from_rounded_throughputs,approx_batch_physics_ms_from_rounded_throughput,approx_batch_kernel_ms_from_rounded_throughput
+SuperTrack,acceleration,3.26,9.02,63.9,0.18,74.3,0.23,22.8,0.043859649122807015,22.791411042944787,1.2564417177914111,0.0551278600269179
+SuperMimic,increment,3.27,9.3,62.1,0.42,73.7,0.7,22.6,0.04424778761061947,22.53822629969419,1.2525993883792048,0.055576662143826325

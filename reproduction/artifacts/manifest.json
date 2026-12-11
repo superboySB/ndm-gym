@@ -1,0 +1,2934 @@
+{
+  "schema_version": 1,
+  "upstream_commit": "f74be5a8284c10dde2dbdd206acd974456430d71",
+  "archive_layout": "Each member is relative to reproduction/evidence; historical runtime strings are immutable provenance only, never source dependencies.",
+  "archives": [
+    {
+      "path": "reproduction/artifacts/accurate.tar.gz",
+      "sha256": "003954950c40f41f043030fc41d03fb74f9066d1cc4a678db2103c7c308096f5",
+      "bytes": 13871626
+    },
+    {
+      "path": "reproduction/artifacts/context-and-world-model.tar.gz",
+      "sha256": "dd4743ac7b2bb2aa7edc6e5483a8f4d58a0d1ffea423a01ad24506affff60988",
+      "bytes": 319901
+    },
+    {
+      "path": "reproduction/artifacts/native-plan-and-startup.tar.gz",
+      "sha256": "bc142c80a25a8c2b7d9a15e90c3f3a1ba12e33a61d35885689b1011f3b09a914",
+      "bytes": 7979
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "8f6f088e66a345f554ac48b3b7c8a207e8762f382be0309d2766d0f377d16479",
+      "bytes": 41767417
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "5a2d819b617d522c4a28594b43437284908efab06c2de3588fdd2006573da000",
+      "bytes": 41773713
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "c9f085260edda80c03bdab8545c89ba0fa89fd28dc6df080a7939f63e170be3b",
+      "bytes": 41769274
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "25a69eca78a8eae6b239a6b1112b798396ff7a2cbe0b6525dec7da34b2094a51",
+      "bytes": 41017352
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "c2f25bf25876f45c905ed42627efde625b2fb533c94a3305641cf6ad769f1da0",
+      "bytes": 41023663
+    },
+    {
+      "path": "reproduction/artifacts/quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "1856e6ab4232c387125e36ebfd04c1e61052a025c9c8334e4214602062112c73",
+      "bytes": 41021217
+    },
+    {
+      "path": "reproduction/artifacts/sample-efficiency.tar.gz",
+      "sha256": "6d15192e5476d6efcb1b0e8fa65713cf3e1a76d08c561c36d0d745e99961aa79",
+      "bytes": 16010972
+    }
+  ],
+  "members": {
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/nominal_metrics.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "1f0d9fc2a029df5bb8f2b57ffe3d8e9ace86604f030794bf9b0c5d51b2eb395a",
+      "bytes": 668
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/training.stdout.log": {
+      "archive": "accurate.tar.gz",
+      "sha256": "97515727e710c7ae79d5c7a7874a4801a56298505d0764cd596da74d6032c5d5",
+      "bytes": 27164
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/evaluation/metrics.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "fe424b55ca3d6891113f298132603d9273b5b16f0e19dc30e50011a4ce8d1833",
+      "bytes": 1403
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "accurate.tar.gz",
+      "sha256": "9efe46aa0fc5cd7cdf437ff72eb21b6868568a3d03b0c1373937955849d8a0f9",
+      "bytes": 286730
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/training/train_log.csv": {
+      "archive": "accurate.tar.gz",
+      "sha256": "06e9865c92fcc5ec43b337b53600cdc5065eab3016bb2a3fc40edec727ccdc8e",
+      "bytes": 14606
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/training/args.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "281d36fd39f2b61620a42779404e2dc669f26bb5e9d3e3572e7154719d7f5ca1",
+      "bytes": 2905
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/training/last.pt": {
+      "archive": "accurate.tar.gz",
+      "sha256": "98e9476c748de5d9d7f471043e4380e03c5668c0e03e3fed4c9860d6d5b73d73",
+      "bytes": 4571657
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/evaluation.stdout.log": {
+      "archive": "accurate.tar.gz",
+      "sha256": "10e7573b245fffb749c3a3e2d5f2dd68b946c275e1f29f31df0dc9d2c97bb294",
+      "bytes": 1404
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed0/metadata.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "c3de8fdbfd2863c04d2b4ea5ae9ddd5876b80d23cab79a8f8220009b1bf50ade",
+      "bytes": 22378
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed1/training.stdout.log": {
+      "archive": "accurate.tar.gz",
+      "sha256": "da8a8fb926d8f267d1376456e07c3b6c369b5bede56b638bf76a38373c9b995a",
+      "bytes": 24181
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed1/training/train_log.csv": {
+      "archive": "accurate.tar.gz",
+      "sha256": "23084ac4fd7f29563c63060d5a1266816d9b7b084953b5c2511448b929920ab7",
+      "bytes": 13023
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed1/training/args.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "c08ff85ba2bdda75b1707e6139b68ac6cc4c6e560cf8a1d60ff9bc0298d49608",
+      "bytes": 2905
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed1/training/last.pt": {
+      "archive": "accurate.tar.gz",
+      "sha256": "d75d3d72efcd786baaf7e149a188207a658812cb0ca288552d65c40a31d96ef4",
+      "bytes": 4571657
+    },
+    "accurate/quadrotor-supertrack-accurate/flight-01a-ellipse/seed1/metadata.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "112c698bcf7b4af366d7d003c9204bc37f2a82798c5b6a393f0730c649b1f53d",
+      "bytes": 13578
+    },
+    "accurate/seed0_summary/official_native_summary.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "6492e09a4964b62d14edcfd0f43b983cab31570e9d52cb4b4a5116e5b3e890d8",
+      "bytes": 84154
+    },
+    "accurate/seed0_summary/official_native_results.md": {
+      "archive": "accurate.tar.gz",
+      "sha256": "2dadac7a2de8bc25d88eab13265cdf8573fe4f7fde3436e0763bdbcb942fec31",
+      "bytes": 3752
+    },
+    "accurate/experiment.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "e22712caaeccf29adc28f18e1e235f059a42375e3c9fec241d3803adaef08058",
+      "bytes": 2521
+    },
+    "accurate/interruption.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "da233c5e992a9d8e98e8cddb9f6c709b52ddf9046d7bfa7aa510eadfa576d7f2",
+      "bytes": 3316
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/nominal_metrics.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "97c8bf90527d3f04c95f8986bde4774e3e3b222c253bb0a789b1973491a2f78a",
+      "bytes": 667
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/training.stdout.log": {
+      "archive": "accurate.tar.gz",
+      "sha256": "0e6c48ff23314135649714150d10ea80961c6df69d38de30a644e4a5d288f205",
+      "bytes": 27987
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/evaluation/metrics.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "0cbc2f2b45f0ac279440fc2f064393d82a5ebbb65272c8955a0d0453e9c0c9b6",
+      "bytes": 1401
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "accurate.tar.gz",
+      "sha256": "943129f30b70427101fe158d2c047044675ab5a5a20010d1e23bf0399c55ca3d",
+      "bytes": 286730
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/training/train_log.csv": {
+      "archive": "accurate.tar.gz",
+      "sha256": "801047b558ba93b35f07ccf67a97445d4f252f9ffe041ed721b956a96ccb320d",
+      "bytes": 15634
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/training/args.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "9e68151141efd3000fcbabc51d6e4e40764634c4e546b7cce23ea747182de2fd",
+      "bytes": 2906
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/training/last.pt": {
+      "archive": "accurate.tar.gz",
+      "sha256": "58f8330bce6a9ad6ce988feba575552d3687bdd2f0c12308edee15fee99a7c60",
+      "bytes": 5220317
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/evaluation.stdout.log": {
+      "archive": "accurate.tar.gz",
+      "sha256": "ef49369c4f511639b7ccc5cf49e02b71bbfd9b508d5937aedea8e486bfaaac43",
+      "bytes": 1402
+    },
+    "accurate/quadrotor-supermimic-accurate/flight-01a-ellipse/seed0/metadata.json": {
+      "archive": "accurate.tar.gz",
+      "sha256": "aa93c963ae74eff8d4b1118c27b1713fd5707042ab29862db59b6b5772eb0505",
+      "bytes": 22382
+    },
+    "world_model/supermimic_seed0.stdout.log": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "ef8fd6bb5edf6f50e2d24054b9b72b8a3bf401aa01cd9d3f0b3b1b5c78f0451a",
+      "bytes": 3287
+    },
+    "world_model/supermimic_seed0.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "e68774803cb7783bc77f5c97464d4b368163cfd08b8f7909baa5af8a073978fd",
+      "bytes": 3286
+    },
+    "world_model/supertrack_seed0.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "b234c8c958f5f7765199b8c892bc17e1be5494ada4a45e985c8f0c09adc31931",
+      "bytes": 3293
+    },
+    "world_model/supertrack_seed0.stdout.log": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "6e3366c075e05d9b2af0332f9d0b15b94baa6377247ea5590ced95877f1fcc9c",
+      "bytes": 3294
+    },
+    "reports_original/official_validation.txt": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "22d94b075d474299b8acb30210d5d56e4398cee53aa31c849cfe5294b31dc456",
+      "bytes": 5607
+    },
+    "reports_original/official_accurate_summary.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "6492e09a4964b62d14edcfd0f43b983cab31570e9d52cb4b4a5116e5b3e890d8",
+      "bytes": 84154
+    },
+    "reports_original/official_accurate_seed0_manifest.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "ac7ccd650c99cbc80f590b0490da175e0519d2aa10503afa30ed3c28e99355f7",
+      "bytes": 2313
+    },
+    "reports_original/official_sample_efficiency_priority.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "a9941461d9225b82ca813255f09b7028ae166c4508195e5c7091f99356f333b7",
+      "bytes": 3370
+    },
+    "reports_original/official_native_summary.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "b2d4cb336e981da5875022e7a7d17fade25af8d22bc86e9740ac32e724b2e491",
+      "bytes": 257534
+    },
+    "reports_original/official_native.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "1335efecc542fce50bf7a4c1de49f7c41d6e61cc4201d09a0fdb0c344f41f2d4",
+      "bytes": 18253
+    },
+    "reports_original/official_comparison_protocol.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "51b1113d1a4a8be4b3b04630f5e8b623a8fd53bd1bf630b8e2c251afe783d761",
+      "bytes": 4237
+    },
+    "reports_original/official_accurate_seed0_audit.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "9b9274228413a57a60a7dc7ed3664953e442a4581cca103a26acfe659aeef2fa",
+      "bytes": 52591
+    },
+    "reports_original/official_sample_efficiency.png": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "5dda3221a6f91ce69b0ca56ebc44f65d4c297ae3bb7d69f49342414a2567e83e",
+      "bytes": 138223
+    },
+    "reports_original/official_protocol.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "a330dbfdb53e55f499db35cad0bcbdec3ff60075dbe818207305987af349069b",
+      "bytes": 3170
+    },
+    "reports_original/official_native_results.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "05984c89a90ce6a2613093673d1be44466c12846b4b67f91d36145d4ba7bfab1",
+      "bytes": 5327
+    },
+    "reports_original/official_comparison_results.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "b5815bdada3e7f9ae547e6120c4c72f915563629ffa287918e239b7a120cb4d9",
+      "bytes": 2598
+    },
+    "reports_original/official_sample_efficiency_results.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "b8426efc22ca94f494efca05155459d25e1a69832d07ffdf47a9a0370d18d7cf",
+      "bytes": 4904
+    },
+    "reports_original/official_sample_efficiency_priority.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "c7d12c04e67e25e9b820b1eb9c9691963090527b0daefeb5be82e6f7a9dbbdde",
+      "bytes": 13211
+    },
+    "reports_original/official_native_audit.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "d08bddd8c48cb063951530771064c686c7c0f879989a7547faad5779f5379982",
+      "bytes": 116736
+    },
+    "reports_original/official_wm_summary.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "4252371980faddafcfa48702cd4fe7afbceadf5b10ef988a591d2f29f5dcf3d5",
+      "bytes": 9222
+    },
+    "reports_original/official_image.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "b46b004ae0770129979627a4509ba35bee5ef8ce7f579c0c96a7a358d0bb6832",
+      "bytes": 1665
+    },
+    "reports_original/official_accurate_results.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "8ea0fe1374cc7efec88ccfc2b4543de0cf8d0c31ad984d1ddf94831c651847bc",
+      "bytes": 3754
+    },
+    "reports_original/official_wm_results.md": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "5fe99d99f13a327b611ad3ddd8e14ea7a436a470a76649e7cc8358c1af0b13fc",
+      "bytes": 3558
+    },
+    "reports_original/official_sample_efficiency.svg": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "e12acf1b4cf089eda441b9ea0442d0c8d6e592e87421ffed23fd51107401ab47",
+      "bytes": 43423
+    },
+    "reports_original/official_sample_efficiency_plot.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "8d24870ad357e4d53b869914c055a735913ef3f84ec2d4fc9e7deae13f509353",
+      "bytes": 810
+    },
+    "reports_original/official_sample_efficiency_summary.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "d96cf0f4e6f794c2fa40201dab153aed211ba08314880ea3da3b3fd6bd269473",
+      "bytes": 101413
+    },
+    "reports_original/official_accurate_audit.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "f4c08490b094c6ef327f2dec4f4f43a98e645ee2e413eeee202b7a5e3ebdf7fa",
+      "bytes": 53177
+    },
+    "protocols_original/official_comparison_protocol.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "51b1113d1a4a8be4b3b04630f5e8b623a8fd53bd1bf630b8e2c251afe783d761",
+      "bytes": 4237
+    },
+    "protocols_original/sample_efficiency_protocol.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "04454fd815fb3ec6d8b7cf39c419c9df7a836e24b85c267f9a51a80ad4894151",
+      "bytes": 3418
+    },
+    "protocols_original/official_protocol.json": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "a330dbfdb53e55f499db35cad0bcbdec3ff60075dbe818207305987af349069b",
+      "bytes": 3170
+    },
+    "harness_original/official_baseline.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "05a0605c84112dca284a3c7cce5d5d17c9acbaa3e2b024971b78fbf179900ac0",
+      "bytes": 16510
+    },
+    "harness_original/official_native.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "d036dcc840d3ff9298236f814066cef4a24e0a67dbdd52f07d55e3190f7473b3",
+      "bytes": 22987
+    },
+    "harness_original/test_official_native_audit.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "bcf384fcaf460c861601e26eb650a8b17c652557cdba2a58e2d3511d1f223411",
+      "bytes": 10161
+    },
+    "harness_original/test_official_sample_efficiency_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "4531481313a4089c56ee42d275b55185e6518f178f7885af28597cff48f569c1",
+      "bytes": 2735
+    },
+    "harness_original/test_official_native.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "60ccb0a8b43c211cd9efc21622c2fffba235664f44677581e50b2d5519c0ec79",
+      "bytes": 4755
+    },
+    "harness_original/official_sample_efficiency.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "f2ca4459de7f0ac619687c312ca9ee0da7d53b851a7e1ff1afc24927b94f80d9",
+      "bytes": 9660
+    },
+    "harness_original/plot_official_sample_efficiency.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "c52c2618b6d743dcc017ba3c43634a721c0c0814474ff0c5ce3a7e363c640879",
+      "bytes": 4257
+    },
+    "harness_original/run_official.sh": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "dc8ff9e4a273573e57f7138547fe8b91002986e311ec1df39bee21b360b3b5e5",
+      "bytes": 2077
+    },
+    "harness_original/official_sample_efficiency_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "abbb394d6797d59d8e51cbd2a92e791430df5cf6b05223f8ac3bcf50b7b09ef2",
+      "bytes": 21238
+    },
+    "harness_original/reproduce_official.sh": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "66b7636cc2d90f15d702ac64231c7ea3080659da67f87cb6a7ed21e8415393ac",
+      "bytes": 1435
+    },
+    "harness_original/official_native_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "ef1b047fc0d974f06763a7e6f1d0f976f202ddcc0cf33c5e5a6992cf52041cc4",
+      "bytes": 30168
+    },
+    "harness_original/Dockerfile.official": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "11dc1f84a8699ee54e0bc7ca193cdb72b60141c4c3c0cb00c5584bf1dc57ceda",
+      "bytes": 1206
+    },
+    "harness_original/test_official_native_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "685c4ef9019041a2c26d9ed31129b34d048ac61d262ec6fb6abde2d6106b42c6",
+      "bytes": 17169
+    },
+    "harness_original/official_comparison_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "08ddd15acabfbf4a480062587bf8f78df5346ef32db9813fc6ce8b3cf9116ffa",
+      "bytes": 22518
+    },
+    "harness_original/official_comparison_runs.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "7e21b510fe918f1db358b5c0169e6eae5863e741af3d5aa3ed904b25dedc7900",
+      "bytes": 6713
+    },
+    "harness_original/official_entrypoint.sh": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "2fa52fe60661a840bf603093dd058ca7305033fa6b659074ac4dd276565ad9e8",
+      "bytes": 178
+    },
+    "harness_original/test_official_comparison_summary.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "298f3a1d34fb42fe08995c29437156eed86013c3c1eb23e38073d0075601cc7b",
+      "bytes": 6035
+    },
+    "harness_original/official_native_audit.py": {
+      "archive": "context-and-world-model.tar.gz",
+      "sha256": "540afe22d68bcfbdba93e8867af2a94f0ba224747152fbffe5be9ceaea26b0eb",
+      "bytes": 37303
+    },
+    "native/experiment.json": {
+      "archive": "native-plan-and-startup.tar.gz",
+      "sha256": "aeedcbf1ed73044a41c58a399206ed8b5124ddea463237648f83ae92417675d9",
+      "bytes": 4968
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/training.stdout.log": {
+      "archive": "native-plan-and-startup.tar.gz",
+      "sha256": "a0fdffbc0e11e5caa72258252c7485003ffac2ba2d346f474871480312443a58",
+      "bytes": 3479
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/training/args.json": {
+      "archive": "native-plan-and-startup.tar.gz",
+      "sha256": "bcae78ca4995bcc0a3a81c51344b022998d52486e15eb0a8be7c6d064add6463",
+      "bytes": 2889
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/metadata.json": {
+      "archive": "native-plan-and-startup.tar.gz",
+      "sha256": "eb15c3217156fbbcedb1d97eeb2e8d3b2c48a0f1141e716316f795b317524f6a",
+      "bytes": 13640
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/nominal_metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "3236942813aeec520517b1600f7485ce0a29539396c7fb22a6cef107091e0a5c",
+      "bytes": 665
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "4de9833e2ab9321b220871ac366f250505ea23c2dce8a153c15ef2d6319612ac",
+      "bytes": 7121
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/evaluation/metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "ca452dcb37b276bc474a39b48e65ba8279be2a798ab2f5fcf7356c1b741a19e0",
+      "bytes": 1401
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "08a3d0d186dbfc0af09055fa8b498f52e976b88394655e3ff1e7eca18ea40635",
+      "bytes": 286730
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/train_log.csv": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "890bbd6b54336aa2442040cf75fc62517f3a6174c168016d6903daaea6ad5928",
+      "bytes": 3858
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "7029c2530130d5a1f1d0b7314eedb93afc844284a4fe9641ebf6c71184af8568",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "fb2e12884024016a035febd98fbaeac8b3b8b6c5adab3628f9d75465997da310",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "8b41027e95862cbd500301b1716ce7e5b7a3a8d9550aa3553e7d6d30efa62753",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "9bc3f74ad5a9e722fe4bbcbcf6b1d1f5b11c8b2e493c7f462180521a9c76566f",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "06f490bcc8a5132e35b66f96e27e2fc5255d8a7cd7182c099962628cc7196788",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "c090e5c56cebe29234f1b9d890ef1656fbdb97d5529527339a28dc84bdd7c2f7",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "a616b83e8f5f81a2b4ac37a7d2eae7c44737416ab8874c14e56011e596cc8159",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "54f903cf9436c0427983a78e6c4c5f02e465ffd146f7af754c17221951d873ad",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "1531ee700329beb8feef5f9101966c45c92ac73d836178aaba03c6acc728f8db",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "40278739d76ad5da298e51b10fa8d098b4a5e4fe53a76c26bbaa94a8e2ce8362",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "498ac0f5eb1776d9728d8e9a8c35cc8daaa590802dcfb758976a893d51c2e1b1",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "335c5f045025c164b1c5aa6c4fc58e5a5483e9568024a4cf7ddce07442971b04",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "f232fb7f0cc03f606c34af7938368db166c32f23a922843e2abbe1165f55b803",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "0f67886e4afd926a7818e3a6779b4c4183d4b919344c8328a30249e556b8829f",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "5af52d1205ceff19a96892314fe813eef4f0a8ffc932985b504597746568c989",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/args.json": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "45e76bbf7fe6d21c0448dd2401b89aa22c9e290fbe2682720d85e621421e66fe",
+      "bytes": 2886
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "4eb5d84bb112f6db73149a69139cc1f90602fa2292eba8bd96fe8b429c84b1ae",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "7e24c89bd5eed27a504d9f50c45b898541ff8c555e7e7ebcea1f567a940c98e0",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "f3b7531bfa3c6ff00f1de5ea89a359f4fcb1185a5198a7906cb25628a21386f4",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "cf4070f67561b67b632198643c08c58d1c42a67a85b53c5b12c34622c009a528",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "3b58afa4d2b60e933ec2fbca75a52c698dba93df2f90f41cb9b00243613d2893",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "88a0505f0f104cbb3094a35c28b086298f5aede80a47e9919125904493685add",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/last.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "f674fb97bde44bb27276cc770d987f2fb6ffa37e08cf7fec52bc24b957909f1c",
+      "bytes": 3591627
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "d511df1e495d59c02a3a020190815256fc772d3e21e1b01ff2a4736fcc59402c",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "1c2132268c99896093124500a75f96324cd166b0828b6f21bf4e42267d5cca6e",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "1d9822d74dfa41d56e0d7c6eac30acb691483851ad0b3d66a5c9f8783f2abc13",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "a9a2cf3866163e67a4d923f5c2a5bb9d9936517908b9819afe994008236b3ee9",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "d808e309af060a61f3bc66a4ae3622e89228510d9078145dd7484ddb8b6adb24",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "8c0803eef612cb4293d52ce54e8a6b114c5b4c3120ff62aa820fea9af5c4b423",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "fc7971af2c99432d425faa2f4d9a0888149edf442906426b6bac40387a3852ab",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "0d1ae258b7ac81b78aa49475b2fe08882793b7066c1fb181728b0e8aa1bcd71c",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "0ad9234223a78441ab58bb25929dfb53d295e7b3b5e7323f710a1655db237b20",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/evaluation.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "5b6350f2708d34fa83e8f70b42b0e0bf95dac86590252c8e248268b51697530b",
+      "bytes": 1402
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/metadata.json": {
+      "archive": "quadrotor-supermimic-fast-seed0.tar.gz",
+      "sha256": "f91b4a03283f0cdcc5e9a96a1643a03b6b167168eb02d0ae6fee8630b3106296",
+      "bytes": 22312
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/nominal_metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "cdb04d547a088cbd6bbbfe626ec4e55c07f907aa3751f0bf77d85a8621baa34c",
+      "bytes": 666
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "7c8fe67c200b920c8dc803260211d557c875c05b955728805920e245373a1bb9",
+      "bytes": 7026
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/evaluation/metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "fe9b1d4d40890cc0512e1f2061677284033c5dfd97bede9a3f16cbbab394277e",
+      "bytes": 1401
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "3bc57e598593f9777d0da91e216ff73fbe68976c9b31e151ea2a08d64e48d833",
+      "bytes": 286730
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/train_log.csv": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "b58d1cec1a220079636e775efa54b0ba2f6de31642456b459b721f4f19a6533f",
+      "bytes": 3856
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "96621684c636db8b2c8934a0bd984c018c37dac097a4eb51a3c20ad99fd2044f",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "25c19e0e9c44744f8031afadaa8738be7f246c91bcb607b21b0d64c83d723abc",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "43be35a1fa1dbaff0c0635fc9b240335c3fc12999bcbc5d93bdb8a98d17a4570",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "9ce5da20830a2aae08b7eae37d1328bd142f4687725d744dc0f021fa34bf7535",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "6df327516ab7267c872e2845b1dd7a01353ffb9036f1d30d3721a5ebcdf3a309",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "d586455692eaed5636b674748c87dadc88d48ada2762facacb63ed589fc0fdbe",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "312178d73760e388e41b6ced27a488e08f80ef1d79d05fdae3346924d7721cd0",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "124c6692510f56e470f91b16600630b717fa4fc4a0f625c4b76643d54646edea",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "47ebfb4eb85130630905f0e72fedcab17dcb9414841173415b947d94abae8d51",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "284dfff15a42fe414f5f69181861d40872000833e930be0b1956b17b6af031c3",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "feed1f72ccc53bfd4883c937eec2acda09067ff3188e3201d8951467b58dd8d4",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "36d238947965f25eaad7e6861214caadad97fee29934541be3c21081b4928e63",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "1e3b6307f22a800b68fd161f354a0480af6d2080ba189bccfc7e7385ee73b747",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "4bef05934fd23ca95b3b2dbbc20bba5c10172f313638938ccb5091d129f7d361",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "c2d7fba74bc77412d0f68f3a34108c263180ca26ac950b29d6900c686367e5ea",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/args.json": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "4673e44a3152bcd7e630f325b8d2b6bcf309038acf77a9f9aabb2de295b6f708",
+      "bytes": 2886
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "d4e390d8765c35569743a7ea1a1028d3a46e2bcf4fc78a31160feb97a63e5187",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "480b2993b58134a597a4e9b520217fcd322f23f96f754b3312ef25de9bc963b4",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "e6fbe64f175770dadb6ecfff40b92dd6e4033ae1ea6fc95d5b6c396779d11e16",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "028848561d351c8859309ce98e1aa453aed787a90385ca0fbc92b7cce1f7e709",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "3f6f4e904c3c007637ad4481b688a97211d66e1e50e6666312faa4bcb97b8ae0",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "96ed9f5be135375bacf043bf16d6349c79fab4a9d4b1d910d6c02f9e8de9f9ee",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/last.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "0a707ebe424ff67b8e6766b61a0c82f15f5b3859e16b99a92dc06f0f82b53f26",
+      "bytes": 3591627
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "28cbf687c4c3ea85ff8213fd756de44e54793eddee2d072a54a9e5309a25895d",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "471e9d1268491a7fbd1e156067f59d0f6d07f6c959106dc84f23608ecf0a5399",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "0a8da74654a67c781f6139fb88222e0a75ea65a0c364bbf909a9460cc423d7a1",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "64eaf3ea15f3f929e2aead35aa490aa84a8e0eee0dd4dcd72fd8cc76dbd11ec6",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "5ad1bd2f8dcf32fc841fb8d934ec65f1891eba7cc973336499322974c1148cb8",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "601fe3bf906fb07f84ff81000102badbedae535dd7c6d835cba8536d9d177176",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "e5eb6a080adec6d206ea42d306aafe815982b10a382c1c737a5b90016fb61ff4",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "fc4bab34cb7e85603697ff93f404ecd23797b1414bdee63a6e8943f55deba004",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "cf23765de01ff9cf3f134ac5c2941535d1634b5b7cf9c520b77104b76cadd497",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/evaluation.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "1f577a6d1168d0eff3f02ee05202ff74fde3bcf4f7203a6649fcaa62102fc578",
+      "bytes": 1402
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed1/metadata.json": {
+      "archive": "quadrotor-supermimic-fast-seed1.tar.gz",
+      "sha256": "7d4d49561d71b8bc471b0a7134efc1ccd95cf822def8b1f31f67a32006369d4e",
+      "bytes": 22308
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/nominal_metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "090589173d2c6c0147a531cc27871da4c4b5f79cb4c96b8ae9eb83e74fe8d7ac",
+      "bytes": 664
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "bae9bbee373a7c844b734adbb37d173d84c06d9309a488be154497a2af88b296",
+      "bytes": 7028
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/evaluation/metrics.json": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "d30da12b35f8cf56d8c7fc0b717a77707eb0daf77943a534bffee05271fb466f",
+      "bytes": 1400
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "d269ad525dbbf313eb73f3b6b97d36336a75dd1a913c7aeb7db945fb27e68f09",
+      "bytes": 286730
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/train_log.csv": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "9a9d1cb25f90b7f0898c73ecb42e72ac4d415366fead1b6760105092f2de15b6",
+      "bytes": 3874
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "ae9c82103c15da5be2f635c80e57207c5b764fb35a6cdf1db74f2d1c0eebc1b9",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "3b3e2052f13ff981f11ca33f5d191b0e132ceedd5688b7c59157872ea3ee684f",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "cc70c0338581b5e734e96c6407ae739b611c4f80d0bdb49fe089099b4eae10d3",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "6c57be953417d353d7e56ea63c3c98bb6de7b52956a843d1eeb94df20b98c613",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "07b55baaa4cd6d15cd892035162a0fc6060633c4c972218a6cb214d99338ea16",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "11a331d7e0ed732d824e87a3d099c6d3a90bfef99faed9dbd4eb806c928d18f1",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "39b16d0737821a8e4be0ee49d0b300b19c003f84607bf4de752f4730abd556c2",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "0efa87f53060f1311a60a33765926047cef39b1ee2d55d61555ea53589dc1428",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "eb9ec602169636383e17127aebede4df3f80cb41c3a4ef9bc1742ca73dd64b8d",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "b1d9d237387f9d815f0368ca0c9e0c453738f4cc005119e4ab0f02ee97842e9c",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "52edf730b1c303362eb6eefcdc4794af8e3aeb230543fc33575fe8f027303291",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "4304f24899c9917dfafd612937fd6dc4e95c1bd7a0d0256f191dc8c8f050485c",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "693e09d8d6d8789d29944479dde9624ca99ad28a2e9ba6d45876389e914d173e",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "b98993d876f1a198b8982cb720472ab7095c472b349ea85a60e694309816eb52",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "ad6e5e4b17412e3ea1350a7092ef6e61287a6f6daac73f5f8c709993ee220a4a",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/args.json": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "2dd9b9bc6efe882fb64d5b81998b4140c380d84aad0cf4e284c6c0243cd65c42",
+      "bytes": 2886
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "b12e6c3d464cee80e9623210800fb5fbc878ebb2699b4c18f8d2b99ba251f5da",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "466e7075002c2eb46e1e444bb33c951c1f3afd7d018eb145450cd4985b86ca88",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "ed27334c58ce8990d6060e65ace76ba69efe9eb673ec357b536066cf775df180",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "f0adde41d9a7bf711d4b6d3d2f51836d092d964c9f76a871a60e1168fbc9b958",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "66ce0669e963f64db80ff9152b0f6bdc1eeaf1af777201a2256cc2033abbb973",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "ddde0bacf0bd656e961b9aa9e172eeeda7a05f8332c8860ec449864ce15c2531",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/last.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "b9bfc60a26ece9f875aea3451a35ca1d06affedf2990181bf7cfb2bc9c4ce99e",
+      "bytes": 3591627
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "afc4eaa9634bb779f77b1dcc17bfc232ad663b537206e984396bf18d38478a65",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "adf4a0cfc92c99f1ab8bc809c8401a725074da7b9c1a763a3daeb76426a338a0",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "073a1ad9acc382f4a6f86cc4b8122cd37d53046d7a6563b7082ee257dc54ac64",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "7a7be2c3dda567184849a7eb91c594ee82d979a60949ba2190bcbdec037e2138",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "85eca13e1b001e27ed2d68974fe5992021ac58be39638267a04378038ddc8b72",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "5cb7fbb13cb248f9a4214cff669885b77d6c163f4c0f321353a6cdd18ac9353d",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "3dff19856e39baf2c42f6efb44767ec5a32edf9e98df3368f663e76ec4f07e12",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "84f94301d77c53e11f1cd5f4cc18c7d4ee14bd05a2391d9e753c6eeb2b4e40af",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "713cac7f0f24b4e85d47adb7fd18577fdfc9ceb099af9515d3928173382b2463",
+      "bytes": 1383259
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/evaluation.stdout.log": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "e80aca88925a351c9449ab9211848135949781ee0f36e7a263ef86d13719e3f8",
+      "bytes": 1401
+    },
+    "native/quadrotor-supermimic-fast/flight-01a-ellipse/seed2/metadata.json": {
+      "archive": "quadrotor-supermimic-fast-seed2.tar.gz",
+      "sha256": "78a727e55337929d4273affc274605fb50bde5569cf097024b8e969b44ab1003",
+      "bytes": 22309
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/nominal_metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "1facb8f7b31f949b7206eea83111ceb74e4bc7320a282850846d9ef6837ad36a",
+      "bytes": 667
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "c3093010519abd9733c26d938695d039ce7c6450f8a252c83f35ef60fbab65ae",
+      "bytes": 7063
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/evaluation/metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "eb704cba96dd62f90d417aebd118c8228cf98084a89cce088eb8022c5dff947c",
+      "bytes": 1397
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "9858437665edb4bc325a34fe024c2e3b7a89ff905d2f34d4b1e9532bc0b1841e",
+      "bytes": 286730
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/train_log.csv": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "3ef3ee2a45a6e1a7cfc4cce667ab795cf743c6a505562a684295beb2a2f833e8",
+      "bytes": 3651
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "7e58811d20342fa5538b249cfc026838c87a343b032e266c80af0ec64103ea77",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "c647bfb833754e226fc99770e2c865b01fd82f942d404c6e528552f538fcc753",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "3da16633020111d319f0d9c252609a9a81dd70dc9ffd1ed493bfff242b76913f",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "37b833f87a6ef050a7df7c0151d0d9e073fc96549cb6c3f27aa52a42139e5e35",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "b28f1bde7f32ecccdfd0dbb29f6c77255583e47ec823cd2aa33fc6df2157b440",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "8e72749450b7196bae9c77c993088dfaecec24811901ee0bb080b44465f2ec79",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "d5e0e8c04b82b05f8a1e9781b06fd344d81b195139dd2e8e7904a9b41f7e68c4",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "edf532706ddc763bac58f81a98885e783a393158bacfcb1d4717a9fde934b6d5",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "f080bfa98c5dd7a631082a83b484142679c2df2a728cda867538a9727a992a15",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "281d46fb1cc020cd913b09454eacc47f8244f68b4399aea3cd8955b7116af6f0",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "4374297c6877cafb1fd946da47a0e1e4453921070589ab3929105746707780e6",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "a42c551a8a072f30ec453fa3907d7c8d3d292fb681a08050f0b2bd30d45769cb",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "1e9a0e71a4bd2d6b9a4fc078339c75f9b0ad87d299cc8166a98b629a45c46073",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "73e8d2ac4c931548e8ff0fc85e880adc3b0fe22b68da0c8d40cd05e17830aff5",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "83aa44c86b1bab7f3a5296e91624d83a21556215ed2a291120c2e28c7f503b87",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/args.json": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "94caac8f80f001dd6ea79213987207d94b6ceca678e24eab3761ec8b15ad99b8",
+      "bytes": 2892
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "0f2e7361c4a3c6d7c9d10e37b34597683596e096622cc6a6872ba0a4a7ac2937",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "9d62d3cf08ac4fb64b70e04edc1cb8a81580a27276894e2a7cd37fa90b99d36b",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "877d2878028ef6113ef905a1e35fb0e59c22f841758e18d833d5b118d6015ccb",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "568469ca802c2b3496c486711aad88a3a8c89bf9d386af64f00fe455acd6ddfb",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "2ef32dd5ec7eda371f43f067462994fbc01c1b27e013e6a5cc755614f9c53015",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "7509418bc2477f8f2e5520b176d876ddfabb07222c91a5892dce08430135085c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/last.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "8f7da153769d81f04d55a4201cb315b009dcd32d214e4f2da5274a4c88e5213a",
+      "bytes": 2942967
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "13e35fb64834d087f25c6a807cf014fe3d27bba7dd4de752c38ef61b8a484d4a",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "1dfa76c073ba002f99fd720991977b3c07983d1688536ab8d41776dc09f94463",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "138bd77d4fe278e7afc77b413a90b3ec53e47738931d215ff027796cb07aa504",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "952ad2148f9d5a40b73209116cf357ccbc58de0147187b27bdd3ca62656bdb58",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "883e3d7334fe9f6d7511824719ae37449b82bed73ae7afc935600d84263761ca",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "71365a482ec3116bd1a78bb8b6119d00b9a01cfc45fd9d0e591f121d1c7f7fb0",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "62b7efd61c2fe0e1568579370e998f6b93ccc5c081d6c3b45ad77dabce56b400",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "117351df2831e354a80d305cd84bb064770fbbada70f30c2d519132553dc00af",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "7d8b4a664051c6f03969b7cf5dec70c7c6204488d0c38f5f8b9da14b7a01e855",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/evaluation.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "53f13938404e43164d62195138dbf161f071a3c5ea0f71fb76cc5a97788e6a1c",
+      "bytes": 1398
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/metadata.json": {
+      "archive": "quadrotor-supertrack-fast-seed0-r1.tar.gz",
+      "sha256": "011839c7b5938ae2e4097a159dea9244c55aea7230af811876afe0ddff831b41",
+      "bytes": 22311
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/nominal_metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "a9cfb2f63568472164bcef2f252b0f55a78979f57686dfd347e0acb0d9a43e02",
+      "bytes": 667
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "e21db8ed50481921fab7a89ac21c2671fdc21b19c0f10c4904a3b23b75635b46",
+      "bytes": 6967
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/evaluation/metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "6275c0568b112ad4ea50d7ab7ab0941145937cd644e627a5f32e6d832344d79e",
+      "bytes": 1407
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "ccccba28b4e199533a9ceec484c1441d9d176b034739db9efcb96144c9597cb6",
+      "bytes": 286730
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/train_log.csv": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "40fe140acd3dd55762582aba2a309afd45ea42cbb1db617889b59d7e5eb1c8f8",
+      "bytes": 3687
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "3e843655865e1e31768b2b7b1fc61495019f3e5c047748b17b226374e8ff1bc1",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "1c38e18f5770b10d408e5333e38b834827ed0d106f4e5d35ec5729d16274a4c9",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "d0029e7ccb1a10d9dcb153c8212e3595b2c4912280cd1e405d6c258eb95cb1ff",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "0642c1219814c4e583ded9d4cf4f3b142d3e9044cba62da2d577b3f0f5630609",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "e211f008e62921c9db1d1c4e2b3c2cab08ddd98f6747100db65b04b135d8b6df",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "2e57aa5d930f45e09d4410b4e078641858efdd96871d14ec299f263da0b8e65b",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "cbf71162b900192ba2af705ee87c0a44a8fff9d514378dbe118acb236f96b5ed",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "accdbb463e5eb45bae128a69f64068e386cda1df6411e13d8d91c047c7ace14e",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "f67b1ad587fd8c15d5b688c3720fccdc3edcce7dabcd8b37ca037e362857afb4",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "32c23c0abe2766efa1aa5fb11999f3ec1584772df1e463ecbe57a2fc48063d45",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "46d9e4c84db3692485f8c5710bad74ab2d01a0dc8a3bd5e89e89af4f6f097123",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "9c5edbcb8a27936bec4cbcebb33db9dd9605bfa51cf4062912f34636647a306a",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "b09899d5b343d56fd7883c942ab3ac1f62fb1a319056203214d2c4667993f53c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "f71d464fb555ee766b732aaf2b50fe0886cb5d8dc3a7d8943d1ad42270cf7486",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "a762d74ef0f816c4bedc2476e8b585bf72922e8c5273d2186c7197a2e9e49397",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/args.json": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "e65f787eda86f1b32981df6385baca7a56ba3a4704404ab35294eb08e2d1a553",
+      "bytes": 2889
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "7b163e8bcf0af7143fb0e9c1692b64b9bfc805081b659bbdcac35b35b9b1ab82",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "d0834d314ddf5bb7a2fb473bf1cd7ed5ce470cf86ca68c0763cd8bf4a75d8fc0",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "9a1768d20b4d52e6c9dfd2ba97130f17f5b878b4e6893802c1de92ecfab42f76",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "14edd2073ac19b73a21344414b78f0b1c8d8fdcdc3b49b111a8f0bb11f05c7fc",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "a92384b4995a9318ff4ae65e74121d1d9755f92684c6b449727735317a549e05",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "03e4e6c7efb87b09161b11269781edc7d1e173bd21b162fee2cb14e1db2805c3",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/last.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "ab3a79e2222a1f93d1fb06091f07e8a9acfe97cd98db6dd7d778991f7425d0b6",
+      "bytes": 2942967
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "a4faa885da5fd928e28a04f4211be87242851e9e5f0a31988709bc7c088e319f",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "1ed11eb4bb9db6a9b14f858726d20a77c62b5934dbad0b65a870608531a7d7e7",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "7b7674f5d04d77049834fbfdc93fab9780b929442e06b3044828515a5021b902",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "7115607480662d8f8e60bdce80c399b7dd5947c99a0a30195daffd70beacbad0",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "ef2686621abe4225aef755269629d5306fe2a6b2af3a6ae6b05bf4dd7ffc121f",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "934ab9b92de5dbc86af533219c58836e7d452e9d08e65bd7ad9a3b5184236b4b",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "60f30ce90851a84c470e4db76124c1d00e5b16dd70e26fda95574499fb4752f1",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "fc6c5a8813dde2266483fc30ef8b51a1ed4e7cb9a88c53d0a6c334b1c7b5f3b4",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "02084586abd6145a2af1aba6b7f2c9733185add7dd1ad421be9a4ff02970f745",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/evaluation.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "478e04a83fd1ce35819a7e8b2c2f8ca410a45f73da56e47e8fd9c319d9bfd890",
+      "bytes": 1408
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed1/metadata.json": {
+      "archive": "quadrotor-supertrack-fast-seed1.tar.gz",
+      "sha256": "17adfcd788004625c977ac6abfe2fbe12d6cbc31b224bd2b1199721753169d3d",
+      "bytes": 22322
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/nominal_metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "03ff97e6f731897afdb692b65a9ec98bf6aae2d0f6dedf0fc4cf157e8bce5fe3",
+      "bytes": 666
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "e47bbbab6e9810ffb4b06ce0b57cfb4d831b03946b5593b5905236aa1a0bdc32",
+      "bytes": 6987
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/evaluation/metrics.json": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "85adbb132042e97060b58c8424c2aa161a62ef9204364089118a7dfb0a38ee07",
+      "bytes": 1406
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "ecea61edb12851df1f5c3723c8a0856802bd64995e6dea4977dfac2939789b10",
+      "bytes": 286730
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/train_log.csv": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "13e17696c8b3e40056cb4cdf9d16df2a5b3acca03d2ab4b7910061a9c5d08a6a",
+      "bytes": 3672
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "84b8d049acecd6c1056b308949a5057ef82256ece47dad30dd52f38186312fa7",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000650.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "80dac0181dbf76178355e5cb6d17c0855cde3aa52009325f754fc43a4c6ca9de",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000900.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "47ad2da6170ad70e5c6b9a867ffda00fc67edc47967df9c477b303bf9eeb629c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "fc27dcd08acb8bc2e37b58a49a01bd25b154763fcbda4dbba23e1f5d00070b0a",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "4fa1ae30ba9b7071deb9ad7bf0746c1002f4ed491e4e2edb0ec1241a64c8c33e",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "f16785bb1935c09519068bdcce537935b92d18d9cd88160d59dcacf0eb8fa845",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000750.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "1b6561ce44d7cd59367b82dbea6245d982ea393aca8bdd0740c5cb432f05bb24",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "f739de30837600da0ed51e8e7da15194bb2f8007dc912cc6033114213d2fed33",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "90166343bc98089be1f08f518e49329ed947046d9bb0261ad705228287ce9187",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000850.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "47b9c8bfb32f5c069075fb7f3f692cd69e634610446b3e99016458f976972e3f",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "767d6c3df0b3acc0534f741a13518405378e28b5ea6d3282cead99c79ae5674c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000550.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "2166fcd6fda01c5a53c6c94e075c4022db82f955866f470c60c364faf605327f",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000800.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "95a5a4bd26dfa695f29db5b155ae31c37863e0018e8b9442b6149cda0b055ef7",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "6b46309c877d9061136938b2621ef96137738d8b5b509748c595bda54077b70c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001200.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "72460bcfcd2f869588087af0cdd984b0ff9cf348cea9c47cc1086363c8ab6e32",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/args.json": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "070e60aba6db038936313948dabf033bc240806abc5206f8a7c0a4d607aa80a3",
+      "bytes": 2889
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000700.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "d3d6254570774e0a8bab2095ee06936ac0fac6ab94b529476139fde79163a73b",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "64088477a201da3750a714185eed488e48d8025e1d284bb4ed2163f01641148c",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "76ed547c38d9fe656cd27dc038c695f367339b6ddd7cf1ffa76053f3c3ff45e3",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001400.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "fbc0c3167d6375411338b8c762b2a0fe4ce2e96164c9b848c413105786d0d73d",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001250.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "45d67e773a9ecc97cc629241b3a7deccb94a79b2b913a33e7b4544da00eb3508",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001500.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "cf3a7ff1e27688811ab125eeec8d7b8029a712eadd25d665e0935f2fd100b221",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/last.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "60f545148c0f83360f74a036185d7f35f72154f0595feacf9a84afdc6a784b49",
+      "bytes": 2942967
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000950.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "b525c6420b4a4a4e5931f366bc4f4548bd6bd0e51253817986f38e2982c9f9da",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001150.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "28edda6c23a44e04c9e3b5a315dcaba0270da4c982f2a7f6a980889b67fa11f5",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000050.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "9474e5373b3bc4db6ced811cb4ad574ad4be07dc758d7d883124df1c15006d66",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001000.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "30fad6b29e8a7f8f873e6d857250c937416b7c7380efb2ebaa280417bd6f5962",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000100.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "9ac7c5a5d5895e147094b2e6a55e8bb85be06736bff3312ead7d715b16016773",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000300.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "5d8a8b27b5194f5df08252cdee6688751523cb66d47aa0bbcf79cec985e8fd18",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000600.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "d524e8b7000228a64681da271cf75edb5991462651b2efa19b0e4fe11b0931c0",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_001450.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "5ccc407763c39c957eae5b85ea2c39c71008fe355c00f4046a55d0e0247c3a71",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/training/ckpt_000350.pt": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "84b1743cda634cd7ad085d05c78dece904eeb40884083c4e26fb0e5d553ad300",
+      "bytes": 1377950
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/evaluation.stdout.log": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "2e3ae13d28e524014e5053daa9015a17608733a73df828552b5424da78812167",
+      "bytes": 1407
+    },
+    "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed2/metadata.json": {
+      "archive": "quadrotor-supertrack-fast-seed2.tar.gz",
+      "sha256": "911f1679518a8270f36ba85f3101c41140f1adea836644d1c4019de7345c6e3c",
+      "bytes": 22321
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000350/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3a4a49b5350626d42b0935d4a3753195838df2535528e9a25217b1359d099259",
+      "bytes": 1161
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000350/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2e19a30f03c2089f6ef717cb43800e4e8b85a5b4afb7b75236881c8571f63dfd",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000350/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e8571ff0b5bd8eab363b719cdb750e5ca692397863adb3a77e275d6c13c0742b",
+      "bytes": 1162
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000350/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6f419969d3e0c15ba8cec190ca16558a0bd09a15f4f8625732c976c5f2e5569f",
+      "bytes": 4076
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000600/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8a804d218487927acc774e92f4b04cc9c6f108e6773acb163736c0eb922930b6",
+      "bytes": 1163
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000600/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9368935ada5edc7611196890be99ddc87fa1ef9309deb66feaae2d187e8128bd",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000600/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c0191ef177de452d51c86701a3d73471f7fa26649672a7090cbe5995f795c44a",
+      "bytes": 1164
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000600/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "fcba7908674b78c4eb54892d5d10205b9809ff71361bfa1ffb5211e7f50a448c",
+      "bytes": 4080
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000500/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d8d397655471556829a333bc19a85a3e263ea6c3f7bd301462a2baa49a74e70f",
+      "bytes": 1163
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000500/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b119d704b486a50348f4995782dd0a4d530a7945dc038be0f0d173175f18dce3",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000500/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1d7b6ce4eb422915fef3158836189809f7196f4602fe6435261fbb33f0d65f8c",
+      "bytes": 1164
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000500/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "870751167f40e78d5e7e09de41c85d714299beb796965daac0b372952bfc6988",
+      "bytes": 4080
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001500/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "53c3611e0303edd7d1baa1e70397708ebef4476c2b8931580ee2b7682baf8c73",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001500/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9858437665edb4bc325a34fe024c2e3b7a89ff905d2f34d4b1e9532bc0b1841e",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001500/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "125dfa7013ac2f791636c8c2032b50177ca3b1432f027883f622bcdbc6d3756b",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001500/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9597043719464ce5dff9f0c4097d8013f743af6c739e96eca215cdcc695c87d3",
+      "bytes": 4090
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001000/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "52499f040d37df00e42d843e1e48e1c7cb93bb2e90055394a42334a9ecec7b61",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001000/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e9b33dece1225a41804b54b4d6539af3a0af850f3e42cac2e6209b6a7b79de8a",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001000/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1488d0ea6509e492fb857133cdc7d187345ce2f48e9621a678028c0729b276de",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001000/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1aa7a904d351bce7e22f38ce19468233d1a0b4692d45cec529cdbd61d80e6f57",
+      "bytes": 4090
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000050/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3840d9235012905ad0f00c3aabba9ee661719b61019e51887fdbe28c447a4167",
+      "bytes": 945
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000050/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e8a8cc16db18d1cc85d740e8aeb78a865861e4b2b6fa2ad8329ac1c50518b7c7",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000050/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "64a1c3cab0e526fd6047a67fa4645cebab049fcff653d8ac8eefc93b41551828",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000050/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3ab92901c78b37a5afd4f65603966d6cc7fb886490eab8c36989990b89a2a063",
+      "bytes": 3874
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001350/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c470382d97b856aa02bfa73ca66c7a172ca70154c0799435bc267b0da08452d8",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001350/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c79fc190c680a39d068263389483208db90721eb408bcc3dcd2497754e7c5762",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001350/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "83bd75ef10112cf9ca9058a9836ebc132f1df020b2a4b3ce165f96375b369773",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001350/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7add741b74123c8a3f517ae40802ecba574bcbea67c5afe767f1f33450143c6f",
+      "bytes": 4092
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000550/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "864cb96fa5bcf21059e300d6c60e5aacacee6f0f6e0f5f3b778a4905d105dd61",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000550/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "db1ed0aa46e8c38c3822c6710bc686e49fe2057012546ad8c2c1cbc7bcdb3d33",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000550/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5402d819ac2a50b2ba999b839bb439a9011bf8d11716a3e862ea778c1be7b3e9",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000550/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c1e3be0acdb4b5aa57b2ba1c3971a04777204af2f379d677f731dfed1b4363da",
+      "bytes": 4086
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001250/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c0a556749ba89f858544bf5e89250e9389cb130d8f0397ea44435741e66f6e2e",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001250/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3a8a1af72d0dae306eee3d985fc2beadd7e4b2a5f4663dd8a468421941c9850b",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001250/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1507192e9fca10d033af2179eaf7a716d0dd0d5bc7021672f6f190c156a943e1",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001250/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "492ed898855780f387e51abe269b9ab4bd7ad18496ccbbba706553bb67ab5547",
+      "bytes": 4089
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000950/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e4bc34c9b5dd90b06fb376fd00af2183d63157de2ffe599490575e073a7d7bcb",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000950/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "41965d92a023bc1ff4e37bfbc03d9f3cc84e9208b9e58dadc628b7016abc1787",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000950/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3f6aeeb0e5087041efe2d2a357ea6578eba1f965b595b42802ade760bfae70d0",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000950/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6ad6f649fb626501cea3524b332d6ed204544145e888102edccdd7e1312b08ca",
+      "bytes": 4086
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000450/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d20a213fa4eed31875a57021b5b7a5590448ca909ad43a0c175952deeaaa3cd0",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000450/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "583e8f7c83581de03accf3345aa880ec0392ac5285ec49ff7d0bec309452b77d",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000450/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "fcdcf9acad19eba19a55c9b58072a1b342328027ac56afdfd650557ecde8dce2",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000450/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c36f6e1d550be05cefc506de5db445b44025172b4bb4b58c50d3df31ed34052b",
+      "bytes": 4086
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000700/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "01a5d5847e6a4b5f1ed77649cb5ca516b3381c4c1b9ac3e86208744aff4dd3a1",
+      "bytes": 1167
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000700/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6a18e5383b40a662064a155e75fa1a2e35dd9c884ce00cc2a9edef400f9c8bab",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000700/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "bd3b9a31fc2ff6fa5a035fb42639661649e08b37fe79aaa9810f97952d5d7224",
+      "bytes": 1168
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000700/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8cd570e3912767e3ebff4960b001abcd6520d2943b8233172e48b1c9f8f472db",
+      "bytes": 4085
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001450/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "70bbf831d93a6d1a7a8c6ad54fd5ac17058e17cd4f6cb6c201a8d1b5c7989eb4",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001450/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "09f0019384f922eb99812e66e2e4a75fa4012c43fba935d9459036a472e877d8",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001450/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "42f83b2b27d933a9d54b650805c4569d9f8645c980a716f2841076d518cdcb16",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001450/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6de11ee3a892b71e35dceb8111e500d819e37c17fee2b7490f630ad408f00f4a",
+      "bytes": 4089
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000900/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6958252de5a106c6cfe61a8bd479981691f81e09d110751322e64102d5cbe8ec",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000900/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "affa98104ed0f8bef25323dc5af8acab2a58930e98dd236cf467c1589c78ad57",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000900/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "601163d21cb7fb032cf1fa841bd6c9068e13885d19c9fe735115b62ad6efc411",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000900/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0102cc40ae6dc22d75b9932216842ac7ed382711f51530f220f3aca7fbf8e1c4",
+      "bytes": 4086
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000800/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "df7837591515632c4dd8f82df403310f5609c67a854b2b3b588796a967a74431",
+      "bytes": 1166
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000800/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "521179288637d8600f3883c2d22b1cb913879b330fa4c6af5e7e0e56b1b373c3",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000800/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "26986132ef8138bb967254afceaae1c1a1f8d7838005bcb11fbf88e6cf0d7921",
+      "bytes": 1167
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000800/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6bcb27ee6cde20b15ccc59e7454fb25ab6add38ef4e5fc2f09963338c359c98d",
+      "bytes": 4083
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001100/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "24f585f45be06548503b05746c7fd308932371ec570df8fed2f8f3c08c04ddaf",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001100/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "43f4b3a4b894412a0cb141c939e2f3a6dbd1f37ee6d8c64a14c0452a8821c7b4",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001100/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "df70d8fc78133466e5d464e39a579b8dfa8aec795810ea46686c93844e5fff66",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001100/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "53903f8d38920c80590b999bcb9049a3768e4ff157f456b34c5d40a9224a1dc0",
+      "bytes": 4087
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000150/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a4557ab7370b3e19f24f371a1cf8f9ef6a5bef3f585852d51beed82ed320019a",
+      "bytes": 947
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000150/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f6bc261fc07d1100f300008f34e27e65ef17d90c5ad2593950232df4d5980e51",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000150/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b2c2deae8daac2936f3e61788703c9c4d5d5b2872e6d19f8d61642dd58454d1a",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000150/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "073ba79d9bc999eec6c102e3dd8a8708607592a934a17cedeeb7f2afafbed1b8",
+      "bytes": 3878
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001300/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "924dd8fea23cb67046b7696519ef42c4bdc50c4eb494ccd545d594e0f5015e4b",
+      "bytes": 1168
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001300/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5c3fcfe05e4d49daafa121788fbcbd9c182f89ff9c7b24795112b0a3e5fc137e",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001300/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a1a644c860696b5cbb4ee5c32c5ecf2a723f957f6deb703d5fed7f388e3ef73a",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001300/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "002fd6b115e1507bce82aa06823d8b7444e065c0571d7379d0f7e675813f59fd",
+      "bytes": 4086
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001200/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c41bbe877bd58089418c61299013cc79ed2b119c3e78b0894018a649559865e2",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001200/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7827f84b887ccd51260020ca898d9ea73af60174c391d5f73c649fce1795ffb7",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001200/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7e090bff3d89c6e18c5b07c309e634ec1f6f8e8e3b0510657076cb1c47d3a153",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001200/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "fde272cf8ba861b5bc3efd4add805af8d2228c0ac7ea3b3436d0610fe9680b26",
+      "bytes": 4090
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001050/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "ff69dad2f6c8166189fa229d30f70568982cbf163fa174d44fed4324491f7e57",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001050/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1728229e7db6daa16d148a1f1e9fd8ee7d88db51abcf2ff0cdb27d6ea4433ae6",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001050/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "77f1c5f42cc96f4d364083cf4dca8458cdefbe5a32481abd3af19fd9a7c24f8a",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001050/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8c6c4f2ebd44a2d60aa0415928e6af938340aa750c650ef50c06f7d785bb1ec9",
+      "bytes": 4087
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000200/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "11a2ec551a96e585757739098ec587dd82d9a22f26c06a6b789e247f0bf9d77a",
+      "bytes": 947
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000200/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5c0575ba67285e1fe95a6fa8502ec9cab644d210fbb7e7f1caa66a344b8e0b24",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000200/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "dd34922d090253f010f9f7067b761baef0dbf40715347da785417225f47939ee",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000200/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7d4aaa8f56cbea99cba316efccb4097c76e8197934d51df39036e33379daebfa",
+      "bytes": 3878
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000400/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7c0175ebabbedd6a23ae14ba264bc44b38e80c64485a22da324de950ab5ffc6d",
+      "bytes": 1160
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000400/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "604e52ab776107829b95bb2a68e7228ffdc6c0d0e78decf172667c42faa26620",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000400/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "eedb9d6fb74c6f0898769974ba66fc7b857b6eb20558c2f21004886caa166385",
+      "bytes": 1161
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000400/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "33154cf172edc06b4688d850c9eba7d826f4a9c6d4191963bb7700492983cb52",
+      "bytes": 4075
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000100/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6e159e33eefa41c1b00f8fe0449b8a4e3570cd8f3ebcc2843bc1d02220566e3f",
+      "bytes": 946
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000100/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "003174930f3521f54e74fd3f6dba7969288c2fccd6ef08dd1a9098c9b83cf248",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000100/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "267215d13e469820e20ced62ddac39593bd88753efa53331b8ed8c4d72ec75e4",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000100/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0866619250cbe84fea80d03070cefe4c7aada9ab7303c7e1d743fd3e64184392",
+      "bytes": 3876
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001400/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "ae24357573fb934d622b2991b2905f4d4326f31f089089991ca773710d1512c4",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001400/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "554a5f2e88a8f992b2f9cde2dcee101a4ae21811f659e48d92e565da2d1319d6",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001400/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a98f8e24beeb3bfe29309633b2004aa5e7537cadf4838de23fbb717cd914f896",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001400/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "90a44f76fe3d4a75a49cf8f206a35cbb5295208de0eaffa2e8914db113323dce",
+      "bytes": 4087
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001150/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "317a7c5dd22ecd78b9751a62d0c57a557effaeaeca7ff07c5ceb1b8c324a3388",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001150/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "14b11f8eaadfec5743edbf744b4c161f66ab02b7d54a50e570aab2707f4a3747",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001150/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7384db4946f7550337f3bdcd38e9a3c8a94c5ccf53279ff32cdd8ed2caafeec1",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration001150/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7e4825ba3668fa3fe45b305aceed0f84241e42d1be3dd315f86ebf98e44088a3",
+      "bytes": 4091
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000850/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "ec6cab5b5c4ebf2237ac3805889ffa5723ff0adf2ddd00618e10e8361c28d1c8",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000850/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "cfc304debe3c91865f6eeb741ca2a8417ef0bfbc34c84263ebf777f674cf00d0",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000850/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c1cfcd6d58cb0eebaa070df24fb1554978f9c520b91fa2483e0fe9e42940233e",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000850/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "4ca3ed8ca09b35e0400d84e4bb92e7773194076174362eb8e2cf40a343040a8a",
+      "bytes": 4089
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000650/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "807608cbab089a1add2a8e0f6f07ea5abcf6952bde12907a6b80211ff2466e0f",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000650/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "716087edbd297807849df6b1e9ddf9843bcb0cfddf406f4f10c8dfc95e3811cd",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000650/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3beac76e5170897f2ed042898a8bc20d646007e4777c5c51efa93f6ba55d665c",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000650/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "666864e610210d2d3e4051432fc2c921673c0f77afb5ef06ef1f687e7609c3e1",
+      "bytes": 4088
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000750/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b96f4779c9acf41ea9e3e737fb1d9b5fd1c91e502914c94d5a5c5af6fb7295d0",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000750/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "20046449293fd733c2cc4f3f04b1f824a5d7c6e3a789186d75e8b0a9ff383993",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000750/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0c861d76d80d883a7685bd2ca262b49d9c93747c3a57fe59a270569476f2b9d7",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000750/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d9363bf6b4cd9d9de042060b8dcf957a7716fa1e82d132263635417e55562bd3",
+      "bytes": 4090
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000250/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a8f475459b3c593be1f9da10d23e7439bcaaba3bd3c19936e3206964de5873de",
+      "bytes": 940
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000250/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "eaf37581d1e6aa35929f9abecce0fffd81320dadf2a746a7d40772edfbdb4bc3",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000250/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3b051fe32ba4f30b2475f5424e3c065b42c743ec03a34d6baf9b3cb220681d0f",
+      "bytes": 1166
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000250/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e90fc88fe9499e3f908bd08c713478d309ae61965248fcac094d6bd3eb41d735",
+      "bytes": 3867
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000300/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d1e352d6aa6f6e6389cd35b4fa86b28f1dd8b418461a1c082c3ad71c88a8a338",
+      "bytes": 947
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000300/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b5837d7420b6c0cd343d07b988a241f5db0e7cbd3deb514e678be84eb7f73677",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000300/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6e1d6dc39f03e4aee6de9a4d67a73096267efae4e8cc6028056ad39e04d145a0",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supertrack-fast/flight-01a-ellipse/seed0/iteration000300/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a5f36a32a7569de899046026b58f877507b1a38e8e8b4cc2cfb834274b6f7f49",
+      "bytes": 3878
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000350/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b8076f9e8cd6c9650288019fc6cf1a581c0b2fa8a7a592569824a988f544a549",
+      "bytes": 1099
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000350/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f130f6eb937c3a815cae56bdd66b68b0bc750eba3b2c53ffa98b90617715d70f",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000350/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "35d261000d74c728ec46b84390c9bc6b8ab6aded61d106278f0c52c1e81beeb4",
+      "bytes": 1100
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000350/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f69443458885db3b1c3e496c209dbf620e3a5707679c2179bae06d56a85570f5",
+      "bytes": 4010
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000600/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f100795dc936e88c975e9c4109ebece6549feea8c2d0cc94d37900f540ddc0b2",
+      "bytes": 1164
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000600/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1dfe2ffe01dbda384c88eab3f5396fa217b92c62038281564a8a6929cf37991c",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000600/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "880aed2789b478e553db1384f6ebfb9b3a7f1fae38f87b839a86a7af6291105b",
+      "bytes": 1165
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000600/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "ac6db68e03cbd299c1b5150e14dd235eaa656ea5ccb101dbdcf9999ab05875ea",
+      "bytes": 4072
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000500/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d7a449ee79e2b638e31285c8b42fc95ac06f65cdb533a49fcaee66e76b211786",
+      "bytes": 1162
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000500/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "414c2576d72a81f85d5cc94b02ad28de9330ed4ce90e60b6751db99658ef9ed2",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000500/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9a4c177480035579ea17d9c7e9b93093e419239ae65d5f82a5a9ff3e641df594",
+      "bytes": 1163
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000500/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "46bd66cafb210dee9bb3316db9b3f5d54ec2df057b552559dc359732215c9f98",
+      "bytes": 4070
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001500/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3f525b0d5432e3e512ee2aabc1a3cd5d57df7f4184e5f5c2a018f3e4a5c825f1",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001500/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "08a3d0d186dbfc0af09055fa8b498f52e976b88394655e3ff1e7eca18ea40635",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001500/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8166fd712fba6aa6fee5e797a286530e3a66ee1d4387775cd6537b6f8540ebff",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001500/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d44f47ac06b0d89cf85c5b09b3531566dd52608c10eb745d4ae60d6af9c4fd6e",
+      "bytes": 4083
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001000/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b54a22e94e595f900115824bf055da5fb1cbc8a5fb199dd38193b45f7006da7a",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001000/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2441435f1e312abb0ddf0f9d2369444e857ed59884b415cfb87e2925ac2860ce",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001000/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "227c4a5e60abfff51c4c2cc0429a44057b793265e64c852e8ce55204c6e06701",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001000/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1036544436a88b4904d918e2eb436ae1f8885c3fa7f86c33a563d93eeb700e06",
+      "bytes": 4081
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000050/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "bc82ac1e9362213b27a88482696c995419bc773b434b3b6790e7e645c9fa3a4d",
+      "bytes": 946
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000050/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "fb477ad5c06252f7cffe7a7fde717f0da0d57e3d418d97819fcd331200666cb8",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000050/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "05969130eeecd02af4040a0642b8648f0ea242036c6925525694cecffa0f3476",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000050/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8519c0d114b35570f7651e17876d347a687ed5c28ce137b4b49031f37edbd422",
+      "bytes": 3866
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001350/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "04c3a6fe56ff6342fb60a19985630d2a394ce3f239e3ccf1698b9035fa1c1dee",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001350/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0cc917d4830230917b83429729222ec01ad04222871a0df24a72c0cc834a348e",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001350/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "dd59cd337fc20c8e7ef9d42ef03ce8caff3f3cd1c4f87dd1bb08653563c15953",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001350/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "207f853cc3b6458beaf39963564074897a7752c606e580cec472c4dee36b052f",
+      "bytes": 4084
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000550/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e9ca12e91eea04ddcd472b2636d02de64d5ea07cf56d7a5834168a0ddda6c2f5",
+      "bytes": 1165
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000550/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b3548021ee5a0fdc8b4d0227bf639cc9b08a856924ee91ce1d88c373e9693669",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000550/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c0327f1e0304caf5d6838c54aa3dbbdd81eaed58394abba906051e20a5dd283b",
+      "bytes": 1166
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000550/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8d85919807af61cbab418bae8db84dc80f920a457ac989b36f5566ca872ed23e",
+      "bytes": 4073
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001250/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8092255033e9824a3c5ea7e2103f03a8c22dcd6cec9e52d7e14571e2b4685879",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001250/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "dca72edaba132a34ae3b99387f93ac639fbb2039f1531d4935f66200309748d0",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001250/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "ba6ddf52d58fbed136c14818d21cdd913717671537d7d6b8eb4e375c4db6a17a",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001250/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "6c1e8c68a71baf2f0491ca6b322d8436491d60cc66f007e6d1ff7a537a34f645",
+      "bytes": 4082
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000950/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e5a55a2ca39e47af280091416ffb597d75ac245629fb325967dd01b6135d8ff0",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000950/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9d15dc5049f593d0e5a39baa5b1db406f832c8b9c12d1fc0d4c21500e82b7c40",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000950/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a52a619de7a28ea13c408282240a7fb63f6cd63c69cd55b5728de583343ee49f",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000950/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "08eb70246e1b0acd8552ae226ff557ba12b3756b5c8db4604766bb6d6e364b53",
+      "bytes": 4077
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000450/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c478159b7214a4467029e44904ab07a7bbf61c22f9d54fafc72d0ab4552225de",
+      "bytes": 1165
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000450/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "89109cd03507b265dda39ed803acd1b23b43922b71c2c0554b96cda1cb21745e",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000450/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2e6fe81f72b430670f804f1d9b5a17d53c09fa3743da808d94cb1eb8974de035",
+      "bytes": 1166
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000450/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2e02e5acc30d874f306f197b6022080a09846fe890f69fb14f50362c88c0deb3",
+      "bytes": 4071
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000700/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "339f8675676f6ebfdd68bdcadb9cdc25cf4a1be9f11a6ab00e96dedfcc496e0a",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000700/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "cecbbc12744141152cd33ffb5f360d8858eb657b3bbe8eed8f8c2dc28f05586f",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000700/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "81602ddd497a62ef66b525b17a2429234ce2777d3d9467a8479c2bf248ee5f0c",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000700/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3897c051a3b031b76c98357c9bc8f043b2d38d0f9b86a34c6454fab4599e4fdf",
+      "bytes": 4077
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001450/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5d48525e32720b3aad7a19b589fce2e1b0464a4a3bc55f4fd9fd67affd241904",
+      "bytes": 1178
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001450/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "adcc65748315ee2da6f1664f1e65c324d74c86a8c6d6f3f962775d6d174daf89",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001450/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "beecceba0dee4af8a8093caad3274dba113c6ad4cecc408a782576790bd69158",
+      "bytes": 1179
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001450/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5bf2772fde64059cf92ad5141e94bc2f98b5cc068f9d2f266234138f13efd037",
+      "bytes": 4088
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000900/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "4f133ac08e8a00acb590682a39ce80267ac88383eda9fed1d8ebec6835de9896",
+      "bytes": 1168
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000900/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "301a8eb658a27dde793f26cfc921bb3f21ff298e0aae949d45c9ee84993b9634",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000900/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "52025efd867a8cfaf713c2809a306eb190cf4ecb536a64325ee7795c41e844e6",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000900/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "201a2ed37eb60943f038218ff753ac61019644de795d31892b1e1adff0b62989",
+      "bytes": 4076
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000800/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7e1bcd212a06fd29020683200a39b3fb5ceed2b3167739e6592ad4122d78df1c",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000800/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "3f51fa65b3c8dd8c1aee604510ff359c53bcdfeed042672358d75ba8138fe1c4",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000800/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "27c3e79ad800b48aa77a26a3dbe2d9f9f46f6ef1df771602dbf38b7b4b713c59",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000800/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5f47924e16003b64446246877fb875796dfccd2e75b755ad584b14ed57711227",
+      "bytes": 4080
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001100/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7cf54f880b0cd90e548b36dc6411c68c144975a9f2e6b80cf2d665500210580f",
+      "bytes": 1169
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001100/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7f1eedc884b942e6b12d5480524a1913a03afe486fd0c2a478cdde9fa35386da",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001100/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "562033d4f933c2acb8ab3aaa1a5ec3580c72bc751e00292e6ed1c20c135ccaa7",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001100/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "82fe369c6e7aef198b89526b781d437710136ac6f3177999bcce410d4957f55a",
+      "bytes": 4077
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000150/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "427593f176de75a71bb75366ca7bd80dd33ffe2272d5f1946916d5e92203800c",
+      "bytes": 947
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000150/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f9ccbb878670f7b65c9aaafa6e454a752d145d4e292d4804063d42ed7e33eb3d",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000150/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "cbfa8ec2c804aaa00b22fd430bb72f9e01a62d0904ba949e85a954335f746176",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000150/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "921780a138e003666835e58af42d0a9e732b84d105b380b3ef08c15403516ce5",
+      "bytes": 3869
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001300/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b2fe4ad38d461bfbd9a19355b09d93781b3a7a563167fc1f855ef5783029f906",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001300/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "657250c69be35ccb3f2f5548e601670a4ce519b39663fb4f401bc4539643d166",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001300/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0de8486a9d2a019ea744b243089df2d73018bbcbb01b5b3da1b4ab2a5431881d",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001300/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "504ccf7fc6234ca1f2c63125f8920ab664b5542baf7ceb7d082ede61f8e9e612",
+      "bytes": 4084
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001200/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9c01ff2c72b22dab607c8164b74786ac2902561024288961b92a327e261cba55",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001200/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "764fbeef59666282216ce12f9bdb7be1fbf2fb4425cf7272e14df7c1d2d3705c",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001200/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "802d21a7bb831bb8e2e3c3f5d053e59a91d19ae1e4d556a1bbab95eefc850484",
+      "bytes": 1174
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001200/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "07407724da0056df8e93de505d43fde965ef5c62f3b11546ac125ced95b003df",
+      "bytes": 4083
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001050/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "4fbe3c10383015085c48c1c7084a5a772cfabffc91edf46cf5242c452b5b413f",
+      "bytes": 1175
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001050/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2716b904335cbcea24fab173bb16bc62fe2492cb3dc9c6969f9a445019679681",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001050/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "1ab084e5bd76882cdc347bed6ef6eab76778f40f8694e225aa77b8beba16ece6",
+      "bytes": 1176
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001050/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d9a86f647f2f31d7917343ff90e5ca9968160111c99e99683b388e1cf8a57859",
+      "bytes": 4084
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000200/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "4019872103a295b53e6cda4248863e68a83fc087758484210af7625fc0d12476",
+      "bytes": 947
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000200/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "aca0b7375ddf01308d6695972eb0fa31f9d0eb851eef736d2437e98e718396b3",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000200/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8c16fdb6e692b38e3336e088be2491e330879a33eca78199c4547c3502f1946b",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000200/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b704007958f0649662d7c3e261c4e0c3a5d55ae1db185d18b56ea2ad33cc6392",
+      "bytes": 3869
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000400/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c66b043d5ed9fd9d292c5f14a02fd7a52f6d5695b1e44e62d3eed49f8e2ba5b7",
+      "bytes": 1165
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000400/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2f78b623ba9d8c16fd812f349d8cb9b504f8f5440f41d7c9c9a9ced8765d43b3",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000400/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "d641f2260544c5f4e1d04501cb025429db624eb77a2bd67bc4c97510597c874a",
+      "bytes": 1166
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000400/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5dc7fd7ac78c347ab3a619bd991119bf2ce01e96a0d83796eddabbb5ca37891d",
+      "bytes": 4071
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000100/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e463fada6eb38ca108c2a0e02588bd5776f0a0b5fbb115b49fbf71d626774106",
+      "bytes": 946
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000100/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e16fc52ddf737d62e3d292f15d6e57ddd2c79f02f7cc80036f724d594df4c698",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000100/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c2493162e905990931da41355a19b47f47a5cd8c7f21adb78f65871a0ccd6ba6",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000100/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2c0e7211e6ac00ad5c147f1497b8677ac46ae866bd7dad61a2257e74867cb3cb",
+      "bytes": 3867
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001400/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "7bf20e21e6f2259ccf358eed573d45cebc9f33b61382f9323292f62d25ed27b3",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001400/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8b7c3b22d5446af2f502f8bac9d274d5b7a6acfcdf9a1a494beb35a02dba1362",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001400/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9f111e5f4dd78a941a3fd79bb4cefcb71e8515f1a4da5862ba10e877b40b7a4f",
+      "bytes": 1173
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001400/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "5f4b99550781303b6a7c2278950e57fc4b8b188412fee39098b94817c946affb",
+      "bytes": 4081
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001150/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "332c00aea8c0c934102b8ae73c3e3ddfe8a9cd0ac96712bb0f067e8e6c2bd555",
+      "bytes": 1176
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001150/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "63a891225343e523dadd59490274885a5a5016d465604356c1ae92d7ff3f2625",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001150/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "a8060c178f7316f5c8c062a8dec3d5d89ceb7dab85b3fa9cf888843a9e8e76ae",
+      "bytes": 1177
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration001150/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c73ef9e5b4c8e4a76b3b915722e1c5025155d49bd0f285f84ffcc11d7e15e902",
+      "bytes": 4085
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000850/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "9f933c98f46daa7b9ed2871084e1f67c7f2a1c7586ef44159577460ec5df0813",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000850/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "2b15b9b4cfbc2e9974868714a3f86045bdf184ee7fde63eb2c5df73525a1d6ec",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000850/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "20b1018a7c2a54eb1613423c46a34b537c0a95104b8201f2b19299b4af0ef875",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000850/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "befaf17e0c8b125d5a579afaf5f24aee3ee6f59fe3632da2df11cb4cbc12fb39",
+      "bytes": 4077
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000650/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "4e3981e3a6a59f9a0207d4a2d6c80a42076f7f7bc2f53652425dd583df1b71e9",
+      "bytes": 1163
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000650/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b667c66652ae19eaad731a72bde633bbf0acf815ba842e05394ed2658bdce7c0",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000650/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "f0f080a2538a4b24100b1a2fc2c173f3dffde6b867df7b66f41370425b5e4041",
+      "bytes": 1164
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000650/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8cb7edc1db7a22f9a1187e22c75858221a714928c49e0274b1c4d5685929d6b0",
+      "bytes": 4070
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000750/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8e14e82e53d0e1dab06ec7ef667b56426a48661322ddcb3e706f205e06ccdb5c",
+      "bytes": 1171
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000750/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "b4eec4d99f34e37df2dd943e30f9bc03b226b8e9feafde7322090a8115342577",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000750/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c6ef8ead03e0b16a1733437e1d5975b9040484ace5bd6b37e58fd3ff140e6355",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000750/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "bb7628b4fc9d904a8a6423d912fce0eab6c28a8ec72c7e6a1d3de1ec9d2bc184",
+      "bytes": 4079
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000250/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e5d1766d6470b9fd1a88637f80b43aa98dad7864c8dd00c1e900f6f965c0f7fe",
+      "bytes": 944
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000250/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "342adbcdd489ead6ddb42f7a744f4623f5bfdc9a7fdc0eba0470c58ef858bd71",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000250/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "8d0d90713df0f1e5b322890fe6967413abe6b1b0947e66d22424da278cc1ac3b",
+      "bytes": 1170
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000250/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "eade847bbba4cb27ffa5dc4d98e63aaa77d9ebf0ca58f3366dd4c490444ada51",
+      "bytes": 3864
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000300/evaluation/metrics.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "c3f0c0d4b01f2041de2d0395ae5c7d35d7640f91dc84be144e05d5ae0fe70406",
+      "bytes": 946
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000300/evaluation/rollout_flight-01a-ellipse.npz": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "88c583714571faf16991437fa21176b69d5f9c4f15261d4a9c6e8c274286afff",
+      "bytes": 286730
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000300/evaluation.stdout.log": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "e19d9b9eb51c81a84ec5d20a34fe00ce542440235c94076402e7ee09758174d3",
+      "bytes": 1172
+    },
+    "sample_efficiency/quadrotor-supermimic-fast/flight-01a-ellipse/seed0/iteration000300/metadata.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "0cd9c93b313f8af7cb402915adb3a392664743643828082056468995164b20c2",
+      "bytes": 3866
+    },
+    "sample_efficiency/evaluation_environment.json": {
+      "archive": "sample-efficiency.tar.gz",
+      "sha256": "033de3f2b92e8634d95f0c4fc4f6eea11d73d2e27038efcda7cf39fde195e47c",
+      "bytes": 501
+    }
+  },
+  "data_files": {
+    "reproduction/data/drone_racing/flight-01a-ellipse.npz": {
+      "sha256": "58dd2ad4c47612992df7a3b1a3b675cd5cfb69522c24385482ae4e374307617e",
+      "bytes": 397644
+    },
+    "reproduction/data/drone_racing/flight-02a-ellipse.npz": {
+      "sha256": "2cddb46844e0e6c511a254f19050aa8ad59f5b90c49b2eaf021fcb6da04ce644",
+      "bytes": 433676
+    },
+    "reproduction/data/drone_racing/flight-03a-ellipse.npz": {
+      "sha256": "b69558ce84caf1d9ce73cccac2cebcfede2469dfbb120334074da2c78fb2dc29",
+      "bytes": 431692
+    },
+    "reproduction/data/drone_racing/flight-04a-ellipse.npz": {
+      "sha256": "7cbfe6fc494ec7d1a46dbc64e16966e38053ce1779a59bbb62aa34fa1a554819",
+      "bytes": 514380
+    },
+    "reproduction/data/drone_racing/flight-05a-ellipse.npz": {
+      "sha256": "11ea5382245d7c7149b328c9d72fe34d41a0cedb7db821cb15ef317412fcb386",
+      "bytes": 411660
+    },
+    "reproduction/data/drone_racing/flight-06a-ellipse.npz": {
+      "sha256": "78c3e09b0fc0431d80064cc260fdad5010b8a5b190ff91bd10360a17a262fc87",
+      "bytes": 447756
+    },
+    "reproduction/data/drone_racing/flight-07a-lemniscate.npz": {
+      "sha256": "faa52b496106fbaf4a2e0714029b4584759cb0bb0542ed3a5c295cc411fc7a7c",
+      "bytes": 545612
+    },
+    "reproduction/data/drone_racing/flight-08a-lemniscate.npz": {
+      "sha256": "0b95b7550bed21a29b841b50b96b710726969a282258e3193ce013c635eeee8c",
+      "bytes": 453772
+    },
+    "reproduction/data/drone_racing/flight-09a-lemniscate.npz": {
+      "sha256": "39bf5f883447fb1894262799a5148c95476175456a4066f46d8d7dace450c4cf",
+      "bytes": 445388
+    },
+    "reproduction/data/drone_racing/flight-10a-lemniscate.npz": {
+      "sha256": "ff761f841bc6114bbd23ef3f89d1b87cd03438454e64baae4b04cd38c155f7fa",
+      "bytes": 488012
+    },
+    "reproduction/data/drone_racing/flight-11a-lemniscate.npz": {
+      "sha256": "316a4fc1f0bb66a4f8de96c7195eef723284ba14ffda42e893d1c7b1db1f9b2d",
+      "bytes": 396172
+    },
+    "reproduction/data/drone_racing/flight-12a-lemniscate.npz": {
+      "sha256": "ec5151a124142bf49412069c750b5f4f71bdf2faa783c8e91f285287abe5d4f0",
+      "bytes": 413452
+    },
+    "reproduction/data/drone_racing/flight-13a-trackRATM.npz": {
+      "sha256": "50d77406befcc01d6ddb4bc220347d59384c19010cae221e69f61ca7c696840a",
+      "bytes": 818732
+    },
+    "reproduction/data/drone_racing/flight-14a-trackRATM.npz": {
+      "sha256": "b47ade1994e8c2134b2fa813dfddd4d04a418089185be512a78fd758d3d293f2",
+      "bytes": 840492
+    },
+    "reproduction/data/drone_racing/flight-15a-trackRATM.npz": {
+      "sha256": "b6d150035a3dc46043c20e4c6893e3fa890c57aef05abca6922ca3b3c7192510",
+      "bytes": 793580
+    },
+    "reproduction/data/drone_racing/flight-16a-trackRATM.npz": {
+      "sha256": "7d2cc9defc46f073e820cdce91da8f319e0218a324a7355363cbd06f1afdc573",
+      "bytes": 794924
+    },
+    "reproduction/data/drone_racing/flight-17a-trackRATM.npz": {
+      "sha256": "97037fbecba3a8048c088498f9ae35a3b77db2431723cd5b4e64bec93d566545",
+      "bytes": 800172
+    },
+    "reproduction/data/drone_racing/flight-18a-trackRATM.npz": {
+      "sha256": "1c81cef7588fadf117965903c5b39c182587059689f412b34a19a80ef8ac220a",
+      "bytes": 852844
+    },
+    "reproduction/data/drone_racing/provenance.json": {
+      "sha256": "0ccf8a75ca92062b6c82363c4aedcb353fc9f1f1fae99670dc4799d43b6b7e26",
+      "bytes": 3323
+    }
+  },
+  "upstream_source_sha256": {
+    "pyproject.toml": "720ce3cb0125cc55e2bc99ba5c48329f065f15f4ccf300b7f38480876d7f3cb2",
+    "ndm_gym/train_quadrotor.py": "1bf16f784628a9d0f2736ed25bcf43a73971e33d835f39e4fd7e7500979e7746",
+    "ndm_gym/evaluate_quadrotor.py": "bd0a26e59c609f901105fcb22c9c4018b4224ce62c7b3e960aeb39de9148ce31",
+    "ndm_gym/train.py": "87a870d48e0bc5d63df6c9508dbea4f8d2477f3155c9c0154d54438418786d30",
+    "ndm_gym/configs.py": "685b0868a2f6e696380cf0f8333e4e470141976729951274b47df09d83c71589",
+    "ndm_gym/buffer.py": "494a332cacd93db50441913ae6eb92d462a28c746d7967568d6ca48a000bd960",
+    "ndm_gym/algos/quadrotor_algos.py": "2ac63633f52a1963eb6a6ab375c3015b53e09822896e9f9455076d905a1ea3d8",
+    "ndm_gym/algos/hand_fast.py": "125c2f08deff2e4a40883dbcb123c1c1499fd35e1288fca3fdb49f384735f225",
+    "ndm_gym/algos/common.py": "4db4b276f75c23a69227fcc065928f8a24621a4a46d4b986e5f119becfcccaf9",
+    "ndm_gym/algos/blinkmimic.py": "58dea543cd46043b49c434d83cf8f916a00af7e07e503e0c7f97aaf44eac72bb",
+    "ndm_gym/algos/supertrack.py": "503baa73254c02b6b57e293ec8a48fe0f81f4428c9f07d1d66c42ef73f66e972",
+    "ndm_gym/policies/quadrotor_policy.py": "44096dd65ed02020029dd34c39f7022ab4645715f93170167acd5f229dd057d6",
+    "ndm_gym/policies/critic.py": "f949aff5db4fe7430d22cef05526da5565f34a49369731b8f3d8bb29c0d1caa9",
+    "ndm_gym/worldmodels/quadrotor.py": "1de5c50c7b90c184eba000a8ec61278827a99015027c7035e3a4e70fbb779415",
+    "ndm_gym/tasks/quadrotor_tracking.py": "38e8032fe651fb305bea4716e8cb773f9a738f59359a15c2ae72daf5260119aa",
+    "ndm_gym/robots/quadrotor.py": "6900867db52f90cbd8dda72d717b0ba87f286c9f41fe209238955f7c6a490735",
+    "ndm_gym/sim/rigid/quadrotor_sim.py": "a77ca8eb25b0aa6fb2e1379a1a16e5484d27fa2e4612735ec5d4df9322f60d9f",
+    "ndm_gym/motion/sources/drone_racing.py": "da0b1954fa6a33a79dd3118188f61bdd8b51891f5609d349ac73e752b3908d67",
+    "ndm_gym/core/normalizer.py": "a143399657f44f9ca4020607425bf5c07f83f57469f7b16febc0a2da340d5984",
+    "ndm_gym/core/nets.py": "0c263b92ae1eb352c9bfcf6b955ffe5099bae6afe086f5a5940a470d995621f7",
+    "ndm_gym/core/rotations.py": "2e0c36a09223dea8b49623de8c124043a0e3952bbd45351cef0989c1be6b757d",
+    "ndm_gym/wmbench/speed_quadrotor.py": "0c90a93f895cebbde1e3a24040813317f22432fc1009d18307f678669526d732",
+    "tools/download_drone_racing.py": "32ee5574a7e74627ab1126b7f8735142bc2afb1a662ef05e12c304f6227cfe8a",
+    "benchmarks/quadrotor_racing_tracking/time_to.sh": "c835e814eaf58ac7780411625560438ed0839c84ab749871401f2f8ffd148233",
+    "benchmarks/quadrotor_racing_tracking/results.md": "f089662ef6047fcafa739e907f3960f5320c5d4a9416c83afb8416db6935da18"
+  }
+}

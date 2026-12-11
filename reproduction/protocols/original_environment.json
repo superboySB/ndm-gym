@@ -1,0 +1,30 @@
+{
+  "derived_from_archive": "native/quadrotor-supertrack-fast/flight-01a-ellipse/seed0-r1/metadata.json",
+  "derivation": "Portable extract; historical image tag and executable paths remain only in immutable raw provenance.",
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.11.0+cu126",
+    "numpy": "2.3.5",
+    "mujoco": "3.15.0",
+    "mujoco-warp": "3.15.0",
+    "warp-lang": "1.17.0+cu12",
+    "triton": "3.6.0",
+    "h5py": "3.15.1"
+  },
+  "cuda": "12.6",
+  "cudnn": 91002,
+  "devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "total_memory_bytes": 16694247424,
+      "capability": [
+        8,
+        9
+      ]
+    }
+  ],
+  "original_image_id": "sha256:03b016509d09cd8ba8831a965b0578643bf10578152e37df75f303cebdf0e438",
+  "base_plot_matplotlib": "3.11.2",
+  "training_image_plot_matplotlib": null
+}

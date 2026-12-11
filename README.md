@@ -18,6 +18,8 @@ NDM Gym trains controllers of physical agents through neural dynamics models (ND
 simulator's transitions. The policy learns by backpropagation through the NDM's imagined rollouts. Batched on a GPU, an
 NDM also steps faster than the physics it learned, so NDMs serve as simulators too ([speed](#-speed)).
 
+> **`reimplementation` 分支的四旋翼复现：** [完整中文 Note](reproduction/NOTE_zh.md) 包含独立 Docker 环境、数据来源、SuperTrack / SuperMimic 的状态与输入输出、训练/评估/测试命令和现有实验结论。原始 checkpoint、配置、评估记录和图表随本分支保存，可在本仓库内核验和重建报告；迁移过程不重新训练或补跑实验。
+
 The algorithms share one pipeline within each task:
 
 - **Unitree G1** (29 DoF; Isaac Lab 3 with MuJoCo-Warp): LAFAN1 motion tracking, two G1s on a two-person clip, HDMI's

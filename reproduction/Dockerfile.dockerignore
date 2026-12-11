@@ -1,0 +1,8 @@
+# Only dependency manifests and entrypoint are Docker build inputs.
+**
+!reproduction/
+!reproduction/requirements.txt
+!reproduction/requirements-plots.txt
+!reproduction/entrypoint.sh
+!reproduction/Dockerfile
+!reproduction/Dockerfile.dockerignore

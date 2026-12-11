@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "f74be5a8284c10dde2dbdd206acd974456430d71",
+  "source": "benchmarks/quadrotor_racing_tracking/results.md",
+  "source_sha256": "f089662ef6047fcafa739e907f3960f5320c5d4a9416c83afb8416db6935da18",
+  "url": "https://github.com/Frank-ZY-Dou/ndm-gym/blob/f74be5a8284c10dde2dbdd206acd974456430d71/benchmarks/quadrotor_racing_tracking/results.md",
+  "scope": "Named accurate configuration, ellipse only; official seeds 0,1,2; final checkpoint; 256 starts eval seed0. Transcribed from the hash-verified source table.",
+  "hardware": "NVIDIA A100 40GB SXM4",
+  "ellipse_accurate": {
+    "supertrack": {
+      "position_mean_mm": 3.06,
+      "position_sample_sd_mm": 0.01,
+      "trainer_mean_min": 13.2,
+      "trainer_sample_sd_min": 0.0
+    },
+    "supermimic": {
+      "position_mean_mm": 5.71,
+      "position_sample_sd_mm": 0.15,
+      "trainer_mean_min": 17.6,
+      "trainer_sample_sd_min": 0.0
+    }
+  }
+}

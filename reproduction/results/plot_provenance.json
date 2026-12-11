@@ -1,0 +1,18 @@
+{
+  "source": "reproduction/results/summary.json",
+  "source_sha256": "0a142bc3549693341b072578d6e2a307f128c2d5507359e13acc63ba3befc3cd",
+  "plotter_sha256": "f3e6ae174e40e3ba21712d00c5f570c284aa974ce3f1c6dfd65edcbd1f9b744a",
+  "matplotlib": "3.11.2",
+  "numpy": "2.3.5",
+  "definition": "Existing sixty official checkpoint evaluations only; no interpolation, new training or evaluation.",
+  "outputs": [
+    {
+      "path": "reproduction/results/sample_efficiency.svg",
+      "sha256": "c0370845c545088c85e8c7b2f95ddf988954b0f86d8d28dfcaca79b7c3a3c081"
+    },
+    {
+      "path": "reproduction/results/sample_efficiency.png",
+      "sha256": "0a5d72959451dd0b1e1f68d2f45f7a1b03ea0de93d7b3c4b71995cdf1166231a"
+    }
+  ]
+}

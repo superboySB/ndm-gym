@@ -1,0 +1,84 @@
+{
+  "release": "https://github.com/tii-racing/drone-racing-dataset/releases/download/v3.0.0",
+  "source_sha256": "32ee5574a7e74627ab1126b7f8735142bc2afb1a662ef05e12c304f6227cfe8a",
+  "verified_release_parts": {
+    "autonomous_zipchunk01": "a8a00356bb68d72760e7492cfad5c96db8d12d0d69f609c393183fccde8bb829",
+    "autonomous_zipchunk02": "1686d7873c7a83d3bcbc190bf7742269389a5c8336e38637550e3f2fcd479dca",
+    "autonomous_zipchunk03": "e5b4ce331dfb4c670f00a9ae009e00b42c8eb7bbf461a034e6790473b21eeeb8"
+  },
+  "verification": "Unmodified official downloader exited 0 after checking every archive part and converting all 18 flights; archive removed by downloader.",
+  "flights": {
+    "flight-01a-ellipse.npz": {
+      "sha256": "58dd2ad4c47612992df7a3b1a3b675cd5cfb69522c24385482ae4e374307617e",
+      "bytes": 397644
+    },
+    "flight-02a-ellipse.npz": {
+      "sha256": "2cddb46844e0e6c511a254f19050aa8ad59f5b90c49b2eaf021fcb6da04ce644",
+      "bytes": 433676
+    },
+    "flight-03a-ellipse.npz": {
+      "sha256": "b69558ce84caf1d9ce73cccac2cebcfede2469dfbb120334074da2c78fb2dc29",
+      "bytes": 431692
+    },
+    "flight-04a-ellipse.npz": {
+      "sha256": "7cbfe6fc494ec7d1a46dbc64e16966e38053ce1779a59bbb62aa34fa1a554819",
+      "bytes": 514380
+    },
+    "flight-05a-ellipse.npz": {
+      "sha256": "11ea5382245d7c7149b328c9d72fe34d41a0cedb7db821cb15ef317412fcb386",
+      "bytes": 411660
+    },
+    "flight-06a-ellipse.npz": {
+      "sha256": "78c3e09b0fc0431d80064cc260fdad5010b8a5b190ff91bd10360a17a262fc87",
+      "bytes": 447756
+    },
+    "flight-07a-lemniscate.npz": {
+      "sha256": "faa52b496106fbaf4a2e0714029b4584759cb0bb0542ed3a5c295cc411fc7a7c",
+      "bytes": 545612
+    },
+    "flight-08a-lemniscate.npz": {
+      "sha256": "0b95b7550bed21a29b841b50b96b710726969a282258e3193ce013c635eeee8c",
+      "bytes": 453772
+    },
+    "flight-09a-lemniscate.npz": {
+      "sha256": "39bf5f883447fb1894262799a5148c95476175456a4066f46d8d7dace450c4cf",
+      "bytes": 445388
+    },
+    "flight-10a-lemniscate.npz": {
+      "sha256": "ff761f841bc6114bbd23ef3f89d1b87cd03438454e64baae4b04cd38c155f7fa",
+      "bytes": 488012
+    },
+    "flight-11a-lemniscate.npz": {
+      "sha256": "316a4fc1f0bb66a4f8de96c7195eef723284ba14ffda42e893d1c7b1db1f9b2d",
+      "bytes": 396172
+    },
+    "flight-12a-lemniscate.npz": {
+      "sha256": "ec5151a124142bf49412069c750b5f4f71bdf2faa783c8e91f285287abe5d4f0",
+      "bytes": 413452
+    },
+    "flight-13a-trackRATM.npz": {
+      "sha256": "50d77406befcc01d6ddb4bc220347d59384c19010cae221e69f61ca7c696840a",
+      "bytes": 818732
+    },
+    "flight-14a-trackRATM.npz": {
+      "sha256": "b47ade1994e8c2134b2fa813dfddd4d04a418089185be512a78fd758d3d293f2",
+      "bytes": 840492
+    },
+    "flight-15a-trackRATM.npz": {
+      "sha256": "b6d150035a3dc46043c20e4c6893e3fa890c57aef05abca6922ca3b3c7192510",
+      "bytes": 793580
+    },
+    "flight-16a-trackRATM.npz": {
+      "sha256": "7d2cc9defc46f073e820cdce91da8f319e0218a324a7355363cbd06f1afdc573",
+      "bytes": 794924
+    },
+    "flight-17a-trackRATM.npz": {
+      "sha256": "97037fbecba3a8048c088498f9ae35a3b77db2431723cd5b4e64bec93d566545",
+      "bytes": 800172
+    },
+    "flight-18a-trackRATM.npz": {
+      "sha256": "1c81cef7588fadf117965903c5b39c182587059689f412b34a19a80ef8ac220a",
+      "bytes": 852844
+    }
+  }
+}

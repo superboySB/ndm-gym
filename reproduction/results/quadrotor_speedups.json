@@ -1,0 +1,72 @@
+{
+  "kind": "replot_of_published_values_not_a_new_experiment",
+  "source": "benchmarks/quadrotor_racing_tracking/results_a100.md",
+  "source_sha256": "c04d96261bc127cfea89cf725ee4055863fa7674a0f0a18d9fc1b3ce3dc94bcd",
+  "source_url": "https://github.com/superboySB/ndm-gym/blob/f74be5a8284c10dde2dbdd206acd974456430d71/benchmarks/quadrotor_racing_tracking/results_a100.md#the-world-model-as-the-simulator",
+  "original_chart": "docs/media/speedups.webp",
+  "original_chart_sha256": "112256694d1d420a47d2bb3cdd33e39bef0e1f14e39c9b8c85f7a1205fdac248",
+  "settings": {
+    "gpu": "one otherwise idle A100 40GB SXM4",
+    "worlds": 4096,
+    "control_step_ms": 10,
+    "physics_substeps_per_control_step": 4,
+    "checkpoint_training_iterations": 6000,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "model_selection": "contributed study selected configurations, not the later named accurate configurations",
+    "world_model_mlp_hidden": [
+      256,
+      256,
+      256
+    ],
+    "precision": "fp32 weights, TF32 matrix products",
+    "warmup_steps": 50,
+    "additional_warmup_seconds": 2,
+    "timed_steps_per_repeat": 500,
+    "timing_repeats": 5,
+    "aggregation": "median timing per checkpoint, mean and sample SD across training seeds"
+  },
+  "rounding_note": "Throughputs and speedup labels are independently rounded in the published table; do not replace 22.6 by a ratio calculated from rounded 73.7 / 3.27.",
+  "scope": "Forward state-transition inference only. No collection, WM fitting, actor backward, critic update or full training speedup is measured.",
+  "models": [
+    {
+      "algorithm": "SuperTrack",
+      "world_model": "acceleration",
+      "physics_million_world_steps_s": 3.26,
+      "ordinary_million_world_steps_s": 9.02,
+      "fused_layers_million_world_steps_s": 63.9,
+      "fused_layers_sd": 0.18,
+      "fused_kernel_million_world_steps_s": 74.3,
+      "fused_kernel_sd": 0.23,
+      "published_speedup": 22.8,
+      "time_fraction_from_published_speedup": 0.043859649122807015,
+      "ratio_from_rounded_throughputs": 22.791411042944787,
+      "approx_batch_physics_ms_from_rounded_throughput": 1.2564417177914111,
+      "approx_batch_kernel_ms_from_rounded_throughput": 0.0551278600269179
+    },
+    {
+      "algorithm": "SuperMimic",
+      "world_model": "increment",
+      "physics_million_world_steps_s": 3.27,
+      "ordinary_million_world_steps_s": 9.3,
+      "fused_layers_million_world_steps_s": 62.1,
+      "fused_layers_sd": 0.42,
+      "fused_kernel_million_world_steps_s": 73.7,
+      "fused_kernel_sd": 0.7,
+      "published_speedup": 22.6,
+      "time_fraction_from_published_speedup": 0.04424778761061947,
+      "ratio_from_rounded_throughputs": 22.53822629969419,
+      "approx_batch_physics_ms_from_rounded_throughput": 1.2525993883792048,
+      "approx_batch_kernel_ms_from_rounded_throughput": 0.055576662143826325
+    }
+  ],
+  "plot_script_sha256": "4bebffa5478925dd2d2cac75d49da1d3a0f8618ea1d9befb7595eb4fde5cd80c",
+  "plots": {
+    "quadrotor_speedups.svg": "f728bcacfba6f8fa90715b26c3e02221efe21b5f27bc7e7b4d0ea20016ec811c",
+    "quadrotor_speedups.png": "16a94406333fdef374676947553a4f124b191fd384154a7eeb482d50722165eb",
+    "quadrotor_speedups.csv": "e365e165c52659338ae894c6e2801ed54363353e727b3a96bb1efbd06124f9e2"
+  }
+}
