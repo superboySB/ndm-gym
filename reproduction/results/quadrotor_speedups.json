@@ -29,7 +29,7 @@
     "timing_repeats": 5,
     "aggregation": "median timing per checkpoint, mean and sample SD across training seeds"
   },
-  "rounding_note": "Throughputs and speedup labels are independently rounded in the published table; do not replace 22.6 by a ratio calculated from rounded 73.7 / 3.27.",
+  "rounding_note": "The table supplies rounded summaries, not raw timings or the exact ratio aggregation. Preserve the published 22.6 label rather than replacing it with 73.7 / 3.27; the displayed summaries cannot recover the exact ratio.",
   "scope": "Forward state-transition inference only. No collection, WM fitting, actor backward, critic update or full training speedup is measured.",
   "models": [
     {
@@ -63,7 +63,7 @@
       "approx_batch_kernel_ms_from_rounded_throughput": 0.055576662143826325
     }
   ],
-  "plot_script_sha256": "4bebffa5478925dd2d2cac75d49da1d3a0f8618ea1d9befb7595eb4fde5cd80c",
+  "plot_script_sha256": "fc767e99a4a297c8e4880ad99b562a55179281becd25989f2c6e708480d14e4f",
   "plots": {
     "quadrotor_speedups.svg": "f728bcacfba6f8fa90715b26c3e02221efe21b5f27bc7e7b4d0ea20016ec811c",
     "quadrotor_speedups.png": "16a94406333fdef374676947553a4f124b191fd384154a7eeb482d50722165eb",

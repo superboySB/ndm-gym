@@ -81,7 +81,7 @@ def data() -> dict:
             "timed_steps_per_repeat": 500, "timing_repeats": 5,
             "aggregation": "median timing per checkpoint, mean and sample SD across training seeds",
         },
-        "rounding_note": "Throughputs and speedup labels are independently rounded in the published table; do not replace 22.6 by a ratio calculated from rounded 73.7 / 3.27.",
+        "rounding_note": "The table supplies rounded summaries, not raw timings or the exact ratio aggregation. Preserve the published 22.6 label rather than replacing it with 73.7 / 3.27; the displayed summaries cannot recover the exact ratio.",
         "scope": "Forward state-transition inference only. No collection, WM fitting, actor backward, critic update or full training speedup is measured.",
         "models": models,
     }
