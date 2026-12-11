@@ -2,7 +2,7 @@
 
 本分支保存原版 NDM Gym 四旋翼实验的配置、运行证据、图表和独立复跑入口。已有实验使用固定上游版本 [`f74be5a8284c10dde2dbdd206acd974456430d71`](https://github.com/Frank-ZY-Dou/ndm-gym/tree/f74be5a8284c10dde2dbdd206acd974456430d71) 的 `QuadSim / QuadTask / QuadPolicy / QuadWorldModel / QuadSuperTrack / QuadSuperMimic`，**没有使用 Crazyflow 的动力学、环境或适配器**。`ndm_gym/` 中的模型和算法不因迁移修改。本文所述运行、数据下载、依赖安装、分析和测试均在 Docker 内完成。
 
-本次迁移没有新增训练或评估。保留的结果足以说明：官方 accurate 配方在本机 ellipse 任务上的 seed 0 精度接近官网；在已完成的 fast seed 0 对比中，SuperMimic 的环境样本效率没有超过 SuperTrack。它们是完整官方配方之间的比较，不能单独证明 critic、增量模型或 world model 的因果收益。
+第 1–8 节保存此前迁移的历史实验：官方 accurate 配方在本机 ellipse 任务上的 seed 0 精度接近官网；已完成的 fast seed 0 对比中，SuperMimic 的环境样本效率没有超过 SuperTrack。这些完整配方比较不能单独证明 critic、增量模型或 world model 的因果收益。2026-12-11 新增的腾讯服务器受控实验、成本与结论单独记录在第 9 节，历史运行元数据不改写。
 
 本页先给出模块和维度，再解释训练、物理环境、数据来源，最后列出现有实验、复跑命令与结论。短结果入口为 [官网对照](results/official_comparison.md)、[样本效率](results/sample_efficiency.md)、[fast 三 seed](results/native_results.md)、[accurate 单 seed](results/accurate_results.md)、[WM 开环与吞吐](results/world_model.md)。
 
@@ -24,7 +24,7 @@ SuperMimic 同样在线拟合可微世界模型，并利用可微想象轨迹训
 | 想象窗口以后 | 没有价值 bootstrap | 用末端 critic 估计后续回报 |
 | 是否 PPO | 否 | 否；没有 PPO 概率比值或 clipped surrogate |
 
-本轮所有正式 run 的 `resume=null`，policy、WM、以及 SM 的 critic 都从头创建；WM 隐藏层随机初始化，最后一层为零初始化。前 300 次 iteration 只更新 WM，是**同一次训练的启动阶段**，不是外部预训练。`last.pt` 是这次方法运行后的产物，包含 policy、WM、normalizer、优化器，SM 还包含 critic；accurate 也保留 policy EMA。之后可以显式加载它来评估、恢复训练或测 WM 吞吐。
+历史官方配方的所有正式 run 均为 `resume=null`，policy、WM、以及 SM 的 critic 都从头创建；WM 隐藏层随机初始化，最后一层为零初始化。前 300 次 iteration 只更新 WM，是**同一次训练的启动阶段**，不是外部预训练。`last.pt` 是这次方法运行后的产物，包含 policy、WM、normalizer、优化器，SM 还包含 critic；accurate 也保留 policy EMA。之后可以显式加载它来评估、恢复训练或测 WM 吞吐。
 
 依据：[SuperTrack 方法说明](../docs/algorithms/supertrack.md)、[SuperMimic 方法说明](../docs/algorithms/supermimic.md)、[四旋翼算法](../ndm_gym/algos/quadrotor_algos.py)、[训练入口](../ndm_gym/train_quadrotor.py)。四旋翼专用代码的细节优先于通用 humanoid/hand 文档，例如其两种 WM 实际使用同一种多步 L2 状态损失。
 
@@ -564,10 +564,126 @@ reproduction/run.sh python -m pytest -q -p no:cacheprovider \
 
 计时也分开保存：`external_training_wall_s` 覆盖完整训练子进程的启动/import、初始化、warmup、编译、图捕获、更新与写盘；`official_wall_time_s` 读取上游 checkpoint 时钟，从 warmup 后开始，保存时在该次 checkpoint 序列化前取值。构建/启动 Docker、下载、来源 probe 与独立评估不算训练时间；评估开销单列，首个失败启动成本也另列。不能将某一个字段称为含所有准备和失败尝试的总成本。
 
-## 9. 如何阅读这些结果
+## 9. 2026-12-11 腾讯服务器受控后续实验
 
-官方 NDM 四旋翼链路是闭环的：公开位姿提供目标，明确的 MuJoCo domain 产生在线监督数据，WM 提供可微转移，actor 学跟踪控制，SM 的 critic 估计未来回报，最终在原物理环境检验控制表现。本分支可以独立保存、核验和复跑这些结果。
+这次补做第 7.8 节缺少的三个对照：critic 末端价值、WM 参数化、WM 替代采集后端。新增入口全部放在 [causal/](causal/README.md)，没有改动 `ndm_gym/`；22 个受保护上游文件仍与固定版本逐字节一致。先写[问题与控制变量协议](protocols/causal_followup.json)，在 smoke 验证后、正式拟合及后端运行前冻结[预算、源码 SHA 与环境](protocols/causal_followup_resolved.json)。所有 seed 和数据档均保留，不按结果挑 checkpoint 或增加某一分支的训练量。
 
-对**当前无人机位置跟踪任务**，已有官方和本机结果让 SuperTrack 更适合作为首先复跑的基线：最终位置误差更小，本机单 seed 达标样本更少，当前完整配方训练耗时也更短。SM 的姿态/角速度误差略低，critic 机制可以在有限想象 horizon 外补价值，但本次没有做短 horizon 控制实验，不能直接推断该机制在这里有多大提升。
+### 9.1 环境、共享准备与费用边界
 
-已完成数据支持 accurate seed 0 的官网精度复现，以及本任务 fast seed 0 中 ST 更早达到给定真实样本阈值；它不支持“SM 因为有 critic 就一定更省样本”、不支持“WM 替代后端到端训练提速十几倍”，也不支持“加速度模型必然优于增量模型”。要回答这些因果问题，需要固定数据、actor 目标、优化器与预算后只改一个因素；本次按要求不追加这些实验。
+源码与输出同步到 `tencent-231:/diff/dzp_is_sb/projects/ndm-gym/causal-20261211/source`，仅使用指定 GPU 4、5，均为 RTX PRO 5000 72GB Blackwell。采用用户 `POKRION-Speed-Drone-Policy` 项目已有的 runc/CDI 方法，以 GPU UUID 精确绑定；没有修改服务器 apt、驱动、全局库链接或其他容器。原镜像及其身份保留；Blackwell 派生镜像只在 Docker 内将同版 Torch 2.11.0 的 cu126 包换为 cu128 及必要 CUDA 用户态依赖，非 CUDA Python 依赖不变。镜像固定为 `sha256:0232eca4aadd5641173d0a0db10fe1485229d1a2b3a388f54ddd4445f44444b5`。具体同步、镜像、CDI 与环境核验见 [server/README.md](server/README.md)。
+
+先从零运行一份原版 ST fast seed 0，共享行为策略与初始 WM。训练含 warmup 使用 **3,137,536 次真实物理转移**，完整训练子进程 **182.084 s**，官方 checkpoint 时钟 **173.970 s**；独立评估另耗 **17.214 s**。256 起点均成功，位置 **4.994 mm**。其 checkpoint SHA-256 为 `83225af72050356f161fa726054d30d720e44f1e112517b66f029737b40891e2`。此准备只执行一次，后续所有处理使用同一份产物；三 seed 的不确定性不包含三次独立 teacher 训练。
+
+GPU 4 顺序运行全部固定回放后端配对，GPU 5 顺序运行全部在线后端配对。GPU 5 计时完成后，再在该卡上以两个 worker 完成全部准确度单元。计时期间同卡无本任务其他 GPU 进程；主机与其他用户共享，未锁时钟或修改功率。同卡并发准确度作业的墙钟不拿来比较算法速度。staging 中一组 increment/off 出现约 `6.83e-7` 的权重差，首次失败前位置距离最大差 `3.34e-6 m`；保留比较记录，不声称跨并发和冷编译逐位重复。正式固定回放后端配对另有严格的最终 hash/轨迹相等验收。
+
+### 9.2 固定真实数据的模型 × critic 对照
+
+每个 seed 只采集一次带探索噪声的物理轨迹：1024 个训练 world、256 个独立 holdout world，各 1024 步。训练预算为同一数据流的 **131,072 / 524,288 / 1,048,576** 次转移前缀；每个 seed 另有 262,144 个 holdout 转移，不能把它们记成没有付出的采集成本。数据内容 hash、初始 actor、归一化统计和抽样日程均配对核验。行为策略仅生成数据，待训练 actor 从同一随机初始化开始。
+
+| 对照因素 | 共同控制 | 唯一处理及解释边界 |
+|---|---|---|
+| accel / increment | 相同真实命令与状态、13维输入、256×3隐藏层及其初值、多步归一化状态损失、训练窗口、AdamW与更新数 | 6维加速度积分 / 12维增量重建；输出维数、物理单位与重建规则属于参数化处理 |
+| critic off / on | 同一冻结WM、actor初值、起点日程、折扣reward、存活权重、H=32、actor优化器与1000次更新 | 关闭 / 启用末端learned V及其拟合；有限H数值目标因此相差末端项，不是完全相同有限目标下的纯方差消融 |
+
+每个 WM 用 AdamW（LR `4e-4`、weight decay 0、gradient clip 1），1000 次更新、batch 512、窗口 8；每个 actor 用同样 LR 和更新数、batch 256、H=32、`gamma=0.99`、`lambda=0.95`。critic on 每次 actor 更新另做 5 epoch × 4 minibatch 的价值拟合，因此控制的是 actor 更新预算，两个处理不具有相等总 FLOP 或总优化器步数。normalizer 仅在该档训练前缀拟合，然后冻结。共 **18 份 WM、36 份 actor**，每个最终 actor 都在真实 MuJoCo-Warp 中、256 个共同扰动起点、1735 帧完整 ellipse 上评估。
+
+WM 开环诊断从独立 holdout worlds 抽取同一批 512 个命令窗口，报告 1/8/32/64 步递推误差；抽样允许重复，原始字段 `valid_worlds` 在这里实际是**有效窗口数**，不是 512 个独立 world。闭环位置误差是对参考轨迹的跟踪误差，不能与该开环预测误差混用。
+
+离线预算轴不含上面行为策略准备的 3,137,536 次真实转移，也不含 holdout。它回答“给定共享行为数据和训练预算时，该处理如何改变最终控制”，不能直接解释成从零在线训练的样本效率。达标定义预先固定为本档最终策略成功率 ≥99%、成功轨迹位置均值 <20 mm，仅比较最小实测达标档；不插值，也不沿用历史在线曲线连续 500 iteration 的定义。
+
+### 9.3 替换采集后端的两种实验
+
+每种模式、每个 seed 各跑 physics / learned 两个后端，共 **12 次正式运行、6 组同卡配对**。固定相同的新随机 actor 初值、准备好的 learner WM 初值与归一化初始统计、ST 显式 task-weighted actor 目标、Muon/Adam 优化器、LR `4e-4`、2048 worlds、H=64、actor/WM batch 1024、WM 窗口 8 和每轮 4 次 WM 更新。1500 iteration 中实际执行 actor **1500** 步、WM **6000** 步；采集含 32 步 warmup 共 **3,137,536** 次转移。learned 是独立冻结的融合 fp32/TF32 simulator WM，训练中的 learner WM 仍照常拟合，二者不会混为同一个实例。online 的 learner 归一化会随各自采集数据更新，不声称整个训练中的归一化统计保持相等。
+
+- **fixed replay**：两个后端的采集结果均丢弃，learner 只读同一真实回放。隔离采集 RNG，要求最终 learner、optimizer、RNG hash 以及 0/500/1000/1500 iteration 的物理评估数组完全一致。这一模式识别相同学习计算下的后端开销，额外 RNG 保存/恢复与同步在两个处理都执行。
+- **online replay**：所选后端的转移进入 learner。后端导致的数据分布与模型偏差属于处理后果，不能再要求最终策略相同；两个处理均在真实物理中检验成功率及误差。
+
+两种后端在每个进程中都构建，用于共同初始化和诊断。这是受控训练管线比较，不是各自删掉所有无用初始化后的最小部署基线。每 GPU / 模式 / 后端先单独运行 4 iteration 的同 shape 编译预热；正式计时采用热缓存，预热费另列。每组两个处理顺序执行，先后顺序按 seed 交替。
+
+完整训练时钟从参数解析、校验和输出目录创建后开始，含 import、构建、预热、编译/图捕获、采集、WM 拟合、actor 更新、日志及 checkpoint 写盘；独立物理评估和 forward benchmark 单列。完整子进程墙钟另含 Python 启动与末尾报告。forward 诊断为 2048 worlds、固定状态/命令、CUDA Graph，包含输入复位拷贝；不冒充历史 4096 worlds 或官方 A100 测量。每次物理评估保存全部 world 状态、参考、距离、失败与存活步数，供 CPU 独立重算。
+
+原始 `training_plus_preparation_seconds` 只加共享 teacher 训练费。后处理[完整成本账本](results/backend_cost_ledger.md)进一步分列固定 replay 生成（仅 fixed）、本处理编译预热、训练、teacher 质量验收、物理评估与 forward 诊断；同时提供各替代管线完整计费和 1/3/10/100 次复用摊销。镜像构建/传输、staging、另一组准确度研究不包含在该训练比较中。只要比较精度不同，就不能把单个耗时比称为同精度解的训练加速。
+
+### 9.4 后端结果：前向快约 16 倍，完整训练约 1 倍
+
+[逐 seed 表与完整核验](results/backend_summary.md)、[CSV](results/backend_summary.csv)、[JSON](results/backend_summary.json)保留 12/12 次运行。下表为均值±样本标准差，耗时比均为 **physics / learned**：forward 每模式 6 次独立运行中的计时观测，其他比值为 3 个配对 seed；这些 forward 观测共用一个 frozen teacher，不是 6 个独立训练模型。
+
+| 模式 | forward 比 | 训练循环采集比 | 稳态 iteration 比 | 完整训练比 | 加 teacher 训练费后 |
+|---|---:|---:|---:|---:|---:|
+| fixed replay | 16.455±0.024× | 1.2316±0.0005× | 1.0112±0.0010× | **0.9986±0.0186×** | 0.9996±0.0053× |
+| online replay | 16.657±0.077× | 1.2364±0.0030× | 1.0129±0.0030× | **1.0124±0.0133×** | 1.0035±0.0038× |
+
+![受控后端成本和各层耗时比](results/backend_costs.svg)
+
+[PNG](results/backend_costs.png)、[绘图输入与 hash](results/backend_costs.json)、[绘图程序](causal/plot_backend.py)。采集不只有动力学步进，还包括 actor、特征、命令、reset 和 replay 操作。物理后端 1500 轮采集阶段约 3.51 s（32 步采集 warmup 另在完整训练时钟内），仅占约 73–75 s 训练的 4.7–4.8%；WM 拟合约 19–20 s、actor 更新约 44–45 s。因而孤立动力学 kernel 的 16 倍吞吐不会等比例缩短这套训练管线。
+
+固定回放模式全部三组都通过最终 learner、optimizer、RNG hash 和所有物理评估数组完全一致的验收，最终两边同为 **9.171±0.340 mm、100% 成功**。它给出了相同训练输入和相同策略结果下的计时证据：本轮完整训练没有明显加速。物理 / learned 训练分别为 **73.149±0.959 / 73.256±0.407 s**。
+
+在线模式物理 / learned 分别为 **74.761±0.322 / 73.858±1.281 s**，最终位置 **6.022±0.498 / 6.486±1.254 mm**，每次均 256/256 成功。learned 相对 physics 的逐 seed 位置变化为 **+0.363、+2.230、−1.200 mm**；误差并非所有 seed 同方向变化，不能声称同精度或普遍精度退化。两种后端在相同 20 mm / 99% 宽门槛下均达标，仍没有十几倍完整训练加速。0/500/1000/1500 网格中，fixed 各 seed 首次实测达标均在 1000，online 均在 500；不是精确首达时刻或连续 500 iteration 规则。
+
+[成本账本](results/backend_cost_ledger.md)计入 teacher、fixed-only 数据生成及本处理 cache 预热后，单次替代管线耗时比为 fixed **1.0161±0.0048×**、online **1.0181±0.0036×**；三 seed 共享一次 teacher/cache 的合计比为 **1.0097× / 1.0161×**。这些管线比排除正式 256-world 评估与 forward 诊断；预热子进程整体计费，仍含其自身在 0/4 iteration 的两次 1-world 物理校验（每处理合计约 6.3 s）。这是实际执行账本，warmup 的先后费用差异没有单独控制，不能把其更高比值当作额外因果提速。全部原始计时保留，没有将 cache 或准备费默默丢弃，也没有混入正式 256-world 独立评估来放大速度差。
+### 9.5 固定数据结果：critic 有条件收益，模型排序依赖指标
+
+[完整逐 seed 结果](results/causal_followup.csv)、[配对效应与预测表](results/causal_followup.md)、[核验 JSON](results/causal_followup.json)包含全部 18 份 WM / 36 份 actor。下表为三 seed 均值±样本标准差；位置只对完整成功轨迹统计，位置有效 seed 数明确列出，零成功 run 保留 null。
+
+| 真实训练转移 | WM | critic | 位置 mm | 位置有效 seed | 成功率 % | 达标 seed |
+|---:|---|---|---:|---:|---:|---:|
+| 131,072 | accel | off | 89.68±4.15 | 3/3 | 100.00±0.00 | 0/3 |
+| 131,072 | accel | on | 45.90±3.74 | 3/3 | 100.00±0.00 | 0/3 |
+| 131,072 | increment | off | 167.81±14.38 | 3/3 | 100.00±0.00 | 0/3 |
+| 131,072 | increment | on | 63.79±4.22 | 3/3 | 100.00±0.00 | 0/3 |
+| 524,288 | accel | off | 212.61±57.96 | 2/3 | 66.67±57.74 | 0/3 |
+| 524,288 | accel | on | 73.76±6.79 | 3/3 | 100.00±0.00 | 0/3 |
+| 524,288 | increment | off | 427.97 | 1/3 | 0.65±1.13 | 0/3 |
+| 524,288 | increment | on | 121.11±30.91 | 3/3 | 78.52±36.20 | 0/3 |
+| 1,048,576 | accel | off | 255.67 | 1/3 | 33.33±57.74 | 0/3 |
+| 1,048,576 | accel | on | 108.30±15.12 | 3/3 | 88.67±10.24 | 0/3 |
+| 1,048,576 | increment | off | 412.09 | 1/3 | 8.59±14.88 | 0/3 |
+| 1,048,576 | increment | on | 159.83±39.09 | 3/3 | 67.58±49.87 | 0/3 |
+
+![固定数据下的跟踪、成功率和开环预测](results/causal_followup.svg)
+
+[PNG](results/causal_followup.png)、[分析及绘图程序](causal/analyze.py)。左图部分条件位置均值只含 1 或 2 个有成功 world 的 seed，已标 n；应连同中图全部 world 的成功率阅读，不将幸存者位置均值当作全体表现。
+
+**critic 的收益有实际受控证据。** 在 131,072 档，两边三 seed 都 100% 成功，accel 的 off→on 为 **89.68±4.15 → 45.90±3.74 mm**，increment 为 **167.81±14.38 → 63.79±4.22 mm**；配对位置变化分别为 **−43.77±7.22 / −104.01±18.30 mm**。这些配对共享同一 WM、数据、actor 初始化和 actor 优化预算，支持本协议下末端 critic 机制改善该档跟踪精度。
+
+这仍不是“有 critic 就一定更省样本”：**36 个最终策略均未达到预定的 ≥99% 成功且 <20 mm 门槛**，已测三档都没有最小达标预算。并且 1,048,576 档中，seed1 accel 的成功率 off→on 为 **100%→91.41%**，seed0 increment 为 **25.78%→10.16%**，存在逐 seed 反例。门槛和更新预算保持预登记值；不能从条件误差降低改写成已证实的达标样本效率优势。
+
+更大前缀下闭环结果并不单调。扩展前缀会改变训练分布、normalizer 和 actor 起点，且固定 1000 次更新不保证相同收敛程度；本轮没有区分这些因素，无法由此单独归因“数据增加”的作用。这是离线固定预算对照，不与历史在线 fast/accurate 的毫米级结果混成同一条曲线。
+
+**accel 的短期预测优势也有固定数据支持，但不构成所有 horizon 的优势。** 下表对照最小和最大前缀的 holdout 位置预测误差（mm）：
+
+| 预测步数 | 131,072 accel | 131,072 increment | 1,048,576 accel | 1,048,576 increment |
+|---:|---:|---:|---:|---:|
+| 1 | 0.018±0.003 | 1.172±0.127 | 0.018±0.005 | 1.413±0.168 |
+| 8 | 0.746±0.170 | 6.765±0.856 | 0.694±0.306 | 7.790±2.012 |
+| 32 | 11.015±2.002 | 18.780±2.205 | 9.553±4.596 | 22.614±7.091 |
+| 64 | 47.030±6.236 | 40.674±3.633 | 39.166±14.581 | 44.813±8.085 |
+
+在 131,072 档，64 步的 increment **40.67±3.63 mm** 小于 accel **47.03±6.24 mm**，与短期排序相反；最大前缀的 64 步均值则为 accel 更小。闭环中 accel 在本轮汇总表也较好，但失败率及幸存者构成必须同时保留，不能据一个均值证明参数化普遍优劣。holdout 命令、mask 和有效窗口数在每个配对内完全一致，512 个抽样窗口不是 512 个独立训练 seed。
+
+### 9.6 本地回收、独立核验与 Git 证据
+
+完整结果已经回收到本地 `outputs/causal-20261211/`，服务器原始结果也保留。此次核验包括：
+
+- 三份实际 replay 的内容 SHA；18 份 WM / 36 份 actor 的配对控制、冻结 WM、初始化、normalizer 与日程。
+- 36 次 actor 物理评估的 256 world × 1735 帧距离，独立重建 1 m 终止、首次失败、成功率、存活和条件/全部轨迹位置均值。
+- 54 份固定数据 checkpoint 的实际 Adam 状态：WM 共 18,000 步、actor 共 36,000 步、critic 共 360,000 步；off 的 critic 无优化状态。所有 normalizer 的 count 严格等于允许的数据前缀，没有评估或后续数据泄漏。
+- 后端 12 run / 6 pair / 48 份完整物理状态评估，从原始状态重算位置、姿态、速度、失败和存活；固定回放三个配对的最终 learner/optimizer/RNG 与评估数组完全一致。
+- CPU 测试 **52 passed**，服务器原版测试 **24 passed、54 deselected、0 skipped**（GPU 项实际执行），合计 **76 passed**。22 个受保护上游文件和六个预先冻结的实验源文件 SHA 均通过；新增实验没有改动原算法。
+
+[最终验证记录](results/causal_validation.json)保存完整本地与压缩证据的核验层级。[Git 归档 manifest](artifacts/causal-20261211/manifest.json)含 **67 个分包、890 个成员**，压缩合计约 **361 MiB**，最大单包约 **45.94 MiB**；每包及每成员都有 SHA-256。完整本地非缓存清单的 **985 个文件**均已核验。失败的旧 cu126 smoke、staging 比较、环境迁移、正式日志及源清单也保留，没有覆盖历史 `artifacts/` 包。
+
+归档保存 final checkpoint、compact 逐帧评估、控制、日志和元数据。大 replay、后端完整状态、准备阶段中间 checkpoint、镜像层及编译缓存留在本地，归档清单记录大文件 hash 和重建命令。准备阶段原版 256-world evaluator 没有保存所有扰动轨迹，仍只核对其原始记录；不能把它与本轮保存完整证据的评估混为同一核验层级。
+
+已将新归档解包到独立 `reproduction/evidence/causal-20261211/`，只用 CPU 重建两个报告。固定数据的全部数值表、配对效应、预测误差，以及后端全部 row/pair/group 数值，与完整本地分析完全一致。归档缺少真实 replay 时明确只核验记录 hash；后端 compact 证据可重算位置、成功和存活，姿态/速度的独立重算依赖保留在本地的完整状态。复跑、创建/核验/解包及重建命令见 [causal/README.md](causal/README.md)。默认源码和 artifacts 只读，创建新归档才显式用 `NDM_WRITE_ARTIFACTS=1` 开放写挂载，工具仍拒绝覆盖已有目录。
+
+全部本任务容器已退出；最终 GPU 4、5 均为 0 MiB / 0% 利用率。没有停止其他用户作业或修改宿主机包。
+
+### 9.7 本次能够回答的三个问题
+
+1. **critic 有实际的条件收益。** 同一小数据档、相同 actor 更新预算下，两种 WM 的跟踪误差都降低；但预定门槛下没有任何达标策略，还有逐 seed 成功率下降反例。因此“critic 一定让 SM 更省达标样本”仍不是实验结论。
+2. **WM 的前向吞吐优势不能替代完整训练计时。** 本轮约 16.5 倍 forward 对应 fixed 约 1.00 倍、online 约 1.01 倍完整训练；固定数据、相同最终策略的对照也没有十几倍提速。
+3. **accel 的短期预测优势成立于本任务与固定预算，普遍优势不成立。** 64 步、小数据档存在 increment 误差更小的受控结果；预测误差与闭环控制表现也必须分别判断。
+
+以上来自实际完成的全部受控实验，条件是单个 nominal ellipse 任务、一个共享 teacher、三个配对训练 seed 和已登记预算。256 个评估 world、512 个 holdout 窗口都不增加训练 seed 数；这些结果不外推为所有任务或所有训练预算下的必然规律。

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "study": "quadrotor-causal-followup-20261211",
+  "status": "protocol_before_formal_runs",
+  "baseline_commit": "271f6e7",
+  "upstream_commit": "f74be5a8284c10dde2dbdd206acd974456430d71",
+  "remote": "tencent-231",
+  "remote_root": "/diff/dzp_is_sb/projects/ndm-gym/causal-20261211",
+  "gpus": [4, 5],
+  "task": "flight-01a-ellipse",
+  "physics": "nominal QuadSim, MuJoCo-Warp, 4 substeps per 10 ms control step",
+  "paired_seeds": [0, 1, 2],
+  "questions": {
+    "critic": {
+      "design": "2 x 2 world-model parameterization and critic bootstrap factorial at each fixed real-transition prefix budget",
+      "treatment": "learned terminal value bootstrap and its value-network updates enabled versus zero terminal value",
+      "shared": ["task reward", "discount", "soft survival", "imagination horizon", "real replay bytes", "actor initialization", "world-model fit", "actor start-point schedule", "actor optimizer and update budget", "physical evaluation starts"],
+      "qualification": "The intended discounted task reward is shared. Removing bootstrap changes the finite-horizon approximation; the two numerical finite-horizon objectives are not identical.",
+      "sample_budgets": [131072, 524288, 1048576],
+      "primary_metrics": ["physical full-flight success rate", "successful-trajectory mean position error in mm"],
+      "target": "success >= 0.99 and mean position error strictly below 20 mm at a tested data budget",
+      "qualification_of_target": "This is a fixed-dataset endpoint grid, not the original online 500-iteration hold criterion. An unmet target is censored above the largest tested budget.",
+      "not_claimed": "Neither an offline data-budget advantage nor the inherited behavior policy is a from-scratch online sample-efficiency result. Include behavior-policy preparation data separately."
+    },
+    "parameterization": {
+      "treatment": "acceleration versus state-increment reconstruction",
+      "shared": ["recorded commands and true next states", "input features", "hidden architecture and hidden initialization", "normalized multistep state loss", "error scale", "AdamW optimizer and learning rate", "training-window schedule", "gradient clipping", "update count", "independent holdout worlds", "actor reward and critic condition"],
+      "primary_metrics": ["independent holdout open-loop position error at 1, 8, 32 and 64 control steps", "physical closed-loop tracking after equal actor training"],
+      "qualification": "Different output dimensions, physical target units, output statistics and reconstruction rules are constituents of the parameterization treatment. No universal dominance claim follows from one task."
+    },
+    "backend": {
+      "treatment": "MuJoCo-Warp versus a frozen learned model as the collection backend",
+      "designs": ["fixed replay: identical learning inputs and updates, collection results discarded, paired timing attribution", "online replay: backend-generated transitions feed otherwise identical training and final evaluation uses true physics"],
+      "shared": ["initial actor", "initial learner world model", "optimizer", "actor objective", "batch sizes", "iteration count", "reset distribution", "evaluation protocol"],
+      "primary_metrics": ["complete collection and learner-update time", "external process wall time", "true-physics final tracking quality"],
+      "cost_accounting": ["standalone forward throughput", "full collection cost", "world-model fitting", "actor updates", "model preparation cost", "amortized reuse count"],
+      "qualification": "Fixed-replay timing answers a computation question. Online replacement changes the transition distribution as a consequence of the backend treatment. A faster process with worse physical evaluation is not a speedup to equal solution quality."
+    }
+  },
+  "execution_policy": {
+    "smoke_runs": "Use distinct smoke output paths; exclude them from formal summaries. Freeze update counts and compilation settings after checking correctness and throughput, before looking at formal outcomes.",
+    "accuracy_runs": "May share a GPU when memory allows; elapsed times of concurrent runs are not algorithm-performance comparisons.",
+    "performance_runs": "Use one study process per GPU, verify occupancy and record paired order. Do not overlap other study jobs on that GPU.",
+    "reporting": "Keep all completed paired seeds and all budget cells, including failures or null errors. Do not select the best checkpoint or seed after evaluation.",
+    "source": "Keep protected upstream implementation unchanged; place experimental variants in reproduction/causal.",
+    "provenance": "Save resolved CLI, code hashes, input/checkpoint hashes, environment, GPU assignment, timings, logs and metric evidence. Fetch results locally and verify hashes before Git commit and push."
+  }
+}

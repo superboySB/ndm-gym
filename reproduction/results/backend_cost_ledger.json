@@ -1,0 +1,597 @@
+{
+  "actual_backend_study_spend": {
+    "all_cache_warmup_subprocess_seconds": 88.83402777276933,
+    "completed_formal_subprocess_seconds": 1166.9729479458183,
+    "fixed_dataset_generation_once_per_seed_seconds": 27.585157617926598,
+    "known_total_seconds": 1482.690604005009,
+    "teacher_independent_validation_once_seconds": 17.213981742039323,
+    "teacher_training_once_seconds": 182.08448892645538
+  },
+  "complete": true,
+  "definitions": [
+    "Original training_plus_preparation_seconds includes teacher training only; it is not all preparation.",
+    "Standalone pipeline = teacher training + fixed replay generation (fixed mode only) + own-arm cache warmup + recorded training.",
+    "Fields containing without_diagnostics retain historical shorthand: they exclude separately timed formal 256-world physical evaluations and standalone forward benchmarks, not all diagnostic work. Pipeline fields retain the complete own-arm cache-warmup subprocess, including its iteration-0/4 one-world physical checks (about 6.3 seconds per arm); shared teacher validation is excluded unless explicitly included.",
+    "Cache warmups are measured setup costs, excluded from formal training means; their arm order was not a separate causal timing experiment.",
+    "Standalone pipeline costs are charged to each alternative; three-seed reuse counts teacher/cache once per alternative.",
+    "Online mode uses checkpoint norms and generated transitions, so it is not charged offline replay generation.",
+    "Formal 256-world physical evaluation, standalone forward benchmark and shared teacher validation are separately reported diagnostic costs; warmup-internal physical checks remain within the complete cache-warmup cost.",
+    "Full subprocess companion fields include Python bootstrap and final reporting overhead absent from the recorded training boundary.",
+    "Study-spend totals count unique shared preparation/data once and include teacher validation; they exclude image transport, staging, and the separate fixed-data factorial study.",
+    "The deduplicated total is a sum of recorded training/subprocess clocks; it is neither parallel-study elapsed wall time nor exact GPU-occupied seconds.",
+    "These are accounting ratios; equal physical solution quality must be checked separately in backend_summary."
+  ],
+  "groups": [
+    {
+      "mode": "fixed",
+      "pairs": 3,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": {
+        "mean": 1.0159264726864365,
+        "sample_sd": 0.004717250475032676,
+        "values": [
+          1.0104882847551622,
+          1.0189139619990943,
+          1.0183771713050531
+        ]
+      },
+      "standalone_pipeline_without_diagnostics_speedup": {
+        "mean": 1.0161489830564807,
+        "sample_sd": 0.004836538889608986,
+        "values": [
+          1.0105644964213936,
+          1.0188938956482758,
+          1.0189885570997728
+        ]
+      },
+      "three_seed_reuse": {
+        "learned": {
+          "all_seed_data_generation_seconds": 27.585157617926598,
+          "cache_warmup_once_seconds": 20.152840750291944,
+          "recorded_training_sum_seconds": 219.76701856218278,
+          "teacher_once_seconds": 182.08448892645538,
+          "three_seed_pipeline_without_diagnostics_seconds": 449.5895058568567
+        },
+        "physics": {
+          "all_seed_data_generation_seconds": 27.585157617926598,
+          "cache_warmup_once_seconds": 24.854175275191665,
+          "recorded_training_sum_seconds": 219.4472699854523,
+          "teacher_once_seconds": 182.08448892645538,
+          "three_seed_pipeline_without_diagnostics_seconds": 453.97109180502594
+        }
+      },
+      "three_seed_reuse_pipeline_speedup": 1.009745747823492
+    },
+    {
+      "mode": "online",
+      "pairs": 3,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": {
+        "mean": 1.0183170145232052,
+        "sample_sd": 0.003535927324911365,
+        "values": [
+          1.0222286993517449,
+          1.0153478491600763,
+          1.0173744950577948
+        ]
+      },
+      "standalone_pipeline_without_diagnostics_speedup": {
+        "mean": 1.0181349315228017,
+        "sample_sd": 0.0035673918064786595,
+        "values": [
+          1.0220622100093557,
+          1.015094887584385,
+          1.0172476969746644
+        ]
+      },
+      "three_seed_reuse": {
+        "learned": {
+          "all_seed_data_generation_seconds": 0.0,
+          "cache_warmup_once_seconds": 19.86581868119538,
+          "recorded_training_sum_seconds": 221.57423033565283,
+          "teacher_once_seconds": 182.08448892645538,
+          "three_seed_pipeline_without_diagnostics_seconds": 423.5245379433036
+        },
+        "physics": {
+          "all_seed_data_generation_seconds": 0.0,
+          "cache_warmup_once_seconds": 23.961193066090345,
+          "recorded_training_sum_seconds": 224.28426949307323,
+          "teacher_once_seconds": 182.08448892645538,
+          "three_seed_pipeline_without_diagnostics_seconds": 430.32995148561895
+        }
+      },
+      "three_seed_reuse_pipeline_speedup": 1.0160685224411399
+    }
+  ],
+  "missing_runs": [],
+  "pairs": [
+    {
+      "mode": "fixed",
+      "pipeline_amortized_speedups": {
+        "1": 1.0105644964213936,
+        "10": 0.9872147563673362,
+        "100": 0.9784208983771117,
+        "3": 0.9991925992627286
+      },
+      "recorded_training_speedup": 0.9771629465295883,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0104882847551622,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0002782816610245,
+      "standalone_pipeline_without_diagnostics_speedup": 1.0105644964213936
+    },
+    {
+      "mode": "online",
+      "pipeline_amortized_speedups": {
+        "1": 1.0220622100093557,
+        "10": 1.0255606873059906,
+        "100": 1.0268498927107252,
+        "3": 1.023779919688425
+      },
+      "recorded_training_speedup": 1.0270330712965576,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0222286993517449,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0196795401633632,
+      "standalone_pipeline_without_diagnostics_speedup": 1.0220622100093557
+    },
+    {
+      "mode": "fixed",
+      "pipeline_amortized_speedups": {
+        "1": 1.0188938956482758,
+        "10": 1.01213862106763,
+        "100": 1.0095815037579465,
+        "3": 1.01561014556559
+      },
+      "recorded_training_speedup": 1.0092151271408099,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0189139619990943,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0164477905105582,
+      "standalone_pipeline_without_diagnostics_speedup": 1.0188938956482758
+    },
+    {
+      "mode": "online",
+      "pipeline_amortized_speedups": {
+        "1": 1.015094887584385,
+        "10": 1.005189745343271,
+        "100": 1.0016257857982545,
+        "3": 1.0101882428185314
+      },
+      "recorded_training_speedup": 1.001123067091184,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0153478491600763,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0129733642186944,
+      "standalone_pipeline_without_diagnostics_speedup": 1.015094887584385
+    },
+    {
+      "mode": "fixed",
+      "pipeline_amortized_speedups": {
+        "1": 1.0189885570997728,
+        "10": 1.012337691471078,
+        "100": 1.0098235233044157,
+        "3": 1.0157539185854574
+      },
+      "recorded_training_speedup": 1.009463454228289,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0183771713050531,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0162496476718712,
+      "standalone_pipeline_without_diagnostics_speedup": 1.0189885570997728
+    },
+    {
+      "mode": "online",
+      "pipeline_amortized_speedups": {
+        "1": 1.0172476969746644,
+        "10": 1.0114107338700131,
+        "100": 1.0092959367923937,
+        "3": 1.014363708372667
+      },
+      "recorded_training_speedup": 1.0089970049849566,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_speedup": 1.0173744950577948,
+      "standalone_pipeline_including_diagnostics_speedup": 1.0154564790163236,
+      "standalone_pipeline_without_diagnostics_speedup": 1.0172476969746644
+    }
+  ],
+  "rows": [
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 9.679188005626202,
+      "forward_diagnostic_seconds": 2.6039005517959595,
+      "full_subprocess_seconds": 94.9641103874892,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 24.854175275191665,
+      "physical_evaluation_diagnostic_seconds": 17.777384946122766,
+      "pipeline_preparation_amortized_over_100_seconds": 74.20792534332722,
+      "pipeline_preparation_amortized_over_10_seconds": 93.70353204198182,
+      "pipeline_preparation_amortized_over_1_seconds": 288.65959902852774,
+      "pipeline_preparation_amortized_over_3_seconds": 144.24769755701226,
+      "recorded_training_seconds": 72.04174682125449,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 291.2006770968437,
+      "standalone_pipeline_including_diagnostics_seconds": 328.79594433680177,
+      "standalone_pipeline_without_diagnostics_seconds": 288.65959902852774,
+      "subprocess_without_diagnostics_seconds": 74.58282488957047,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 254.12623574770987
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 9.679188005626202,
+      "forward_diagnostic_seconds": 2.599829837679863,
+      "full_subprocess_seconds": 99.57397248595953,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 20.152840750291944,
+      "physical_evaluation_diagnostic_seconds": 20.712478069588542,
+      "pipeline_preparation_amortized_over_100_seconds": 75.84458331421018,
+      "pipeline_preparation_amortized_over_10_seconds": 94.91706990562379,
+      "pipeline_preparation_amortized_over_1_seconds": 285.64193581975996,
+      "pipeline_preparation_amortized_over_3_seconds": 144.36425736484426,
+      "recorded_training_seconds": 73.72541813738644,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 288.17818226106465,
+      "standalone_pipeline_including_diagnostics_seconds": 328.7044719103724,
+      "standalone_pipeline_without_diagnostics_seconds": 285.64193581975996,
+      "subprocess_without_diagnostics_seconds": 76.26166457869112,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 255.80990706384182
+    },
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 9.179981511086226,
+      "forward_diagnostic_seconds": 2.594155937433243,
+      "full_subprocess_seconds": 96.66609457880259,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 24.854175275191665,
+      "physical_evaluation_diagnostic_seconds": 17.787111341953278,
+      "pipeline_preparation_amortized_over_100_seconds": 75.86390077739954,
+      "pipeline_preparation_amortized_over_10_seconds": 95.31457889154554,
+      "pipeline_preparation_amortized_over_1_seconds": 289.8213600330055,
+      "pipeline_preparation_amortized_over_3_seconds": 145.74226289118332,
+      "recorded_training_seconds": 73.70271432027221,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 292.40347301214933,
+      "standalone_pipeline_including_diagnostics_seconds": 329.9987220335752,
+      "standalone_pipeline_without_diagnostics_seconds": 289.8213600330055,
+      "subprocess_without_diagnostics_seconds": 76.28482729941607,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 255.7872032467276
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 9.179981511086226,
+      "forward_diagnostic_seconds": 2.6113623287528753,
+      "full_subprocess_seconds": 96.02750913985074,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 20.152840750291944,
+      "physical_evaluation_diagnostic_seconds": 17.85783108882606,
+      "pipeline_preparation_amortized_over_100_seconds": 75.14390912968665,
+      "pipeline_preparation_amortized_over_10_seconds": 94.17146713659167,
+      "pipeline_preparation_amortized_over_1_seconds": 284.44704720564187,
+      "pipeline_preparation_amortized_over_3_seconds": 143.50217308041948,
+      "recorded_training_seconds": 73.02973601780832,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 286.97562691010535,
+      "standalone_pipeline_including_diagnostics_seconds": 324.6588020697236,
+      "standalone_pipeline_without_diagnostics_seconds": 284.44704720564187,
+      "subprocess_without_diagnostics_seconds": 75.5583157222718,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 255.1142249442637
+    },
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 8.72598810121417,
+      "forward_diagnostic_seconds": 2.5932693295180798,
+      "full_subprocess_seconds": 96.70134427584708,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 24.854175275191665,
+      "physical_evaluation_diagnostic_seconds": 17.888883721083403,
+      "pipeline_preparation_amortized_over_100_seconds": 75.85945536695421,
+      "pipeline_preparation_amortized_over_10_seconds": 95.26927407421172,
+      "pipeline_preparation_amortized_over_1_seconds": 289.3674611467868,
+      "pipeline_preparation_amortized_over_3_seconds": 145.59102627821267,
+      "recorded_training_seconds": 73.7028088439256,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 291.8838435281068,
+      "standalone_pipeline_including_diagnostics_seconds": 329.5799783207476,
+      "standalone_pipeline_without_diagnostics_seconds": 289.3674611467868,
+      "subprocess_without_diagnostics_seconds": 76.2191912252456,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 255.78729777038097
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 8.72598810121417,
+      "forward_diagnostic_seconds": 2.600051388144493,
+      "full_subprocess_seconds": 96.13275468349457,
+      "mode": "fixed",
+      "own_arm_cache_warmup_seconds": 20.152840750291944,
+      "physical_evaluation_diagnostic_seconds": 17.879380645230412,
+      "pipeline_preparation_amortized_over_100_seconds": 75.12149758476764,
+      "pipeline_preparation_amortized_over_10_seconds": 94.10819618478418,
+      "pipeline_preparation_amortized_over_1_seconds": 283.9751821849495,
+      "pipeline_preparation_amortized_over_3_seconds": 143.3329703329752,
+      "recorded_training_seconds": 73.01186440698802,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 286.61664042808115,
+      "standalone_pipeline_including_diagnostics_seconds": 324.3100542034954,
+      "standalone_pipeline_without_diagnostics_seconds": 283.9751821849495,
+      "subprocess_without_diagnostics_seconds": 75.65332265011966,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 255.0963533334434
+    },
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.6282007321715355,
+      "full_subprocess_seconds": 97.69773389212787,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 23.961193066090345,
+      "physical_evaluation_diagnostic_seconds": 18.18530967272818,
+      "pipeline_preparation_amortized_over_100_seconds": 76.46007988611237,
+      "pipeline_preparation_amortized_over_10_seconds": 95.00419126544148,
+      "pipeline_preparation_amortized_over_1_seconds": 280.44530505873263,
+      "pipeline_preparation_amortized_over_3_seconds": 143.08151706370217,
+      "recorded_training_seconds": 74.3996230661869,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 282.9299054797739,
+      "standalone_pipeline_including_diagnostics_seconds": 320.9573976267129,
+      "standalone_pipeline_without_diagnostics_seconds": 280.44530505873263,
+      "subprocess_without_diagnostics_seconds": 76.88422348722816,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 256.4841119926423
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.6545367427170277,
+      "full_subprocess_seconds": 95.59871705062687,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 19.86581868119538,
+      "physical_evaluation_diagnostic_seconds": 18.116986306384206,
+      "pipeline_preparation_amortized_over_100_seconds": 74.46081499241292,
+      "pipeline_preparation_amortized_over_10_seconds": 92.6363426771015,
+      "pipeline_preparation_amortized_over_1_seconds": 274.3916195239872,
+      "pipeline_preparation_amortized_over_3_seconds": 139.75808111888665,
+      "recorded_training_seconds": 72.44131191633642,
+      "seed": 0,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 276.7775016091764,
+      "standalone_pipeline_including_diagnostics_seconds": 314.76300640031695,
+      "standalone_pipeline_without_diagnostics_seconds": 274.3916195239872,
+      "subprocess_without_diagnostics_seconds": 74.82719400152564,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 254.5258008427918
+    },
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.628529269248247,
+      "full_subprocess_seconds": 98.84984591975808,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 23.961193066090345,
+      "physical_evaluation_diagnostic_seconds": 18.584087539464235,
+      "pipeline_preparation_amortized_over_100_seconds": 77.078096618969,
+      "pipeline_preparation_amortized_over_10_seconds": 95.62220799829811,
+      "pipeline_preparation_amortized_over_1_seconds": 281.06332179158926,
+      "pipeline_preparation_amortized_over_3_seconds": 143.6995337965588,
+      "recorded_training_seconds": 75.01763979904354,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 283.6829111035913,
+      "standalone_pipeline_including_diagnostics_seconds": 322.1095096543431,
+      "standalone_pipeline_without_diagnostics_seconds": 281.06332179158926,
+      "subprocess_without_diagnostics_seconds": 77.6372291110456,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 257.1021287254989
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.632737811654806,
+      "full_subprocess_seconds": 98.81989565677941,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 19.86581868119538,
+      "physical_evaluation_diagnostic_seconds": 18.74266362376511,
+      "pipeline_preparation_amortized_over_100_seconds": 76.9529875446856,
+      "pipeline_preparation_amortized_over_10_seconds": 95.12851522937417,
+      "pipeline_preparation_amortized_over_1_seconds": 276.88379207625985,
+      "pipeline_preparation_amortized_over_3_seconds": 142.25025367115933,
+      "recorded_training_seconds": 74.9334844686091,
+      "seed": 1,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 279.39480182901025,
+      "standalone_pipeline_including_diagnostics_seconds": 317.9841850064695,
+      "standalone_pipeline_without_diagnostics_seconds": 276.88379207625985,
+      "subprocess_without_diagnostics_seconds": 77.44449422135949,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 257.0179733950645
+    },
+    {
+      "backend": "physics",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.629382684826851,
+      "full_subprocess_seconds": 98.37059905938804,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 23.961193066090345,
+      "physical_evaluation_diagnostic_seconds": 18.20708752423525,
+      "pipeline_preparation_amortized_over_100_seconds": 76.92746344776825,
+      "pipeline_preparation_amortized_over_10_seconds": 95.47157482709736,
+      "pipeline_preparation_amortized_over_1_seconds": 280.9126886203885,
+      "pipeline_preparation_amortized_over_3_seconds": 143.54890062535804,
+      "recorded_training_seconds": 74.86700662784278,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 283.57981084287167,
+      "standalone_pipeline_including_diagnostics_seconds": 321.6302627939731,
+      "standalone_pipeline_without_diagnostics_seconds": 280.9126886203885,
+      "subprocess_without_diagnostics_seconds": 77.53412885032594,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 256.95149555429816
+    },
+    {
+      "backend": "learned",
+      "fixed_replay_generation_seconds": 0.0,
+      "forward_diagnostic_seconds": 2.621737577021122,
+      "full_subprocess_seconds": 97.57037081569433,
+      "mode": "online",
+      "own_arm_cache_warmup_seconds": 19.86581868119538,
+      "physical_evaluation_diagnostic_seconds": 18.16204285994172,
+      "pipeline_preparation_amortized_over_100_seconds": 76.21893702678382,
+      "pipeline_preparation_amortized_over_10_seconds": 94.3944647114724,
+      "pipeline_preparation_amortized_over_1_seconds": 276.1497415583581,
+      "pipeline_preparation_amortized_over_3_seconds": 141.51620315325755,
+      "recorded_training_seconds": 74.19943395070732,
+      "seed": 2,
+      "standalone_pipeline_full_subprocess_without_diagnostics_seconds": 278.73689798638225,
+      "standalone_pipeline_including_diagnostics_seconds": 316.7346601653844,
+      "standalone_pipeline_without_diagnostics_seconds": 276.1497415583581,
+      "subprocess_without_diagnostics_seconds": 76.78659037873149,
+      "teacher_training_seconds": 182.08448892645538,
+      "teacher_validation_diagnostic_seconds": 17.213981742039323,
+      "training_plus_teacher_only_seconds_original_metric": 256.2839228771627
+    }
+  ],
+  "schema": "ndm.backend.cost-ledger.v1",
+  "script_sha256": "953ff18f053c9578f4089dbd4330d9790130316ac66765f2a09f81f15dd487f6",
+  "source_records": [
+    {
+      "path": "outputs/causal-20261211/preparation/preparation.json",
+      "sha256": "510e18f20fbccd6b955f576b29a7d7aeeaf0debe28374ff2bdc57f5c99ccf6e0"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/warmup-shard0-fixed-physics.json",
+      "sha256": "9e50510bd69cfafb05aa983c1d3d51f710190cd4ad0a7b89a423ead55bef75a6"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/warmup-shard0-fixed-learned.json",
+      "sha256": "fbbf7c8d9a260b94c06aad537a9c8e8469783b9c8130ab48beb94975f85114bb"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/cache-warmup-shard0.json",
+      "sha256": "93f850e2fcd70a9360486f66b156ba3780e2f99666128e5137b1ce7028f10df1"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/warmup-shard1-online-physics.json",
+      "sha256": "be0b65426632d9c3f6abca3f0894ceda80916813e771bc14367f6e28241b3a19"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/warmup-shard1-online-learned.json",
+      "sha256": "1506074843fc0aefcf4dd7a5e3e5ab635fab428988f9383b2ba73d11cba3a07b"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/cache-warmup-shard1.json",
+      "sha256": "0a5fd74a6795959b187699ce03d9a9135cf79fb25f8172007fb47528431d30fc"
+    },
+    {
+      "path": "outputs/causal-20261211/commands/collect-s0.json",
+      "sha256": "74a71966eea74afa6d13495430e408f4fe2140c538d51ccfdf07b964aa44808c"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed0/physics/metrics.json",
+      "sha256": "60111e545c59f8288d6d2ff0bc3a0ee702cd7d5089ef9d49bc912143f0990acf"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s0-physics.json",
+      "sha256": "f8cb7c0ade50180089daa74b277b1cf7dce1a6d30ab38486a85fca1474291bbb"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed0/learned/metrics.json",
+      "sha256": "ae852cbc433675bb06d621724763671bd0c3aa1072b21e09c4bfd36f3e80c5ca"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s0-learned.json",
+      "sha256": "40c7aa7cbd546736ec169fb42ef36794711dec7091084f1fcc327fd36fe128e9"
+    },
+    {
+      "path": "outputs/causal-20261211/commands/collect-s1.json",
+      "sha256": "0fde0c68f236141715e734585b3d3c28065914ebe78824d1e8f262fa0be11d50"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed1/physics/metrics.json",
+      "sha256": "f30a548bb8ad7765dde2c94e3dc674be92dc708036f44c2b33e03541f07a4138"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s1-physics.json",
+      "sha256": "51ae1b7ae14b873e80a9bb19a74567653c93b08e057a4f6ba597ae1fec1d6037"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed1/learned/metrics.json",
+      "sha256": "2271769a3fe6e56e0ce496ecd3e9d85884ae966dd7615988a65532305ff62cfa"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s1-learned.json",
+      "sha256": "698531802af8188120f616af3888698e4f2ee1a09f41dbd2e78466f6f7308713"
+    },
+    {
+      "path": "outputs/causal-20261211/commands/collect-s2.json",
+      "sha256": "467804fbbe90773643674c248f01992341de05746a6b859b9ff69c6163bff113"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed2/physics/metrics.json",
+      "sha256": "0cab809168ee6e564d1f4e93a1e3f9f6515cd005b548922ec0a9a4c83dd4afa9"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s2-physics.json",
+      "sha256": "010e948d87b90af571953e23e4a26f04dd23fa808c169de1153cdc8486662e80"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/fixed/seed2/learned/metrics.json",
+      "sha256": "71a91d1d234149aff23604231a3a62d0a0298131b171cb5deea8cc4df0e22900"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/fixed-s2-learned.json",
+      "sha256": "35437ee344428e65a34c1d2e7a12ce6436a0ca937c7d0067c0eba8af7e731bfb"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed0/physics/metrics.json",
+      "sha256": "8745c93d3d1d179dfba4e5e09c25b44fab4dc2fb48c28db083941648e67e61bb"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s0-physics.json",
+      "sha256": "ab1346ed58d8a43ac95938f55a7942205aef5f74210c88c056c7b6c1c0cac8d0"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed0/learned/metrics.json",
+      "sha256": "2563880e8776ccd214119ad4dda7ef0473a16a3a4e082d316fba3895d3434ba5"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s0-learned.json",
+      "sha256": "d9d05dc85094644368e90ba921bb3d5769581ce1c1d36c83fe66bed67c121750"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed1/physics/metrics.json",
+      "sha256": "c5f0ac4d79aab4d9cdfd43d5485c568ba66a29ae931ae1b2f167d783e5ccda69"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s1-physics.json",
+      "sha256": "98ebdba44af893a1895eb74ad6fc5bde1dccd97ac81319f825441ed577cd9ced"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed1/learned/metrics.json",
+      "sha256": "c54a041e23f9f0d7d8fd6ce8badf8c8e13c76c33631f28890b9fb8d963deb878"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s1-learned.json",
+      "sha256": "01052f4fb8c21e1139a519c0745b985553ae7c67c3417701a728c9906d8938da"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed2/physics/metrics.json",
+      "sha256": "d911fbc0e1c0a1bffcd18c2c82efab1d5622461e360f108241b8f713596f58de"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s2-physics.json",
+      "sha256": "fb3576873a13ddc247e367136ab20c97bddb52d4e92dd8e90a8f6294d77ec225"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/online/seed2/learned/metrics.json",
+      "sha256": "9d8b2f67fdaba3a8f64c58b8b0680cef48ef53e9e1003a2829ae845a37bf772a"
+    },
+    {
+      "path": "outputs/causal-20261211/backend/commands/online-s2-learned.json",
+      "sha256": "5aa47365e9c8174763dac2730a57ffbd4d7129f06b0516662dec7c0ece9a2c85"
+    }
+  ]
+}

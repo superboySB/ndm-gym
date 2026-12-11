@@ -1,0 +1,1373 @@
+{
+  "dry_run": false,
+  "root": "/workspace/ndm-gym/outputs/causal-20261211",
+  "artifacts": "/workspace/ndm-gym/reproduction/artifacts/causal-20261211",
+  "formal_missing": [],
+  "raw_files": 985,
+  "raw_bytes_excluding_caches": 2229885659,
+  "archived_files": 890,
+  "archived_uncompressed_bytes": 403191262,
+  "local_only_bytes": 1826694397,
+  "strict_part_size_limit_bytes": 83886080,
+  "parts": [
+    {
+      "path": "accuracy-local-audit-part000.tar.gz",
+      "members": [
+        "accuracy-local-audit/analysis/causal_followup.csv",
+        "accuracy-local-audit/analysis/causal_followup.json",
+        "accuracy-local-audit/analysis/causal_followup.md",
+        "accuracy-local-audit/final-local-audit.json"
+      ],
+      "uncompressed_file_bytes": 81300,
+      "tar_size_upper_estimate": 98816
+    },
+    {
+      "path": "backend-part000.tar.gz",
+      "members": [
+        "backend/cache-warmup-shard0.json",
+        "backend/cache-warmup-shard1.json",
+        "backend/final-local-audit.json",
+        "backend/local-cost-ledger.csv",
+        "backend/local-cost-ledger.json",
+        "backend/local-cost-ledger.md",
+        "backend/local-online-summary.csv",
+        "backend/local-online-summary.json",
+        "backend/local-online-summary.md",
+        "backend/seed0-fixed-local-audit.json",
+        "backend/seed0-online-local-audit.json",
+        "backend/seed1-fixed-local-audit.json",
+        "backend/seed1-online-local-audit.json",
+        "backend/status-shard0.json",
+        "backend/status-shard1.json",
+        "backend/suite-shard0.json",
+        "backend/suite-shard1.json",
+        "backend/summary-shard0.csv",
+        "backend/summary-shard0.json",
+        "backend/summary-shard0.md",
+        "backend/summary-shard1.csv",
+        "backend/summary-shard1.json",
+        "backend/summary-shard1.md"
+      ],
+      "uncompressed_file_bytes": 360005,
+      "tar_size_upper_estimate": 459264
+    },
+    {
+      "path": "backend-cache_warmup-shard0-part000.tar.gz",
+      "members": [
+        "backend/cache_warmup/shard0/fixed/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard0/fixed/learned/evaluation_000000/metrics.json",
+        "backend/cache_warmup/shard0/fixed/learned/evaluation_000004/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard0/fixed/learned/evaluation_000004/metrics.json",
+        "backend/cache_warmup/shard0/fixed/learned/evaluations.json",
+        "backend/cache_warmup/shard0/fixed/learned/initial.json",
+        "backend/cache_warmup/shard0/fixed/learned/last.pt",
+        "backend/cache_warmup/shard0/fixed/learned/metrics.json",
+        "backend/cache_warmup/shard0/fixed/learned/phases.csv",
+        "backend/cache_warmup/shard0/fixed/learned/protocol.json",
+        "backend/cache_warmup/shard0/fixed/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard0/fixed/physics/evaluation_000000/metrics.json",
+        "backend/cache_warmup/shard0/fixed/physics/evaluation_000004/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard0/fixed/physics/evaluation_000004/metrics.json",
+        "backend/cache_warmup/shard0/fixed/physics/evaluations.json",
+        "backend/cache_warmup/shard0/fixed/physics/initial.json",
+        "backend/cache_warmup/shard0/fixed/physics/last.pt",
+        "backend/cache_warmup/shard0/fixed/physics/metrics.json",
+        "backend/cache_warmup/shard0/fixed/physics/phases.csv",
+        "backend/cache_warmup/shard0/fixed/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 5954269,
+      "tar_size_upper_estimate": 6039552
+    },
+    {
+      "path": "backend-cache_warmup-shard1-part000.tar.gz",
+      "members": [
+        "backend/cache_warmup/shard1/online/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard1/online/learned/evaluation_000000/metrics.json",
+        "backend/cache_warmup/shard1/online/learned/evaluation_000004/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard1/online/learned/evaluation_000004/metrics.json",
+        "backend/cache_warmup/shard1/online/learned/evaluations.json",
+        "backend/cache_warmup/shard1/online/learned/initial.json",
+        "backend/cache_warmup/shard1/online/learned/last.pt",
+        "backend/cache_warmup/shard1/online/learned/metrics.json",
+        "backend/cache_warmup/shard1/online/learned/phases.csv",
+        "backend/cache_warmup/shard1/online/learned/protocol.json",
+        "backend/cache_warmup/shard1/online/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard1/online/physics/evaluation_000000/metrics.json",
+        "backend/cache_warmup/shard1/online/physics/evaluation_000004/flight_start_0_compact.npz",
+        "backend/cache_warmup/shard1/online/physics/evaluation_000004/metrics.json",
+        "backend/cache_warmup/shard1/online/physics/evaluations.json",
+        "backend/cache_warmup/shard1/online/physics/initial.json",
+        "backend/cache_warmup/shard1/online/physics/last.pt",
+        "backend/cache_warmup/shard1/online/physics/metrics.json",
+        "backend/cache_warmup/shard1/online/physics/phases.csv",
+        "backend/cache_warmup/shard1/online/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 5954231,
+      "tar_size_upper_estimate": 6039552
+    },
+    {
+      "path": "backend-commands-fixed-s0-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s0-learned.json"
+      ],
+      "uncompressed_file_bytes": 1503,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s0-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s0-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19277,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-fixed-s0-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s0-physics.json"
+      ],
+      "uncompressed_file_bytes": 1502,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s0-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s0-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19474,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-fixed-s1-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s1-learned.json"
+      ],
+      "uncompressed_file_bytes": 1503,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s1-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s1-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19282,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-fixed-s1-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s1-physics.json"
+      ],
+      "uncompressed_file_bytes": 1503,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s1-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s1-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19458,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-fixed-s2-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s2-learned.json"
+      ],
+      "uncompressed_file_bytes": 1503,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s2-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s2-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19288,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-fixed-s2-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s2-physics.json"
+      ],
+      "uncompressed_file_bytes": 1502,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-fixed-s2-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/fixed-s2-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19485,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-online-s0-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s0-learned.json"
+      ],
+      "uncompressed_file_bytes": 1505,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s0-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s0-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19330,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-online-s0-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s0-physics.json"
+      ],
+      "uncompressed_file_bytes": 1506,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s0-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s0-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19491,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-online-s1-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s1-learned.json"
+      ],
+      "uncompressed_file_bytes": 1506,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s1-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s1-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19309,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-online-s1-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s1-physics.json"
+      ],
+      "uncompressed_file_bytes": 1505,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s1-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s1-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19493,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-online-s2-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s2-learned.json"
+      ],
+      "uncompressed_file_bytes": 1505,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s2-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s2-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19332,
+      "tar_size_upper_estimate": 23552
+    },
+    {
+      "path": "backend-commands-online-s2-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s2-physics.json"
+      ],
+      "uncompressed_file_bytes": 1505,
+      "tar_size_upper_estimate": 5632
+    },
+    {
+      "path": "backend-commands-online-s2-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/online-s2-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 19491,
+      "tar_size_upper_estimate": 24064
+    },
+    {
+      "path": "backend-commands-warmup-shard0-fixed-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard0-fixed-learned.json"
+      ],
+      "uncompressed_file_bytes": 1547,
+      "tar_size_upper_estimate": 6144
+    },
+    {
+      "path": "backend-commands-warmup-shard0-fixed-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard0-fixed-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 5990,
+      "tar_size_upper_estimate": 10240
+    },
+    {
+      "path": "backend-commands-warmup-shard0-fixed-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard0-fixed-physics.json"
+      ],
+      "uncompressed_file_bytes": 1547,
+      "tar_size_upper_estimate": 6144
+    },
+    {
+      "path": "backend-commands-warmup-shard0-fixed-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard0-fixed-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 6004,
+      "tar_size_upper_estimate": 10240
+    },
+    {
+      "path": "backend-commands-warmup-shard1-online-learned_json-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard1-online-learned.json"
+      ],
+      "uncompressed_file_bytes": 1549,
+      "tar_size_upper_estimate": 6144
+    },
+    {
+      "path": "backend-commands-warmup-shard1-online-learned_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard1-online-learned.stdout.log"
+      ],
+      "uncompressed_file_bytes": 5994,
+      "tar_size_upper_estimate": 10240
+    },
+    {
+      "path": "backend-commands-warmup-shard1-online-physics_json-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard1-online-physics.json"
+      ],
+      "uncompressed_file_bytes": 1549,
+      "tar_size_upper_estimate": 6144
+    },
+    {
+      "path": "backend-commands-warmup-shard1-online-physics_stdout_log-part000.tar.gz",
+      "members": [
+        "backend/commands/warmup-shard1-online-physics.stdout.log"
+      ],
+      "uncompressed_file_bytes": 6003,
+      "tar_size_upper_estimate": 10240
+    },
+    {
+      "path": "backend-fixed-seed0-part000.tar.gz",
+      "members": [
+        "backend/fixed/seed0/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed0/learned/evaluation_000000/metrics.json",
+        "backend/fixed/seed0/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed0/learned/evaluation_000500/metrics.json",
+        "backend/fixed/seed0/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed0/learned/evaluation_001000/metrics.json",
+        "backend/fixed/seed0/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed0/learned/evaluation_001500/metrics.json",
+        "backend/fixed/seed0/learned/evaluations.json",
+        "backend/fixed/seed0/learned/forward.json",
+        "backend/fixed/seed0/learned/initial.json",
+        "backend/fixed/seed0/learned/last.pt",
+        "backend/fixed/seed0/learned/metrics.json",
+        "backend/fixed/seed0/learned/phases.csv",
+        "backend/fixed/seed0/learned/protocol.json",
+        "backend/fixed/seed0/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed0/physics/evaluation_000000/metrics.json",
+        "backend/fixed/seed0/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed0/physics/evaluation_000500/metrics.json",
+        "backend/fixed/seed0/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed0/physics/evaluation_001000/metrics.json",
+        "backend/fixed/seed0/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed0/physics/evaluation_001500/metrics.json",
+        "backend/fixed/seed0/physics/evaluations.json",
+        "backend/fixed/seed0/physics/forward.json",
+        "backend/fixed/seed0/physics/initial.json",
+        "backend/fixed/seed0/physics/last.pt",
+        "backend/fixed/seed0/physics/metrics.json",
+        "backend/fixed/seed0/physics/phases.csv",
+        "backend/fixed/seed0/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18532735,
+      "tar_size_upper_estimate": 18664448
+    },
+    {
+      "path": "backend-fixed-seed1-part000.tar.gz",
+      "members": [
+        "backend/fixed/seed1/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed1/learned/evaluation_000000/metrics.json",
+        "backend/fixed/seed1/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed1/learned/evaluation_000500/metrics.json",
+        "backend/fixed/seed1/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed1/learned/evaluation_001000/metrics.json",
+        "backend/fixed/seed1/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed1/learned/evaluation_001500/metrics.json",
+        "backend/fixed/seed1/learned/evaluations.json",
+        "backend/fixed/seed1/learned/forward.json",
+        "backend/fixed/seed1/learned/initial.json",
+        "backend/fixed/seed1/learned/last.pt",
+        "backend/fixed/seed1/learned/metrics.json",
+        "backend/fixed/seed1/learned/phases.csv",
+        "backend/fixed/seed1/learned/protocol.json",
+        "backend/fixed/seed1/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed1/physics/evaluation_000000/metrics.json",
+        "backend/fixed/seed1/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed1/physics/evaluation_000500/metrics.json",
+        "backend/fixed/seed1/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed1/physics/evaluation_001000/metrics.json",
+        "backend/fixed/seed1/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed1/physics/evaluation_001500/metrics.json",
+        "backend/fixed/seed1/physics/evaluations.json",
+        "backend/fixed/seed1/physics/forward.json",
+        "backend/fixed/seed1/physics/initial.json",
+        "backend/fixed/seed1/physics/last.pt",
+        "backend/fixed/seed1/physics/metrics.json",
+        "backend/fixed/seed1/physics/phases.csv",
+        "backend/fixed/seed1/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18607814,
+      "tar_size_upper_estimate": 18739200
+    },
+    {
+      "path": "backend-fixed-seed2-part000.tar.gz",
+      "members": [
+        "backend/fixed/seed2/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed2/learned/evaluation_000000/metrics.json",
+        "backend/fixed/seed2/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed2/learned/evaluation_000500/metrics.json",
+        "backend/fixed/seed2/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed2/learned/evaluation_001000/metrics.json",
+        "backend/fixed/seed2/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed2/learned/evaluation_001500/metrics.json",
+        "backend/fixed/seed2/learned/evaluations.json",
+        "backend/fixed/seed2/learned/forward.json",
+        "backend/fixed/seed2/learned/initial.json",
+        "backend/fixed/seed2/learned/last.pt",
+        "backend/fixed/seed2/learned/metrics.json",
+        "backend/fixed/seed2/learned/phases.csv",
+        "backend/fixed/seed2/learned/protocol.json",
+        "backend/fixed/seed2/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/fixed/seed2/physics/evaluation_000000/metrics.json",
+        "backend/fixed/seed2/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/fixed/seed2/physics/evaluation_000500/metrics.json",
+        "backend/fixed/seed2/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/fixed/seed2/physics/evaluation_001000/metrics.json",
+        "backend/fixed/seed2/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/fixed/seed2/physics/evaluation_001500/metrics.json",
+        "backend/fixed/seed2/physics/evaluations.json",
+        "backend/fixed/seed2/physics/forward.json",
+        "backend/fixed/seed2/physics/initial.json",
+        "backend/fixed/seed2/physics/last.pt",
+        "backend/fixed/seed2/physics/metrics.json",
+        "backend/fixed/seed2/physics/phases.csv",
+        "backend/fixed/seed2/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18583544,
+      "tar_size_upper_estimate": 18716672
+    },
+    {
+      "path": "backend-online-seed0-part000.tar.gz",
+      "members": [
+        "backend/online/seed0/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed0/learned/evaluation_000000/metrics.json",
+        "backend/online/seed0/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed0/learned/evaluation_000500/metrics.json",
+        "backend/online/seed0/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed0/learned/evaluation_001000/metrics.json",
+        "backend/online/seed0/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed0/learned/evaluation_001500/metrics.json",
+        "backend/online/seed0/learned/evaluations.json",
+        "backend/online/seed0/learned/forward.json",
+        "backend/online/seed0/learned/initial.json",
+        "backend/online/seed0/learned/last.pt",
+        "backend/online/seed0/learned/metrics.json",
+        "backend/online/seed0/learned/phases.csv",
+        "backend/online/seed0/learned/protocol.json",
+        "backend/online/seed0/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed0/physics/evaluation_000000/metrics.json",
+        "backend/online/seed0/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed0/physics/evaluation_000500/metrics.json",
+        "backend/online/seed0/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed0/physics/evaluation_001000/metrics.json",
+        "backend/online/seed0/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed0/physics/evaluation_001500/metrics.json",
+        "backend/online/seed0/physics/evaluations.json",
+        "backend/online/seed0/physics/forward.json",
+        "backend/online/seed0/physics/initial.json",
+        "backend/online/seed0/physics/last.pt",
+        "backend/online/seed0/physics/metrics.json",
+        "backend/online/seed0/physics/phases.csv",
+        "backend/online/seed0/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18201748,
+      "tar_size_upper_estimate": 18332672
+    },
+    {
+      "path": "backend-online-seed1-part000.tar.gz",
+      "members": [
+        "backend/online/seed1/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed1/learned/evaluation_000000/metrics.json",
+        "backend/online/seed1/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed1/learned/evaluation_000500/metrics.json",
+        "backend/online/seed1/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed1/learned/evaluation_001000/metrics.json",
+        "backend/online/seed1/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed1/learned/evaluation_001500/metrics.json",
+        "backend/online/seed1/learned/evaluations.json",
+        "backend/online/seed1/learned/forward.json",
+        "backend/online/seed1/learned/initial.json",
+        "backend/online/seed1/learned/last.pt",
+        "backend/online/seed1/learned/metrics.json",
+        "backend/online/seed1/learned/phases.csv",
+        "backend/online/seed1/learned/protocol.json",
+        "backend/online/seed1/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed1/physics/evaluation_000000/metrics.json",
+        "backend/online/seed1/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed1/physics/evaluation_000500/metrics.json",
+        "backend/online/seed1/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed1/physics/evaluation_001000/metrics.json",
+        "backend/online/seed1/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed1/physics/evaluation_001500/metrics.json",
+        "backend/online/seed1/physics/evaluations.json",
+        "backend/online/seed1/physics/forward.json",
+        "backend/online/seed1/physics/initial.json",
+        "backend/online/seed1/physics/last.pt",
+        "backend/online/seed1/physics/metrics.json",
+        "backend/online/seed1/physics/phases.csv",
+        "backend/online/seed1/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18160217,
+      "tar_size_upper_estimate": 18292736
+    },
+    {
+      "path": "backend-online-seed2-part000.tar.gz",
+      "members": [
+        "backend/online/seed2/learned/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed2/learned/evaluation_000000/metrics.json",
+        "backend/online/seed2/learned/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed2/learned/evaluation_000500/metrics.json",
+        "backend/online/seed2/learned/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed2/learned/evaluation_001000/metrics.json",
+        "backend/online/seed2/learned/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed2/learned/evaluation_001500/metrics.json",
+        "backend/online/seed2/learned/evaluations.json",
+        "backend/online/seed2/learned/forward.json",
+        "backend/online/seed2/learned/initial.json",
+        "backend/online/seed2/learned/last.pt",
+        "backend/online/seed2/learned/metrics.json",
+        "backend/online/seed2/learned/phases.csv",
+        "backend/online/seed2/learned/protocol.json",
+        "backend/online/seed2/physics/evaluation_000000/flight_start_0_compact.npz",
+        "backend/online/seed2/physics/evaluation_000000/metrics.json",
+        "backend/online/seed2/physics/evaluation_000500/flight_start_0_compact.npz",
+        "backend/online/seed2/physics/evaluation_000500/metrics.json",
+        "backend/online/seed2/physics/evaluation_001000/flight_start_0_compact.npz",
+        "backend/online/seed2/physics/evaluation_001000/metrics.json",
+        "backend/online/seed2/physics/evaluation_001500/flight_start_0_compact.npz",
+        "backend/online/seed2/physics/evaluation_001500/metrics.json",
+        "backend/online/seed2/physics/evaluations.json",
+        "backend/online/seed2/physics/forward.json",
+        "backend/online/seed2/physics/initial.json",
+        "backend/online/seed2/physics/last.pt",
+        "backend/online/seed2/physics/metrics.json",
+        "backend/online/seed2/physics/phases.csv",
+        "backend/online/seed2/physics/protocol.json"
+      ],
+      "uncompressed_file_bytes": 18214241,
+      "tar_size_upper_estimate": 18345984
+    },
+    {
+      "path": "behavior-part000.tar.gz",
+      "members": [
+        "behavior/provenance.json"
+      ],
+      "uncompressed_file_bytes": 391,
+      "tar_size_upper_estimate": 4608
+    },
+    {
+      "path": "commands-part000.tar.gz",
+      "members": [
+        "commands/actor-s0-n1048576-accel-off.json",
+        "commands/actor-s0-n1048576-accel-off.stdout.log",
+        "commands/actor-s0-n1048576-accel-on.json",
+        "commands/actor-s0-n1048576-accel-on.stdout.log",
+        "commands/actor-s0-n1048576-increment-off.json",
+        "commands/actor-s0-n1048576-increment-off.stdout.log",
+        "commands/actor-s0-n1048576-increment-on.json",
+        "commands/actor-s0-n1048576-increment-on.stdout.log",
+        "commands/actor-s0-n131072-accel-off.json",
+        "commands/actor-s0-n131072-accel-off.stdout.log",
+        "commands/actor-s0-n131072-accel-on.json",
+        "commands/actor-s0-n131072-accel-on.stdout.log",
+        "commands/actor-s0-n131072-increment-off.json",
+        "commands/actor-s0-n131072-increment-off.stdout.log",
+        "commands/actor-s0-n131072-increment-on.json",
+        "commands/actor-s0-n131072-increment-on.stdout.log",
+        "commands/actor-s0-n524288-accel-off.json",
+        "commands/actor-s0-n524288-accel-off.stdout.log",
+        "commands/actor-s0-n524288-accel-on.json",
+        "commands/actor-s0-n524288-accel-on.stdout.log",
+        "commands/actor-s0-n524288-increment-off.json",
+        "commands/actor-s0-n524288-increment-off.stdout.log",
+        "commands/actor-s0-n524288-increment-on.json",
+        "commands/actor-s0-n524288-increment-on.stdout.log",
+        "commands/actor-s1-n1048576-accel-off.json",
+        "commands/actor-s1-n1048576-accel-off.stdout.log",
+        "commands/actor-s1-n1048576-accel-on.json",
+        "commands/actor-s1-n1048576-accel-on.stdout.log",
+        "commands/actor-s1-n1048576-increment-off.json",
+        "commands/actor-s1-n1048576-increment-off.stdout.log",
+        "commands/actor-s1-n1048576-increment-on.json",
+        "commands/actor-s1-n1048576-increment-on.stdout.log",
+        "commands/actor-s1-n131072-accel-off.json",
+        "commands/actor-s1-n131072-accel-off.stdout.log",
+        "commands/actor-s1-n131072-accel-on.json",
+        "commands/actor-s1-n131072-accel-on.stdout.log",
+        "commands/actor-s1-n131072-increment-off.json",
+        "commands/actor-s1-n131072-increment-off.stdout.log",
+        "commands/actor-s1-n131072-increment-on.json",
+        "commands/actor-s1-n131072-increment-on.stdout.log",
+        "commands/actor-s1-n524288-accel-off.json",
+        "commands/actor-s1-n524288-accel-off.stdout.log",
+        "commands/actor-s1-n524288-accel-on.json",
+        "commands/actor-s1-n524288-accel-on.stdout.log",
+        "commands/actor-s1-n524288-increment-off.json",
+        "commands/actor-s1-n524288-increment-off.stdout.log",
+        "commands/actor-s1-n524288-increment-on.json",
+        "commands/actor-s1-n524288-increment-on.stdout.log",
+        "commands/actor-s2-n1048576-accel-off.json",
+        "commands/actor-s2-n1048576-accel-off.stdout.log",
+        "commands/actor-s2-n1048576-accel-on.json",
+        "commands/actor-s2-n1048576-accel-on.stdout.log",
+        "commands/actor-s2-n1048576-increment-off.json",
+        "commands/actor-s2-n1048576-increment-off.stdout.log",
+        "commands/actor-s2-n1048576-increment-on.json",
+        "commands/actor-s2-n1048576-increment-on.stdout.log",
+        "commands/actor-s2-n131072-accel-off.json",
+        "commands/actor-s2-n131072-accel-off.stdout.log",
+        "commands/actor-s2-n131072-accel-on.json",
+        "commands/actor-s2-n131072-accel-on.stdout.log",
+        "commands/actor-s2-n131072-increment-off.json",
+        "commands/actor-s2-n131072-increment-off.stdout.log",
+        "commands/actor-s2-n131072-increment-on.json",
+        "commands/actor-s2-n131072-increment-on.stdout.log",
+        "commands/actor-s2-n524288-accel-off.json",
+        "commands/actor-s2-n524288-accel-off.stdout.log",
+        "commands/actor-s2-n524288-accel-on.json",
+        "commands/actor-s2-n524288-accel-on.stdout.log",
+        "commands/actor-s2-n524288-increment-off.json",
+        "commands/actor-s2-n524288-increment-off.stdout.log",
+        "commands/actor-s2-n524288-increment-on.json",
+        "commands/actor-s2-n524288-increment-on.stdout.log",
+        "commands/collect-s0.json",
+        "commands/collect-s0.stdout.log",
+        "commands/collect-s1.json",
+        "commands/collect-s1.stdout.log",
+        "commands/collect-s2.json",
+        "commands/collect-s2.stdout.log",
+        "commands/wm-s0-n1048576-accel.json",
+        "commands/wm-s0-n1048576-accel.stdout.log",
+        "commands/wm-s0-n1048576-increment.json",
+        "commands/wm-s0-n1048576-increment.stdout.log",
+        "commands/wm-s0-n131072-accel.json",
+        "commands/wm-s0-n131072-accel.stdout.log",
+        "commands/wm-s0-n131072-increment.json",
+        "commands/wm-s0-n131072-increment.stdout.log",
+        "commands/wm-s0-n524288-accel.json",
+        "commands/wm-s0-n524288-accel.stdout.log",
+        "commands/wm-s0-n524288-increment.json",
+        "commands/wm-s0-n524288-increment.stdout.log",
+        "commands/wm-s1-n1048576-accel.json",
+        "commands/wm-s1-n1048576-accel.stdout.log",
+        "commands/wm-s1-n1048576-increment.json",
+        "commands/wm-s1-n1048576-increment.stdout.log",
+        "commands/wm-s1-n131072-accel.json",
+        "commands/wm-s1-n131072-accel.stdout.log",
+        "commands/wm-s1-n131072-increment.json",
+        "commands/wm-s1-n131072-increment.stdout.log",
+        "commands/wm-s1-n524288-accel.json",
+        "commands/wm-s1-n524288-accel.stdout.log",
+        "commands/wm-s1-n524288-increment.json",
+        "commands/wm-s1-n524288-increment.stdout.log",
+        "commands/wm-s2-n1048576-accel.json",
+        "commands/wm-s2-n1048576-accel.stdout.log",
+        "commands/wm-s2-n1048576-increment.json",
+        "commands/wm-s2-n1048576-increment.stdout.log",
+        "commands/wm-s2-n131072-accel.json",
+        "commands/wm-s2-n131072-accel.stdout.log",
+        "commands/wm-s2-n131072-increment.json",
+        "commands/wm-s2-n131072-increment.stdout.log",
+        "commands/wm-s2-n524288-accel.json",
+        "commands/wm-s2-n524288-accel.stdout.log",
+        "commands/wm-s2-n524288-increment.json",
+        "commands/wm-s2-n524288-increment.stdout.log"
+      ],
+      "uncompressed_file_bytes": 83195,
+      "tar_size_upper_estimate": 583680
+    },
+    {
+      "path": "fixed-part000.tar.gz",
+      "members": [
+        "fixed/data/seed0.json",
+        "fixed/data/seed1.json",
+        "fixed/data/seed2.json"
+      ],
+      "uncompressed_file_bytes": 4617,
+      "tar_size_upper_estimate": 18432
+    },
+    {
+      "path": "fixed-actor-s0-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/actor/s0/n1048576/accel/off/config.json",
+        "fixed/actor/s0/n1048576/accel/off/evaluation.npz",
+        "fixed/actor/s0/n1048576/accel/off/last.pt",
+        "fixed/actor/s0/n1048576/accel/off/metrics.json",
+        "fixed/actor/s0/n1048576/accel/off/train_log.csv",
+        "fixed/actor/s0/n1048576/accel/on/config.json",
+        "fixed/actor/s0/n1048576/accel/on/evaluation.npz",
+        "fixed/actor/s0/n1048576/accel/on/last.pt",
+        "fixed/actor/s0/n1048576/accel/on/metrics.json",
+        "fixed/actor/s0/n1048576/accel/on/train_log.csv",
+        "fixed/actor/s0/n1048576/increment/off/config.json",
+        "fixed/actor/s0/n1048576/increment/off/evaluation.npz",
+        "fixed/actor/s0/n1048576/increment/off/last.pt",
+        "fixed/actor/s0/n1048576/increment/off/metrics.json",
+        "fixed/actor/s0/n1048576/increment/off/train_log.csv",
+        "fixed/actor/s0/n1048576/increment/on/config.json",
+        "fixed/actor/s0/n1048576/increment/on/evaluation.npz",
+        "fixed/actor/s0/n1048576/increment/on/last.pt",
+        "fixed/actor/s0/n1048576/increment/on/metrics.json",
+        "fixed/actor/s0/n1048576/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 20058750,
+      "tar_size_upper_estimate": 20145664
+    },
+    {
+      "path": "fixed-actor-s0-n131072-part000.tar.gz",
+      "members": [
+        "fixed/actor/s0/n131072/accel/off/config.json",
+        "fixed/actor/s0/n131072/accel/off/evaluation.npz",
+        "fixed/actor/s0/n131072/accel/off/last.pt",
+        "fixed/actor/s0/n131072/accel/off/metrics.json",
+        "fixed/actor/s0/n131072/accel/off/train_log.csv",
+        "fixed/actor/s0/n131072/accel/on/config.json",
+        "fixed/actor/s0/n131072/accel/on/evaluation.npz",
+        "fixed/actor/s0/n131072/accel/on/last.pt",
+        "fixed/actor/s0/n131072/accel/on/metrics.json",
+        "fixed/actor/s0/n131072/accel/on/train_log.csv",
+        "fixed/actor/s0/n131072/increment/off/config.json",
+        "fixed/actor/s0/n131072/increment/off/evaluation.npz",
+        "fixed/actor/s0/n131072/increment/off/last.pt",
+        "fixed/actor/s0/n131072/increment/off/metrics.json",
+        "fixed/actor/s0/n131072/increment/off/train_log.csv",
+        "fixed/actor/s0/n131072/increment/on/config.json",
+        "fixed/actor/s0/n131072/increment/on/evaluation.npz",
+        "fixed/actor/s0/n131072/increment/on/last.pt",
+        "fixed/actor/s0/n131072/increment/on/metrics.json",
+        "fixed/actor/s0/n131072/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 19584986,
+      "tar_size_upper_estimate": 19672064
+    },
+    {
+      "path": "fixed-actor-s0-n524288-part000.tar.gz",
+      "members": [
+        "fixed/actor/s0/n524288/accel/off/config.json",
+        "fixed/actor/s0/n524288/accel/off/evaluation.npz",
+        "fixed/actor/s0/n524288/accel/off/last.pt",
+        "fixed/actor/s0/n524288/accel/off/metrics.json",
+        "fixed/actor/s0/n524288/accel/off/train_log.csv",
+        "fixed/actor/s0/n524288/accel/on/config.json",
+        "fixed/actor/s0/n524288/accel/on/evaluation.npz",
+        "fixed/actor/s0/n524288/accel/on/last.pt",
+        "fixed/actor/s0/n524288/accel/on/metrics.json",
+        "fixed/actor/s0/n524288/accel/on/train_log.csv",
+        "fixed/actor/s0/n524288/increment/off/config.json",
+        "fixed/actor/s0/n524288/increment/off/evaluation.npz",
+        "fixed/actor/s0/n524288/increment/off/last.pt",
+        "fixed/actor/s0/n524288/increment/off/metrics.json",
+        "fixed/actor/s0/n524288/increment/off/train_log.csv",
+        "fixed/actor/s0/n524288/increment/on/config.json",
+        "fixed/actor/s0/n524288/increment/on/evaluation.npz",
+        "fixed/actor/s0/n524288/increment/on/last.pt",
+        "fixed/actor/s0/n524288/increment/on/metrics.json",
+        "fixed/actor/s0/n524288/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 20026537,
+      "tar_size_upper_estimate": 20113408
+    },
+    {
+      "path": "fixed-actor-s1-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/actor/s1/n1048576/accel/off/config.json",
+        "fixed/actor/s1/n1048576/accel/off/evaluation.npz",
+        "fixed/actor/s1/n1048576/accel/off/last.pt",
+        "fixed/actor/s1/n1048576/accel/off/metrics.json",
+        "fixed/actor/s1/n1048576/accel/off/train_log.csv",
+        "fixed/actor/s1/n1048576/accel/on/config.json",
+        "fixed/actor/s1/n1048576/accel/on/evaluation.npz",
+        "fixed/actor/s1/n1048576/accel/on/last.pt",
+        "fixed/actor/s1/n1048576/accel/on/metrics.json",
+        "fixed/actor/s1/n1048576/accel/on/train_log.csv",
+        "fixed/actor/s1/n1048576/increment/off/config.json",
+        "fixed/actor/s1/n1048576/increment/off/evaluation.npz",
+        "fixed/actor/s1/n1048576/increment/off/last.pt",
+        "fixed/actor/s1/n1048576/increment/off/metrics.json",
+        "fixed/actor/s1/n1048576/increment/off/train_log.csv",
+        "fixed/actor/s1/n1048576/increment/on/config.json",
+        "fixed/actor/s1/n1048576/increment/on/evaluation.npz",
+        "fixed/actor/s1/n1048576/increment/on/last.pt",
+        "fixed/actor/s1/n1048576/increment/on/metrics.json",
+        "fixed/actor/s1/n1048576/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 20072555,
+      "tar_size_upper_estimate": 20159488
+    },
+    {
+      "path": "fixed-actor-s1-n131072-part000.tar.gz",
+      "members": [
+        "fixed/actor/s1/n131072/accel/off/config.json",
+        "fixed/actor/s1/n131072/accel/off/evaluation.npz",
+        "fixed/actor/s1/n131072/accel/off/last.pt",
+        "fixed/actor/s1/n131072/accel/off/metrics.json",
+        "fixed/actor/s1/n131072/accel/off/train_log.csv",
+        "fixed/actor/s1/n131072/accel/on/config.json",
+        "fixed/actor/s1/n131072/accel/on/evaluation.npz",
+        "fixed/actor/s1/n131072/accel/on/last.pt",
+        "fixed/actor/s1/n131072/accel/on/metrics.json",
+        "fixed/actor/s1/n131072/accel/on/train_log.csv",
+        "fixed/actor/s1/n131072/increment/off/config.json",
+        "fixed/actor/s1/n131072/increment/off/evaluation.npz",
+        "fixed/actor/s1/n131072/increment/off/last.pt",
+        "fixed/actor/s1/n131072/increment/off/metrics.json",
+        "fixed/actor/s1/n131072/increment/off/train_log.csv",
+        "fixed/actor/s1/n131072/increment/on/config.json",
+        "fixed/actor/s1/n131072/increment/on/evaluation.npz",
+        "fixed/actor/s1/n131072/increment/on/last.pt",
+        "fixed/actor/s1/n131072/increment/on/metrics.json",
+        "fixed/actor/s1/n131072/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 19590363,
+      "tar_size_upper_estimate": 19677184
+    },
+    {
+      "path": "fixed-actor-s1-n524288-part000.tar.gz",
+      "members": [
+        "fixed/actor/s1/n524288/accel/off/config.json",
+        "fixed/actor/s1/n524288/accel/off/evaluation.npz",
+        "fixed/actor/s1/n524288/accel/off/last.pt",
+        "fixed/actor/s1/n524288/accel/off/metrics.json",
+        "fixed/actor/s1/n524288/accel/off/train_log.csv",
+        "fixed/actor/s1/n524288/accel/on/config.json",
+        "fixed/actor/s1/n524288/accel/on/evaluation.npz",
+        "fixed/actor/s1/n524288/accel/on/last.pt",
+        "fixed/actor/s1/n524288/accel/on/metrics.json",
+        "fixed/actor/s1/n524288/accel/on/train_log.csv",
+        "fixed/actor/s1/n524288/increment/off/config.json",
+        "fixed/actor/s1/n524288/increment/off/evaluation.npz",
+        "fixed/actor/s1/n524288/increment/off/last.pt",
+        "fixed/actor/s1/n524288/increment/off/metrics.json",
+        "fixed/actor/s1/n524288/increment/off/train_log.csv",
+        "fixed/actor/s1/n524288/increment/on/config.json",
+        "fixed/actor/s1/n524288/increment/on/evaluation.npz",
+        "fixed/actor/s1/n524288/increment/on/last.pt",
+        "fixed/actor/s1/n524288/increment/on/metrics.json",
+        "fixed/actor/s1/n524288/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 19998817,
+      "tar_size_upper_estimate": 20085248
+    },
+    {
+      "path": "fixed-actor-s2-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/actor/s2/n1048576/accel/off/config.json",
+        "fixed/actor/s2/n1048576/accel/off/evaluation.npz",
+        "fixed/actor/s2/n1048576/accel/off/last.pt",
+        "fixed/actor/s2/n1048576/accel/off/metrics.json",
+        "fixed/actor/s2/n1048576/accel/off/train_log.csv",
+        "fixed/actor/s2/n1048576/accel/on/config.json",
+        "fixed/actor/s2/n1048576/accel/on/evaluation.npz",
+        "fixed/actor/s2/n1048576/accel/on/last.pt",
+        "fixed/actor/s2/n1048576/accel/on/metrics.json",
+        "fixed/actor/s2/n1048576/accel/on/train_log.csv",
+        "fixed/actor/s2/n1048576/increment/off/config.json",
+        "fixed/actor/s2/n1048576/increment/off/evaluation.npz",
+        "fixed/actor/s2/n1048576/increment/off/last.pt",
+        "fixed/actor/s2/n1048576/increment/off/metrics.json",
+        "fixed/actor/s2/n1048576/increment/off/train_log.csv",
+        "fixed/actor/s2/n1048576/increment/on/config.json",
+        "fixed/actor/s2/n1048576/increment/on/evaluation.npz",
+        "fixed/actor/s2/n1048576/increment/on/last.pt",
+        "fixed/actor/s2/n1048576/increment/on/metrics.json",
+        "fixed/actor/s2/n1048576/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 20025044,
+      "tar_size_upper_estimate": 20111360
+    },
+    {
+      "path": "fixed-actor-s2-n131072-part000.tar.gz",
+      "members": [
+        "fixed/actor/s2/n131072/accel/off/config.json",
+        "fixed/actor/s2/n131072/accel/off/evaluation.npz",
+        "fixed/actor/s2/n131072/accel/off/last.pt",
+        "fixed/actor/s2/n131072/accel/off/metrics.json",
+        "fixed/actor/s2/n131072/accel/off/train_log.csv",
+        "fixed/actor/s2/n131072/accel/on/config.json",
+        "fixed/actor/s2/n131072/accel/on/evaluation.npz",
+        "fixed/actor/s2/n131072/accel/on/last.pt",
+        "fixed/actor/s2/n131072/accel/on/metrics.json",
+        "fixed/actor/s2/n131072/accel/on/train_log.csv",
+        "fixed/actor/s2/n131072/increment/off/config.json",
+        "fixed/actor/s2/n131072/increment/off/evaluation.npz",
+        "fixed/actor/s2/n131072/increment/off/last.pt",
+        "fixed/actor/s2/n131072/increment/off/metrics.json",
+        "fixed/actor/s2/n131072/increment/off/train_log.csv",
+        "fixed/actor/s2/n131072/increment/on/config.json",
+        "fixed/actor/s2/n131072/increment/on/evaluation.npz",
+        "fixed/actor/s2/n131072/increment/on/last.pt",
+        "fixed/actor/s2/n131072/increment/on/metrics.json",
+        "fixed/actor/s2/n131072/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 19645768,
+      "tar_size_upper_estimate": 19732480
+    },
+    {
+      "path": "fixed-actor-s2-n524288-part000.tar.gz",
+      "members": [
+        "fixed/actor/s2/n524288/accel/off/config.json",
+        "fixed/actor/s2/n524288/accel/off/evaluation.npz",
+        "fixed/actor/s2/n524288/accel/off/last.pt",
+        "fixed/actor/s2/n524288/accel/off/metrics.json",
+        "fixed/actor/s2/n524288/accel/off/train_log.csv",
+        "fixed/actor/s2/n524288/accel/on/config.json",
+        "fixed/actor/s2/n524288/accel/on/evaluation.npz",
+        "fixed/actor/s2/n524288/accel/on/last.pt",
+        "fixed/actor/s2/n524288/accel/on/metrics.json",
+        "fixed/actor/s2/n524288/accel/on/train_log.csv",
+        "fixed/actor/s2/n524288/increment/off/config.json",
+        "fixed/actor/s2/n524288/increment/off/evaluation.npz",
+        "fixed/actor/s2/n524288/increment/off/last.pt",
+        "fixed/actor/s2/n524288/increment/off/metrics.json",
+        "fixed/actor/s2/n524288/increment/off/train_log.csv",
+        "fixed/actor/s2/n524288/increment/on/config.json",
+        "fixed/actor/s2/n524288/increment/on/evaluation.npz",
+        "fixed/actor/s2/n524288/increment/on/last.pt",
+        "fixed/actor/s2/n524288/increment/on/metrics.json",
+        "fixed/actor/s2/n524288/increment/on/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 19985076,
+      "tar_size_upper_estimate": 20071936
+    },
+    {
+      "path": "fixed-wm-s0-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/wm/s0/n1048576/accel/config.json",
+        "fixed/wm/s0/n1048576/accel/last.pt",
+        "fixed/wm/s0/n1048576/accel/metrics.json",
+        "fixed/wm/s0/n1048576/accel/train_log.csv",
+        "fixed/wm/s0/n1048576/increment/config.json",
+        "fixed/wm/s0/n1048576/increment/last.pt",
+        "fixed/wm/s0/n1048576/increment/metrics.json",
+        "fixed/wm/s0/n1048576/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016330,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s0-n131072-part000.tar.gz",
+      "members": [
+        "fixed/wm/s0/n131072/accel/config.json",
+        "fixed/wm/s0/n131072/accel/last.pt",
+        "fixed/wm/s0/n131072/accel/metrics.json",
+        "fixed/wm/s0/n131072/accel/train_log.csv",
+        "fixed/wm/s0/n131072/increment/config.json",
+        "fixed/wm/s0/n131072/increment/last.pt",
+        "fixed/wm/s0/n131072/increment/metrics.json",
+        "fixed/wm/s0/n131072/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016321,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s0-n524288-part000.tar.gz",
+      "members": [
+        "fixed/wm/s0/n524288/accel/config.json",
+        "fixed/wm/s0/n524288/accel/last.pt",
+        "fixed/wm/s0/n524288/accel/metrics.json",
+        "fixed/wm/s0/n524288/accel/train_log.csv",
+        "fixed/wm/s0/n524288/increment/config.json",
+        "fixed/wm/s0/n524288/increment/last.pt",
+        "fixed/wm/s0/n524288/increment/metrics.json",
+        "fixed/wm/s0/n524288/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016322,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s1-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/wm/s1/n1048576/accel/config.json",
+        "fixed/wm/s1/n1048576/accel/last.pt",
+        "fixed/wm/s1/n1048576/accel/metrics.json",
+        "fixed/wm/s1/n1048576/accel/train_log.csv",
+        "fixed/wm/s1/n1048576/increment/config.json",
+        "fixed/wm/s1/n1048576/increment/last.pt",
+        "fixed/wm/s1/n1048576/increment/metrics.json",
+        "fixed/wm/s1/n1048576/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016330,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s1-n131072-part000.tar.gz",
+      "members": [
+        "fixed/wm/s1/n131072/accel/config.json",
+        "fixed/wm/s1/n131072/accel/last.pt",
+        "fixed/wm/s1/n131072/accel/metrics.json",
+        "fixed/wm/s1/n131072/accel/train_log.csv",
+        "fixed/wm/s1/n131072/increment/config.json",
+        "fixed/wm/s1/n131072/increment/last.pt",
+        "fixed/wm/s1/n131072/increment/metrics.json",
+        "fixed/wm/s1/n131072/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016324,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s1-n524288-part000.tar.gz",
+      "members": [
+        "fixed/wm/s1/n524288/accel/config.json",
+        "fixed/wm/s1/n524288/accel/last.pt",
+        "fixed/wm/s1/n524288/accel/metrics.json",
+        "fixed/wm/s1/n524288/accel/train_log.csv",
+        "fixed/wm/s1/n524288/increment/config.json",
+        "fixed/wm/s1/n524288/increment/last.pt",
+        "fixed/wm/s1/n524288/increment/metrics.json",
+        "fixed/wm/s1/n524288/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016329,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s2-n1048576-part000.tar.gz",
+      "members": [
+        "fixed/wm/s2/n1048576/accel/config.json",
+        "fixed/wm/s2/n1048576/accel/last.pt",
+        "fixed/wm/s2/n1048576/accel/metrics.json",
+        "fixed/wm/s2/n1048576/accel/train_log.csv",
+        "fixed/wm/s2/n1048576/increment/config.json",
+        "fixed/wm/s2/n1048576/increment/last.pt",
+        "fixed/wm/s2/n1048576/increment/metrics.json",
+        "fixed/wm/s2/n1048576/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016327,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s2-n131072-part000.tar.gz",
+      "members": [
+        "fixed/wm/s2/n131072/accel/config.json",
+        "fixed/wm/s2/n131072/accel/last.pt",
+        "fixed/wm/s2/n131072/accel/metrics.json",
+        "fixed/wm/s2/n131072/accel/train_log.csv",
+        "fixed/wm/s2/n131072/increment/config.json",
+        "fixed/wm/s2/n131072/increment/last.pt",
+        "fixed/wm/s2/n131072/increment/metrics.json",
+        "fixed/wm/s2/n131072/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016317,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "fixed-wm-s2-n524288-part000.tar.gz",
+      "members": [
+        "fixed/wm/s2/n524288/accel/config.json",
+        "fixed/wm/s2/n524288/accel/last.pt",
+        "fixed/wm/s2/n524288/accel/metrics.json",
+        "fixed/wm/s2/n524288/accel/train_log.csv",
+        "fixed/wm/s2/n524288/increment/config.json",
+        "fixed/wm/s2/n524288/increment/last.pt",
+        "fixed/wm/s2/n524288/increment/metrics.json",
+        "fixed/wm/s2/n524288/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 5016325,
+      "tar_size_upper_estimate": 5051392
+    },
+    {
+      "path": "metadata-part000.tar.gz",
+      "members": [
+        "fixed-checkpoint-audit.json",
+        "suite-collect-shard0.json",
+        "suite-collect-shard1.json",
+        "suite-fixed-shard0.json"
+      ],
+      "uncompressed_file_bytes": 48418,
+      "tar_size_upper_estimate": 65536
+    },
+    {
+      "path": "preparation-part000.tar.gz",
+      "members": [
+        "preparation/evaluation.stdout.log",
+        "preparation/evaluation/metrics.json",
+        "preparation/evaluation/rollout_flight-01a-ellipse.npz",
+        "preparation/preparation.json",
+        "preparation/training.stdout.log",
+        "preparation/training/args.json",
+        "preparation/training/last.pt",
+        "preparation/training/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 3262054,
+      "tar_size_upper_estimate": 3296768
+    },
+    {
+      "path": "runtime-part000.tar.gz",
+      "members": [
+        "runtime/assigned-gpus-after.txt",
+        "runtime/assigned-gpus-before.txt",
+        "runtime/blackwell-base-image-inspect.json",
+        "runtime/blackwell-image-inspect.json",
+        "runtime/blackwell-install-report.json",
+        "runtime/blackwell-package-changes.json",
+        "runtime/blackwell-packages-after.txt",
+        "runtime/blackwell-packages-before.txt",
+        "runtime/build-cu128-complete.log",
+        "runtime/build-cu128-direct-cancelled.log",
+        "runtime/build-cu128-r2-cancelled.log",
+        "runtime/containers/ndm-causal-backend-formal-0.json",
+        "runtime/containers/ndm-causal-backend-formal-0.log",
+        "runtime/containers/ndm-causal-backend-formal-1.json",
+        "runtime/containers/ndm-causal-backend-formal-1.log",
+        "runtime/containers/ndm-causal-backend-formal-shape-smoke-01.json",
+        "runtime/containers/ndm-causal-backend-formal-shape-smoke-01.log",
+        "runtime/containers/ndm-causal-backend-staging-01.json",
+        "runtime/containers/ndm-causal-backend-staging-01.log",
+        "runtime/containers/ndm-causal-collect-0.json",
+        "runtime/containers/ndm-causal-collect-0.log",
+        "runtime/containers/ndm-causal-collect-1.json",
+        "runtime/containers/ndm-causal-collect-1.log",
+        "runtime/containers/ndm-causal-cu128-smoke-gpu4.json",
+        "runtime/containers/ndm-causal-cu128-smoke-gpu4.log",
+        "runtime/containers/ndm-causal-cu128-smoke-gpu5.json",
+        "runtime/containers/ndm-causal-cu128-smoke-gpu5.log",
+        "runtime/containers/ndm-causal-fixed-formal.json",
+        "runtime/containers/ndm-causal-fixed-formal.log",
+        "runtime/containers/ndm-causal-fixed-parallel-01-compare.json",
+        "runtime/containers/ndm-causal-fixed-parallel-01-compare.log",
+        "runtime/containers/ndm-causal-fixed-parallel-01-critic.json",
+        "runtime/containers/ndm-causal-fixed-parallel-01-critic.log",
+        "runtime/containers/ndm-causal-fixed-parallel-01-increment.json",
+        "runtime/containers/ndm-causal-fixed-parallel-01-increment.log",
+        "runtime/containers/ndm-causal-fixed-staging-01.json",
+        "runtime/containers/ndm-causal-fixed-staging-01.log",
+        "runtime/containers/ndm-causal-original-tests.json",
+        "runtime/containers/ndm-causal-original-tests.log",
+        "runtime/containers/ndm-causal-preparation.json",
+        "runtime/containers/ndm-causal-preparation.log",
+        "runtime/containers/ndm-causal-smoke-gpu4.json",
+        "runtime/containers/ndm-causal-smoke-gpu4.log",
+        "runtime/cu128-smoke-gpu4.json",
+        "runtime/cu128-smoke-gpu5.json",
+        "runtime/cu128-torch-wheel.sha256",
+        "runtime/cu128-wheel-availability.json",
+        "runtime/dataset-preparation-audit.json",
+        "runtime/final-cpu-tests.log",
+        "runtime/final-dataset-audit.log",
+        "runtime/final-deployment-validation.json",
+        "runtime/final-protected-source-verification.json",
+        "runtime/final-server-tests.log",
+        "runtime/final-test-validation.json",
+        "runtime/frozen-source-audit.json",
+        "runtime/image-archive.sha256",
+        "runtime/image-transfer-identity.json",
+        "runtime/launches/ndm-causal-backend-formal-0.json",
+        "runtime/launches/ndm-causal-backend-formal-1.json",
+        "runtime/launches/ndm-causal-backend-formal-shape-smoke-01.json",
+        "runtime/launches/ndm-causal-backend-staging-01.json",
+        "runtime/launches/ndm-causal-collect-0.json",
+        "runtime/launches/ndm-causal-collect-1.json",
+        "runtime/launches/ndm-causal-cu128-smoke-gpu4.json",
+        "runtime/launches/ndm-causal-cu128-smoke-gpu5.json",
+        "runtime/launches/ndm-causal-fixed-formal.json",
+        "runtime/launches/ndm-causal-fixed-parallel-01-compare.json",
+        "runtime/launches/ndm-causal-fixed-parallel-01-critic.json",
+        "runtime/launches/ndm-causal-fixed-parallel-01-increment.json",
+        "runtime/launches/ndm-causal-fixed-staging-01.json",
+        "runtime/launches/ndm-causal-original-tests.json",
+        "runtime/launches/ndm-causal-preparation.json",
+        "runtime/launches/ndm-causal-smoke-gpu4.json",
+        "runtime/local-image-inspect.json",
+        "runtime/remote-docker-server.json",
+        "runtime/remote-image-id.txt",
+        "runtime/remote-image-inspect.json",
+        "runtime/runtime-validation.json",
+        "runtime/smoke-gpu4-state.json",
+        "runtime/smoke-gpu4.log",
+        "runtime/source-manifests/24f3426d4dd4977ff679cd8f7b3f5c72ad01bde7bb29ef640724590740d4d8f5.json",
+        "runtime/source-manifests/9ea47854fb77417452487fd2ac6902dec9a5d639492cf0b46b33a9a86de466de.json",
+        "runtime/source-manifests/aadb50cc9f028c098bb2d010eaf0134472b4ff115e30334669ff53e596fa3859.json",
+        "runtime/source-manifests/d2e55df1deadd24814eab261a2f06c74055401834afbfe33c3f07e984e6ccfcb.json"
+      ],
+      "uncompressed_file_bytes": 747146,
+      "tar_size_upper_estimate": 1117184
+    },
+    {
+      "path": "smoke-part000.tar.gz",
+      "members": [
+        "smoke/backend/attempt-01/backend-pair-audit.json",
+        "smoke/backend/attempt-01/backend/commands/fixed-s0-learned.json",
+        "smoke/backend/attempt-01/backend/commands/fixed-s0-learned.stdout.log",
+        "smoke/backend/attempt-01/backend/commands/fixed-s0-physics.json",
+        "smoke/backend/attempt-01/backend/commands/fixed-s0-physics.stdout.log",
+        "smoke/backend/attempt-01/backend/commands/online-s0-learned.json",
+        "smoke/backend/attempt-01/backend/commands/online-s0-learned.stdout.log",
+        "smoke/backend/attempt-01/backend/commands/online-s0-physics.json",
+        "smoke/backend/attempt-01/backend/commands/online-s0-physics.stdout.log",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000000/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000000/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000000/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000010/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000010/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluation_000010/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/evaluations.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/initial.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/last.pt",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/phases.csv",
+        "smoke/backend/attempt-01/backend/fixed/seed0/learned/protocol.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000000/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000000/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000000/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000010/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000010/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluation_000010/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/evaluations.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/initial.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/last.pt",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/metrics.json",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/phases.csv",
+        "smoke/backend/attempt-01/backend/fixed/seed0/physics/protocol.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000000/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000000/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000000/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000010/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000010/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluation_000010/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/evaluations.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/initial.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/last.pt",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/phases.csv",
+        "smoke/backend/attempt-01/backend/online/seed0/learned/protocol.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000000/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000000/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000000/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000010/flight_start_0.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000010/flight_start_0_compact.npz",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluation_000010/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/evaluations.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/initial.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/last.pt",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/metrics.json",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/phases.csv",
+        "smoke/backend/attempt-01/backend/online/seed0/physics/protocol.json",
+        "smoke/backend/attempt-01/commands/tiny-collection.json",
+        "smoke/backend/attempt-01/commands/tiny-collection.stdout.log",
+        "smoke/backend/attempt-01/data.json",
+        "smoke/backend/attempt-01/staging.json",
+        "smoke/backend/formal-shape-forward-01/evaluation_000000/flight_start_0.npz",
+        "smoke/backend/formal-shape-forward-01/evaluation_000000/flight_start_0_compact.npz",
+        "smoke/backend/formal-shape-forward-01/evaluation_000000/metrics.json",
+        "smoke/backend/formal-shape-forward-01/evaluation_000004/flight_start_0.npz",
+        "smoke/backend/formal-shape-forward-01/evaluation_000004/flight_start_0_compact.npz",
+        "smoke/backend/formal-shape-forward-01/evaluation_000004/metrics.json",
+        "smoke/backend/formal-shape-forward-01/evaluations.json",
+        "smoke/backend/formal-shape-forward-01/forward.json",
+        "smoke/backend/formal-shape-forward-01/initial.json",
+        "smoke/backend/formal-shape-forward-01/last.pt",
+        "smoke/backend/formal-shape-forward-01/metrics.json",
+        "smoke/backend/formal-shape-forward-01/phases.csv",
+        "smoke/backend/formal-shape-forward-01/protocol.json",
+        "smoke/fixed/attempt-01/commands/actor-accel-off.json",
+        "smoke/fixed/attempt-01/commands/actor-accel-off.stdout.log",
+        "smoke/fixed/attempt-01/commands/actor-accel-on.json",
+        "smoke/fixed/attempt-01/commands/actor-accel-on.stdout.log",
+        "smoke/fixed/attempt-01/commands/actor-increment-off.json",
+        "smoke/fixed/attempt-01/commands/actor-increment-off.stdout.log",
+        "smoke/fixed/attempt-01/commands/actor-increment-on.json",
+        "smoke/fixed/attempt-01/commands/actor-increment-on.stdout.log",
+        "smoke/fixed/attempt-01/commands/wm-accel.json",
+        "smoke/fixed/attempt-01/commands/wm-accel.stdout.log",
+        "smoke/fixed/attempt-01/commands/wm-increment.json",
+        "smoke/fixed/attempt-01/commands/wm-increment.stdout.log",
+        "smoke/fixed/attempt-01/fixed/actor/accel/off/config.json",
+        "smoke/fixed/attempt-01/fixed/actor/accel/off/evaluation.npz",
+        "smoke/fixed/attempt-01/fixed/actor/accel/off/last.pt",
+        "smoke/fixed/attempt-01/fixed/actor/accel/off/metrics.json",
+        "smoke/fixed/attempt-01/fixed/actor/accel/off/train_log.csv",
+        "smoke/fixed/attempt-01/fixed/actor/accel/on/config.json",
+        "smoke/fixed/attempt-01/fixed/actor/accel/on/evaluation.npz",
+        "smoke/fixed/attempt-01/fixed/actor/accel/on/last.pt",
+        "smoke/fixed/attempt-01/fixed/actor/accel/on/metrics.json",
+        "smoke/fixed/attempt-01/fixed/actor/accel/on/train_log.csv",
+        "smoke/fixed/attempt-01/fixed/actor/increment/off/config.json",
+        "smoke/fixed/attempt-01/fixed/actor/increment/off/evaluation.npz",
+        "smoke/fixed/attempt-01/fixed/actor/increment/off/last.pt",
+        "smoke/fixed/attempt-01/fixed/actor/increment/off/metrics.json",
+        "smoke/fixed/attempt-01/fixed/actor/increment/off/train_log.csv",
+        "smoke/fixed/attempt-01/fixed/actor/increment/on/config.json",
+        "smoke/fixed/attempt-01/fixed/actor/increment/on/evaluation.npz",
+        "smoke/fixed/attempt-01/fixed/actor/increment/on/last.pt",
+        "smoke/fixed/attempt-01/fixed/actor/increment/on/metrics.json",
+        "smoke/fixed/attempt-01/fixed/actor/increment/on/train_log.csv",
+        "smoke/fixed/attempt-01/fixed/wm/accel/config.json",
+        "smoke/fixed/attempt-01/fixed/wm/accel/last.pt",
+        "smoke/fixed/attempt-01/fixed/wm/accel/metrics.json",
+        "smoke/fixed/attempt-01/fixed/wm/accel/train_log.csv",
+        "smoke/fixed/attempt-01/fixed/wm/increment/config.json",
+        "smoke/fixed/attempt-01/fixed/wm/increment/last.pt",
+        "smoke/fixed/attempt-01/fixed/wm/increment/metrics.json",
+        "smoke/fixed/attempt-01/fixed/wm/increment/train_log.csv",
+        "smoke/fixed/attempt-01/staging.json",
+        "smoke/fixed/parallel-01/actor/accel/on/config.json",
+        "smoke/fixed/parallel-01/actor/accel/on/evaluation.npz",
+        "smoke/fixed/parallel-01/actor/accel/on/last.pt",
+        "smoke/fixed/parallel-01/actor/accel/on/metrics.json",
+        "smoke/fixed/parallel-01/actor/accel/on/train_log.csv",
+        "smoke/fixed/parallel-01/actor/increment/off/config.json",
+        "smoke/fixed/parallel-01/actor/increment/off/evaluation.npz",
+        "smoke/fixed/parallel-01/actor/increment/off/last.pt",
+        "smoke/fixed/parallel-01/actor/increment/off/metrics.json",
+        "smoke/fixed/parallel-01/actor/increment/off/train_log.csv",
+        "smoke/fixed/parallel-01/actor/increment/on/config.json",
+        "smoke/fixed/parallel-01/actor/increment/on/evaluation.npz",
+        "smoke/fixed/parallel-01/actor/increment/on/last.pt",
+        "smoke/fixed/parallel-01/actor/increment/on/metrics.json",
+        "smoke/fixed/parallel-01/actor/increment/on/train_log.csv",
+        "smoke/fixed/parallel-01/commands/actor-accel-on.json",
+        "smoke/fixed/parallel-01/commands/actor-accel-on.stdout.log",
+        "smoke/fixed/parallel-01/commands/actor-increment-off.json",
+        "smoke/fixed/parallel-01/commands/actor-increment-off.stdout.log",
+        "smoke/fixed/parallel-01/commands/actor-increment-on.json",
+        "smoke/fixed/parallel-01/commands/actor-increment-on.stdout.log",
+        "smoke/fixed/parallel-01/commands/wm-increment.json",
+        "smoke/fixed/parallel-01/commands/wm-increment.stdout.log",
+        "smoke/fixed/parallel-01/comparison-accel-on.json",
+        "smoke/fixed/parallel-01/comparison-increment-off-numerics.json",
+        "smoke/fixed/parallel-01/comparison-increment.json",
+        "smoke/fixed/parallel-01/wm/increment/config.json",
+        "smoke/fixed/parallel-01/wm/increment/last.pt",
+        "smoke/fixed/parallel-01/wm/increment/metrics.json",
+        "smoke/fixed/parallel-01/wm/increment/train_log.csv"
+      ],
+      "uncompressed_file_bytes": 51979575,
+      "tar_size_upper_estimate": 52615168
+    }
+  ]
+}

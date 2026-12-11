@@ -22,5 +22,6 @@ results/analysis/
 # Self-contained quadrotor reproduction: immutable archives are tracked;
 # unpacked evidence, caches and new experiment output are local only.
 /outputs/
+/.runtime/
 /reproduction/evidence/
 !/reproduction/data/drone_racing/*.npz

@@ -18,7 +18,8 @@ Usage (all Python and dependencies run inside Docker):
   reproduction/run.sh python -m ndm_gym.evaluate_quadrotor --help
   reproduction/run.sh python -m ndm_gym.wmbench.speed_quadrotor --help
 Use NDM_GPU=none for source checks and CPU-only tests, NDM_CPU_SET to choose CPUs,
-and NDM_IMAGE to use another Docker tag. No training starts without a command.
+and NDM_IMAGE to use another Docker tag. NDM_WRITE_ARTIFACTS=1 explicitly enables
+writing new evidence archives. No training starts without a command.
 HELP
     exit 0
 fi
@@ -32,6 +33,10 @@ NDM_OPTIONS=(--rm --user "$(id -u):$(id -g)" --shm-size=2g --label ndm-gym.repro
 if [[ "${NDM_GPU:-all}" != none ]]; then NDM_OPTIONS+=(--gpus "${NDM_GPU:-all}"); fi
 if [[ -n "${NDM_CPU_SET:-0-7}" ]]; then NDM_OPTIONS+=(--cpuset-cpus="${NDM_CPU_SET:-0-7}"); fi
 if [[ -n "${NDM_CONTAINER_NAME:-}" ]]; then NDM_OPTIONS+=(--name "$NDM_CONTAINER_NAME"); fi
+if [[ "${NDM_WRITE_ARTIFACTS:-0}" == 1 ]]; then
+    mkdir -p reproduction/artifacts
+    NDM_OPTIONS+=(-v "$NDM_REPO/reproduction/artifacts:/workspace/ndm-gym/reproduction/artifacts")
+fi
 exec docker run "${NDM_OPTIONS[@]}" \
     -e HOME=/tmp -e USER=ndm -e LOGNAME=ndm \
     -e OMP_NUM_THREADS=8 -e OPENBLAS_NUM_THREADS=8 -e MKL_NUM_THREADS=8 \

@@ -1,0 +1,17 @@
+# The historical CUDA 12.6 PyTorch wheel has no sm_120 kernels. Preserve its
+# Python/algorithm/physics versions, changing only Torch's CUDA wheel family and
+# the dependencies required by that exact Torch 2.11.0 wheel. No apt operations.
+ARG BASE_IMAGE=ndm-gym:reimplementation
+FROM ${BASE_IMAGE}
+COPY torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl /tmp/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl
+RUN python -m pip freeze > /opt/ndm-official/blackwell-packages-before.txt \
+    && python -c "import hashlib; p='/tmp/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl'; assert hashlib.sha256(open(p,'rb').read()).hexdigest() == 'd252cf975fb18c94a85336323ad425f473df56dab35a44b00399bd70c7a3b997'" \
+    && python -m pip install --no-cache-dir \
+        --extra-index-url https://download.pytorch.org/whl/cu128 \
+        --report /opt/ndm-official/blackwell-install-report.json \
+        /tmp/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl \
+    && python -m pip check \
+    && python -m pip freeze > /opt/ndm-official/blackwell-packages-after.txt \
+    && cp /opt/ndm-official/blackwell-packages-after.txt /opt/ndm-official/packages.txt \
+    && rm /tmp/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl
+LABEL ndm-gym.environment="causal-20261211-cu128"

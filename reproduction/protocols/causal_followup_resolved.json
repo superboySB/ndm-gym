@@ -1,0 +1,108 @@
+{
+  "schema": "quadrotor-causal-resolved-v1",
+  "created_utc": "2026-12-11T12:03:12.514270+00:00",
+  "status": "budgets_frozen_before_formal_fitting_and_backend_runs",
+  "image": "sha256:0232eca4aadd5641173d0a0db10fe1485229d1a2b3a388f54ddd4445f44444b5",
+  "torch": "2.11.0+cu128",
+  "gpu_model": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "data": {
+    "train_worlds": 1024,
+    "holdout_worlds": 256,
+    "steps": 1024,
+    "exploration_noise": 0.1,
+    "behavior": "new shared official ST fast seed0 preparation",
+    "behavior_real_transitions_including_warmup": 3137536
+  },
+  "fixed": {
+    "budgets": [
+      131072,
+      524288,
+      1048576
+    ],
+    "kinds": [
+      "accel",
+      "increment"
+    ],
+    "critic": [
+      "off",
+      "on"
+    ],
+    "wm_updates": 1000,
+    "actor_updates": 1000,
+    "wm_batch": 512,
+    "actor_batch": 256,
+    "wm_window": 8,
+    "horizon": 32,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0004,
+    "weight_decay": 0.0,
+    "critic_epochs": 5,
+    "critic_minibatches": 4,
+    "gamma": 0.99,
+    "lambda": 0.95,
+    "compile_mode": "default",
+    "eval_worlds": 256,
+    "holdout_evaluation_windows": 512,
+    "actor_norms": "fit only on permitted training prefix, then frozen"
+  },
+  "backend": {
+    "modes": [
+      "fixed",
+      "online"
+    ],
+    "backends": [
+      "physics",
+      "learned fused fp32/TF32"
+    ],
+    "iterations": 1500,
+    "warmup_steps": 32,
+    "worlds": 2048,
+    "horizon": 64,
+    "wm_batch": 1024,
+    "pi_batch": 1024,
+    "wm_batches": 4,
+    "wm_window": 8,
+    "actor_objective": "same explicit SuperTrack task-weighted objective",
+    "pi_optimizer": "Muon/Adam",
+    "wm_optimizer": "Muon/Adam",
+    "learning_rate": 0.0004,
+    "lr_decay_iterations": 6000,
+    "initial_actor": "fresh random weights; common checkpoint feature norm",
+    "shared_teacher": "same new preparation seed0 WM in every pair",
+    "eval_iterations": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "eval_worlds": 256,
+    "warm_compile_cache": true,
+    "separate_cache_warmup_iterations_per_mode_backend_gpu": 4,
+    "gpu_assignment": {
+      "4": "fixed mode, seeds 0/1/2 pairs",
+      "5": "online mode, seeds 0/1/2 pairs"
+    },
+    "critic": false
+  },
+  "execution": {
+    "accuracy_workers_per_gpu": 2,
+    "performance_workers_per_gpu": 1,
+    "performance_pairing": "both arms on the same GPU, sequential with alternating order",
+    "cross_gpu_work": "independent work may run on the other assigned GPU; host is shared with existing unrelated jobs",
+    "no_global_clock_or_power_changes": true,
+    "preparation_cost": "same measured server training subprocess charged to both arms; benchmark cache warmup separately reported"
+  },
+  "source_sha256": {
+    "training.py": "a8639ae3586417f231110684a753ac7c3f839f8fab8467e015b76ef91d2d8dc3",
+    "protocol.py": "91cbabe80a194242c955b8cb016962f1548d2fcc6d756d7385ccbc507217f8fe",
+    "suite.py": "9591cb4a95c86eb331ee1b76db7baff9a2617253564bce4ccaf051ca5593c12b",
+    "backend.py": "a14f36d1f00e50e747eddb84d3aadbbeb2adb108c6a140b7ac34c88a8b293366",
+    "backend_suite.py": "14b1d0c1cd433dfe5197efaf9d3725cf28e3d795bf41f25a0f8b658cbc725d54",
+    "prepare.py": "270ba6717bcaaf6b6639060d59aace76d1e390a648d270e934b58101f790cda1"
+  }
+}

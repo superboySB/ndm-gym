@@ -1,0 +1,78 @@
+{
+  "schema": "quadrotor-causal-final-validation-v1",
+  "all_passed": true,
+  "checks": {
+    "fixed_controls_identical": true,
+    "fixed_dataset_sha256_by_seed_identical": true,
+    "fixed_rows_identical": true,
+    "fixed_groups_identical": true,
+    "fixed_first_tested_passing_budgets_identical": true,
+    "fixed_holdout_predictions_identical": true,
+    "fixed_paired_effects_identical": true,
+    "backend_rows_identical": true,
+    "backend_pairs_identical": true,
+    "backend_groups_identical": true,
+    "all_48_compact_flights_reconstructed": true,
+    "all_36_fixed_flights_reconstructed": true,
+    "full_replay_actual_hash_verified": true,
+    "compact_replay_omission_disclosed": true
+  },
+  "source": {
+    "protected_files": 22,
+    "protected_files_match_base": true,
+    "frozen_sources": {
+      "resolved_protocol_sha256": "dc9646eb735ae1e3cd93e231fa3cc0092881e3e9ef00227d49b18bda1f7da26b",
+      "frozen_training_sources_match": {
+        "training.py": true,
+        "protocol.py": true,
+        "suite.py": true,
+        "backend.py": true,
+        "backend_suite.py": true,
+        "prepare.py": true
+      },
+      "all_passed": true
+    }
+  },
+  "tests": {
+    "cpu_passed": 52,
+    "original_with_gpu_passed": 24,
+    "total_passed": 76,
+    "original_gpu_skipped": 0,
+    "archive_wrapper_checks": {
+      "default_artifacts_readonly": true,
+      "explicit_NDM_WRITE_ARTIFACTS_write_mount": true,
+      "bash_syntax_check": true,
+      "note": "Manual Docker checks after adding explicit archive write opt-in; no training/source controls changed."
+    }
+  },
+  "completed": {
+    "wm": 18,
+    "actor": 36,
+    "backend": 12,
+    "full_state_backend_flights": 48,
+    "compact_actor_flights": 36,
+    "wm_optimizer_calls": 18000,
+    "actor_optimizer_calls": 36000,
+    "critic_optimizer_calls": 360000
+  },
+  "archive": {
+    "verified": true,
+    "archives": 67,
+    "members": 890,
+    "complete_local_raw_files_verified": 985,
+    "manifest_sha256": "38a5c2ca405f7218e11d266929a141d45e38bab00e57c47ce65fde949dcc98e6",
+    "path": "reproduction/artifacts/causal-20261211/manifest.json",
+    "sha256": "38a5c2ca405f7218e11d266929a141d45e38bab00e57c47ce65fde949dcc98e6",
+    "compressed_bytes": 378579680,
+    "largest_part_bytes": 48169310
+  },
+  "verification_levels": {
+    "full_local": "Three replay file hashes, all backend state/rotation/velocity/failure metrics, all actor saved distances/success/survival and actual checkpoint budgets verified.",
+    "git_compact": "Same numeric tables reproduced; backend position/success/survival reconstructed from saved distances; full backend states and large replay omitted, hashes retained."
+  },
+  "limitations": [
+    "Three seeds are conditional on the shared single seed0 teacher.",
+    "36 fixed-data endpoint policies did not meet the predeclared 20mm/99% target; no passing-budget sample advantage established.",
+    "Warm cache, shared host and explicit timer boundaries constrain performance interpretation."
+  ]
+}

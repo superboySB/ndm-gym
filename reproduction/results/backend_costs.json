@@ -1,0 +1,126 @@
+{
+  "input": "reproduction/results/backend_summary.json",
+  "input_sha256": "be364568d1a5204a1a10ca9ecf45dd9f38dece493452815e9139440a31e0da2c",
+  "plotter_sha256": "adeb2b3e126ba89be7373459cd6cc876fa808b04ca516f0a960928d03f7f71f4",
+  "costs": [
+    {
+      "mode": "fixed",
+      "backend": "physics",
+      "total_mean_s": 73.14908999515076,
+      "phases_mean_s": {
+        "Collection": 3.5060742615411677,
+        "WM fitting": 19.119473926723003,
+        "Actor update": 44.19261698424816,
+        "Setup, warmup, host, writes": 6.330924822638423
+      }
+    },
+    {
+      "mode": "fixed",
+      "backend": "learned",
+      "total_mean_s": 73.25567285406093,
+      "phases_mean_s": {
+        "Collection": 2.846859211102128,
+        "WM fitting": 19.43755740051468,
+        "Actor update": 44.43158879876137,
+        "Setup, warmup, host, writes": 6.5396674436827595
+      }
+    },
+    {
+      "mode": "online",
+      "backend": "physics",
+      "total_mean_s": 74.76142316435774,
+      "phases_mean_s": {
+        "Collection": 3.5209711448599896,
+        "WM fitting": 19.76853423193097,
+        "Actor update": 45.198660392314196,
+        "Setup, warmup, host, writes": 6.273257395252585
+      }
+    },
+    {
+      "mode": "online",
+      "backend": "learned",
+      "total_mean_s": 73.85807677855094,
+      "phases_mean_s": {
+        "Collection": 2.8477987373868623,
+        "WM fitting": 19.636020032688975,
+        "Actor update": 45.16030271227161,
+        "Setup, warmup, host, writes": 6.213955296203494
+      }
+    }
+  ],
+  "ratios": [
+    {
+      "mode": "fixed",
+      "metric": "forward",
+      "mean_ratio": 16.454547956986143,
+      "sample_sd": 0.024266894939488186
+    },
+    {
+      "mode": "fixed",
+      "metric": "collection_speedup",
+      "mean_ratio": 1.2315587315275363,
+      "sample_sd": 0.0004983436109813085
+    },
+    {
+      "mode": "fixed",
+      "metric": "steady_iteration_speedup",
+      "mean_ratio": 1.011211351071391,
+      "sample_sd": 0.0009886434327332015
+    },
+    {
+      "mode": "fixed",
+      "metric": "training_speedup",
+      "mean_ratio": 0.9986138426328958,
+      "sample_sd": 0.01857743589174135
+    },
+    {
+      "mode": "fixed",
+      "metric": "training_plus_preparation_speedup",
+      "mean_ratio": 0.99958826106267,
+      "sample_sd": 0.005343484213016384
+    },
+    {
+      "mode": "online",
+      "metric": "forward",
+      "mean_ratio": 16.656605753218372,
+      "sample_sd": 0.07688230104283288
+    },
+    {
+      "mode": "online",
+      "metric": "collection_speedup",
+      "mean_ratio": 1.2363880433877705,
+      "sample_sd": 0.0029966240716508075
+    },
+    {
+      "mode": "online",
+      "metric": "steady_iteration_speedup",
+      "mean_ratio": 1.012854868575693,
+      "sample_sd": 0.003009923196108102
+    },
+    {
+      "mode": "online",
+      "metric": "training_speedup",
+      "mean_ratio": 1.0123843811242328,
+      "sample_sd": 0.013282989773101675
+    },
+    {
+      "mode": "online",
+      "metric": "training_plus_preparation_speedup",
+      "mean_ratio": 1.0035420686248142,
+      "sample_sd": 0.0037716402341790817
+    }
+  ],
+  "outputs": [
+    {
+      "file": "reproduction/results/backend_costs.svg",
+      "sha256": "2384194960f4de69e0655f963788abeb21c07ec816b47fad83a0c5d56a438789"
+    },
+    {
+      "file": "reproduction/results/backend_costs.png",
+      "sha256": "bdcba66a4f4ed9363acb55fae263025163ce037ae5b7482abc44d9823bf0c582"
+    }
+  ],
+  "forward_repetitions": "six saved forward measurements per mode, two arms times three seeds",
+  "timing_pairs": "three same-GPU training pairs per mode; all independent evaluations excluded",
+  "qualification": "See backend_summary for physical policy quality; a timing ratio alone is not equal-quality speedup."
+}

@@ -18,7 +18,7 @@ NDM Gym trains controllers of physical agents through neural dynamics models (ND
 simulator's transitions. The policy learns by backpropagation through the NDM's imagined rollouts. Batched on a GPU, an
 NDM also steps faster than the physics it learned, so NDMs serve as simulators too ([speed](#-speed)).
 
-> **`reimplementation` 分支的四旋翼复现：** [完整中文 Note](reproduction/NOTE_zh.md) 包含独立 Docker 环境、数据来源、SuperTrack / SuperMimic 的状态与输入输出、训练/评估/测试命令和现有实验结论。原始 checkpoint、配置、评估记录和图表随本分支保存，可在本仓库内核验和重建报告；迁移过程不重新训练或补跑实验。
+> **`reimplementation` 分支的四旋翼复现：** [完整中文 Note](reproduction/NOTE_zh.md) 包含独立 Docker 环境、数据来源、SuperTrack / SuperMimic 的状态与输入输出、训练/评估/测试命令和现有实验结论。原始 checkpoint、配置、评估记录和图表随本分支保存，可在本仓库内核验和重建报告；历史迁移只整理已有证据，2026-12-11 腾讯 GPU 4/5 上新增的受控实验单独见 Note 第 9 节及[复跑入口](reproduction/causal/README.md)。
 
 The algorithms share one pipeline within each task:
 
